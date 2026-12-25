@@ -1,0 +1,37 @@
+type = "page"
+title = "Intercity mobility during Typhoon Bebinca"
+description = "Yan Zhang and Yuwen Lu · Yangtze River Delta, China"
+
+[[sections]]
+type = "markdown"
+content = """
+How closely did travel plans and actual journeys track each other during Typhoon Bebinca? We paired daily Amap travel indices with weather observations and the storm’s path for **41 cities** from 8 to 18 September 2024. Each direction of travel is a separate link, giving us **1,640 city pairs** per day.
+"""
+
+[[sections]]
+id = "daily"
+title = "Travel intentions and actual travel"
+type = "custom"
+component = "Mobility"
+
+[[sections]]
+type = "markdown"
+content = """
+From 15 to 16 September, the mean actual travel index fell **29.0%**, while the mean travel intention index fell **18.3%**. Both rose again on 17 September.
+
+Each line shows the daily mean across all 1,640 links, including zeros. We set each series to 100 on 8 September so that their relative changes can be compared. These indices measure changes in mobility. They cannot tell us how many people cancelled a trip or isolate the effect of the storm from holiday travel.
+"""
+
+[[sections]]
+title = "From routes to a network"
+type = "markdown"
+content = """
+To study how a city’s connections change, we measure the total strength of its links and how closely its neighbours are connected to one another. The project also includes observations from 2018–2023 for comparisons around the Mid-Autumn Festival, which falls on a different calendar date each year.
+"""
+
+[[sections]]
+type = "links"
+links = [
+  { label = "Data and methods", icon = "database", url = "/resources" },
+  { label = "Project repository", icon = "github", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon" }
+]

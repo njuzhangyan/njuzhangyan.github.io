@@ -1,0 +1,82 @@
+type = "card"
+title = "数据与代码"
+description = "[台风“贝碧嘉”期间长三角城际出行研究](/research)的公开资料，由 Yan Zhang 和 Yuwen Lu 整理。"
+columns = 2
+
+[[items]]
+title = "逐日出行指数"
+icon = "route"
+content = "长三角 41 座城市之间的高德出行意愿和实际出行指数，区分往返方向。可将 2024 年 9 月的数据与往年中秋节前后进行比较。"
+
+[[items.links]]
+label = "实际出行"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/real_links_2024.csv"
+icon = "table"
+
+[[items.links]]
+label = "出行意愿"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/will_links_2024.csv"
+icon = "table"
+
+[[items.links]]
+label = "2018–2023 年"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/real_inter_city_links_2018_2023.csv"
+icon = "history"
+
+[[items]]
+title = "台风路径与气象观测"
+icon = "cloud-rain-wind"
+content = "用台风中心的经纬度追踪“贝碧嘉”的移动路径，结合各城市每天的降雨量、风速和气温，分析不同地区的天气状况。"
+
+[[items.links]]
+label = "台风路径"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/typhoon_Bebinca_path.csv"
+icon = "map"
+
+[[items.links]]
+label = "气象观测"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/weather.csv"
+icon = "table"
+
+[[items]]
+title = "城市网络韧性"
+icon = "network"
+content = "使用 Python 计算城市的加权度中心性和加权聚类系数，分别绘制城市与线路层面的指标变化。"
+
+[[items.links]]
+label = "指标计算"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/resilience_degree.py"
+icon = "code"
+
+[[items.links]]
+label = "城市绘图"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/Node_plot.py"
+icon = "chart-area"
+
+[[items.links]]
+label = "线路绘图"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/Link_plot.py"
+icon = "chart-line"
+
+[[items]]
+title = "模型与解释"
+icon = "chart-scatter"
+content = "通过交叉验证训练和评估 CatBoost 回归模型，再计算 SHAP 值，分析不同变量对模型预测的贡献。"
+
+[[items.links]]
+label = "CatBoost 与 SHAP"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/catboost_regression.py"
+icon = "code"
+
+[[items.links]]
+label = "结果图集"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/tree/main/figs"
+icon = "images"
+
+[[sections]]
+type = "links"
+
+[[sections.links]]
+label = "完整项目与数据说明"
+url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon#readme"
+icon = "github"

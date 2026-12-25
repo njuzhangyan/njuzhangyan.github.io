@@ -1,0 +1,34 @@
+type = "about"
+title = "关于我"
+
+[profile]
+research_interests = ["人口流动", "城市网络", "极端天气下的交通韧性"]
+
+[[sections]]
+id = "about"
+type = "markdown"
+source = "bio.md"
+title = "关于我"
+
+[[sections]]
+id = "featured"
+type = "cards"
+title = "研究项目"
+
+[[sections.items]]
+title = "台风“贝碧嘉”期间的长三角城际出行"
+subtitle = "Yan Zhang · Yuwen Lu"
+image = "/bebinca.svg"
+link = "/research"
+width = "full"
+content = "以长三角 41 座城市为研究区域，逐日比较 1,640 个有向城市对的出行意愿和实际出行指数。"
+links = [
+  { label = "查看交互图表", url = "/research#daily", icon = "chart-line" },
+  { label = "GitHub", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon", icon = "github" },
+]
+
+[[sections]]
+id = "news"
+type = "list"
+title = "动态"
+source = "news.toml"

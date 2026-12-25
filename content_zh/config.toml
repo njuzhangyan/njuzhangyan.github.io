@@ -1,0 +1,35 @@
+[site]
+title = "Yan Zhang"
+description = "关注长三角城市之间的人口流动、极端天气下的出行变化与交通网络韧性。"
+
+[author]
+name = "Yan Zhang"
+title = "人口流动与城市网络"
+
+[[links]]
+label = "研究项目"
+icon = "network"
+url = "/research"
+
+[[links]]
+label = "数据与代码"
+icon = "database"
+url = "/resources"
+
+[[navigation]]
+title = "关于我"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "研究项目"
+type = "page"
+target = "research"
+href = "/research"
+
+[[navigation]]
+title = "数据与代码"
+type = "page"
+target = "resources"
+href = "/resources"

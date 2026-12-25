@@ -1,0 +1,46 @@
+type = "card"
+title = "Data & Code"
+description = "Research materials for [intercity mobility during Typhoon Bebinca](/research), compiled by Yan Zhang and Yuwen Lu."
+columns = 2
+
+[[items]]
+title = "Daily travel indices"
+icon = "route"
+content = "Amap travel intention and actual travel indices for each direction between 41 cities. Compare September 2024 with travel around the Mid-Autumn Festival in earlier years."
+links = [
+  { label = "Actual travel", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/real_links_2024.csv", icon = "table" },
+  { label = "Travel intent", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/will_links_2024.csv", icon = "table" },
+  { label = "2018–2023", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/real_inter_city_links_2018_2023.csv", icon = "history" },
+]
+
+[[items]]
+title = "Storm track and weather"
+icon = "cloud-rain-wind"
+content = "Follow Bebinca’s path using the coordinates of the storm centre. City-level observations include rainfall, wind speed and temperature."
+links = [
+  { label = "Storm track", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/typhoon_Bebinca_path.csv", icon = "map" },
+  { label = "Weather", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/datasets/weather.csv", icon = "table" },
+]
+
+[[items]]
+title = "Network resilience"
+icon = "network"
+content = "Python scripts for calculating weighted degree centrality and clustering coefficients, and plotting changes at the city and route levels."
+links = [
+  { label = "Metrics", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/resilience_degree.py", icon = "code" },
+  { label = "Cities", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/Node_plot.py", icon = "chart-area" },
+  { label = "Routes", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/Link_plot.py", icon = "chart-line" },
+]
+
+[[items]]
+title = "Modelling and interpretation"
+icon = "chart-scatter"
+content = "This script fits a CatBoost regression model with cross-validation and calculates SHAP values to examine how each input contributes to the predictions."
+links = [
+  { label = "CatBoost and SHAP", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/blob/main/catboost_regression.py", icon = "code" },
+  { label = "Figures", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon/tree/main/figs", icon = "images" },
+]
+
+[[sections]]
+type = "links"
+links = [{ label = "Full repository and documentation", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon#readme", icon = "github" }]

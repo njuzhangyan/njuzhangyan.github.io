@@ -1,0 +1,61 @@
+/* Keep the introduction in view on small screens, while retaining the Classic desktop layout. */
+@media screen and (max-width: 63.99rem) {
+  .grid:has(> div > .profile) {
+    row-gap: 1.6rem;
+  }
+
+  .profile:has(> .aspect-square) {
+    display: grid;
+    grid-template-columns: clamp(6.4rem, 31vw, 10rem) minmax(0, 1fr);
+    align-items: center;
+    column-gap: clamp(1rem, 4vw, 2rem);
+    max-width: 36rem;
+    margin: auto;
+  }
+
+  .profile > .aspect-square {
+    grid-row: 1 / 3;
+    margin: 0;
+  }
+
+  .profile > .text-center {
+    align-self: end;
+    margin-bottom: 0;
+    text-align: left;
+  }
+
+  .profile h1 {
+    font-size: clamp(1.35rem, 6vw, 1.8rem);
+    line-height: 1.25;
+    margin-bottom: .3rem;
+  }
+
+  .profile .text-lg {
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+
+  .profile > .flex.flex-wrap {
+    align-self: start;
+    justify-content: flex-start;
+    margin: 0 0 0 -.5rem;
+  }
+
+  .profile > .panel {
+    margin: 1.25rem 0 0;
+    grid-column: 1 / -1;
+    padding: .85rem 1rem;
+  }
+
+  .profile > .panel h2 { margin-bottom: .25rem; }
+  .profile > .panel > div { display: flex; flex-wrap: wrap; gap: .15rem .85rem; }
+  .profile > .panel > div > div { margin: 0; }
+  .profile > .panel + div { grid-column: 1 / -1; margin-top: 1rem; }
+
+  #featured .card-body > a:has(img) {
+    aspect-ratio: 424 / 320;
+    max-width: 22rem;
+  }
+
+  h1.text-4xl { font-size: clamp(1.65rem, 6vw, 2.25rem); }
+}

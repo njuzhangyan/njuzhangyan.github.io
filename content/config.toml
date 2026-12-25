@@ -1,0 +1,64 @@
+[site]
+title = "Yan Zhang"
+description = "Research on intercity mobility, extreme weather and transport network resilience in the Yangtze River Delta."
+url = "https://njuzhangyan.github.io"
+favicon = "/favicon.svg"
+
+[author]
+name = "Yan Zhang"
+title = "Human Mobility & Urban Networks"
+avatar = "/river.svg"
+
+[social]
+github = "https://github.com/njuzhangyan"
+
+[[links]]
+label = "Research project"
+icon = "network"
+url = "/research"
+
+[[links]]
+label = "Data and code"
+icon = "database"
+url = "/resources"
+
+[features]
+enable_likes = true
+enable_one_page_mode = false
+
+[theme]
+name = "classic"
+mode = "system"
+
+[i18n]
+enabled = true
+locales = ["zh", "en"]
+default_locale = "en"
+mode = "auto"
+persist = true
+switcher = true
+
+[i18n.labels]
+zh = "中文"
+en = "English"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Research"
+type = "page"
+target = "research"
+href = "/research"
+
+[[navigation]]
+title = "Data & Code"
+type = "page"
+target = "resources"
+href = "/resources"
+
+[footer]
+show_date = false

@@ -1,0 +1,37 @@
+type = "page"
+title = "台风“贝碧嘉”期间的长三角城际出行"
+description = "Yan Zhang · Yuwen Lu"
+
+[[sections]]
+type = "markdown"
+content = """
+台风来临时，人们的出行意愿和实际出行如何变化？我们把 2024 年 9 月 8 日至 18 日长三角 **41 座城市**的高德出行指数与逐日气象观测、台风路径相结合。每两个城市之间的往返方向分别计算，每天共得到 **1,640 个有向城市对**。
+"""
+
+[[sections]]
+id = "daily"
+title = "出行意愿与实际出行"
+type = "custom"
+component = "Mobility"
+
+[[sections]]
+type = "markdown"
+content = """
+从 9 月 15 日到 16 日，实际出行指数的均值下降了 **29.0%**，出行意愿指数的均值下降了 **18.3%**。9 月 17 日，两项指数均有所回升。
+
+图中每条线都取 1,640 个有向城市对的当日算术平均值，保留零值。为便于比较相对变化，两条曲线分别以 9 月 8 日的均值为 100。仅凭这些指数，无法推算取消行程的人数，也无法区分台风和中秋假期各自对出行的影响。
+"""
+
+[[sections]]
+title = "从单条线路到城市网络"
+type = "markdown"
+content = """
+把城市看作节点，把城市之间的出行看作有方向的连线，就能观察一座城市与其他城市的联系强度，以及相邻城市之间的联系有多紧密。考虑到每年中秋节的公历日期不同，项目还整理了 2018 至 2023 年中秋节前后的出行数据，供跨年比较。
+"""
+
+[[sections]]
+type = "links"
+links = [
+  { label = "数据与方法", icon = "database", url = "/resources" },
+  { label = "项目仓库", icon = "github", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon" }
+]
