@@ -23,45 +23,60 @@ content = "How easily can residents reach everyday services from home? I led the
 
 [[sections]]
 id = "research"
-title = "Other Research Projects"
+title = "Research Projects I’ve Contributed To"
 type = "cards"
 columns = 1
 
 [[sections.items]]
 date = "2023–Present"
 title = "Research and application of key technologies for enhancing urban system resilience"
-subtitle = "National Key R&D Program of China"
+subtitle = "Nanjing University · National Key R&D Program of China"
+content = "My subproject examines how cities and urban regions can coordinate recovery across urban systems when emergency resources are limited. We study which functions to restore first and how neighbouring cities can support one another."
 
 [[sections.items]]
 date = "2022–2024"
 title = "Patterns of local urbanization centred on county seats"
+subtitle = "Jiangsu Provincial Urban Planning and Design Institute"
+content = "The study explored how county seats can help rural residents find work and settle close to home. It examined how the location of jobs, housing and public services can respond to changes in where people live and work."
 
 [[sections.items]]
 date = "2020"
 title = "Building urban resilience in Nanjing"
+subtitle = "Nanjing University"
+content = "The study examined how Nanjing can maintain essential public services during disasters and restore normal operations afterwards. It explored how these needs can inform urban planning and development."
 
 [[sections.items]]
 date = "2020"
 title = "Urban safety and resilience in Chuzhou"
+subtitle = "Nanjing University"
+content = "The study explored how disaster risks vary across Chuzhou and how urban planning can reduce the exposure of residents and critical facilities to hazards."
 
 [[sections]]
 id = "planning"
-title = "Other Planning Projects"
+title = "Planning Projects I’ve Contributed To"
 type = "cards"
 columns = 1
 
 [[sections.items]]
 date = "Apr 2025–Present"
 title = "Comprehensive emergency management system for Baiyun District, Baotou"
+subtitle = "Nanjing University"
+content = "The project connects everyday risk management with emergency response in Baotou’s Baiyun mining district. It focuses on how agencies share warnings and coordinate the deployment of emergency teams."
 
 [[sections.items]]
 date = "2021–2024"
 title = "Territorial spatial master plans for Liyang, Binhai and Zhangjiagang"
+subtitle = "Jiangsu Provincial Urban Planning and Design Institute"
+content = "I contributed to the spatial master plans for all three jurisdictions. In Liyang, a key question was how to allocate the city’s quota for construction land across towns while accounting for local development needs."
 
 [[sections.items]]
 date = "2021"
 title = "Urban planning assessment for Zhangjiagang, Jiangsu"
+subtitle = "Jiangsu Provincial Urban Planning and Design Institute"
+content = "The assessment compared Zhangjiagang’s development and land use with the goals of its urban plan. It identified where development diverged from the plan to inform future revisions."
 
 [[sections.items]]
 date = "2019–2020"
 title = "Emergency shelter planning for Jinhu County"
+subtitle = "Nanjing University"
+content = "The plan considered disaster risks and site suitability when locating shelters for both residents and visitors. It explored how tourist greenways could connect shelters and emergency aid stations along evacuation routes."
