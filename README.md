@@ -1,34 +1,32 @@
-# Yan Zhang
+# Yan Zhang · 张岩
 
-[学术主页](https://njuzhangyan.github.io/zh/) · [English](https://njuzhangyan.github.io/) · [研究数据与代码](https://github.com/njuzhangyan/Inter_city_mobility_typhoon)
+[中文主页](https://njuzhangyan.github.io/zh/) · [English](https://njuzhangyan.github.io/) · [论文](https://njuzhangyan.github.io/zh/publications/) · [项目](https://njuzhangyan.github.io/zh/projects/) · [学术活动](https://njuzhangyan.github.io/zh/activities/) · [荣誉](https://njuzhangyan.github.io/zh/awards/) · [简历](https://njuzhangyan.github.io/zh/cv/)
 
-这个中英文网站基于 [PRISM 2.0](https://github.com/xyjoey/PRISM) 的 Classic 主题，网站语言默认跟随访客的浏览器。右上角可以切换语言和明暗模式。
+我是南京大学建筑与城市规划学院城乡规划学博士研究生，现于伦敦大学学院 SpaceTimeLab 访学。我的研究关注城市韧性、交通与人口流动、气候灾害与防灾减灾。
 
-## 更新网站
+[Google Scholar](https://scholar.google.com/citations?user=4apPjr0AAAAJ&hl=zh-CN) · [ResearchGate](https://www.researchgate.net/profile/Yan-Zhang-605) · [ORCID](https://orcid.org/0000-0002-5076-1540) · [LinkedIn](https://www.linkedin.com/in/yan-zhang-524597440/?locale=zh)
 
-| 想修改的内容 | 英文 | 中文 |
-| --- | --- | --- |
-| 姓名、个人链接、导航 | [config.toml](content/config.toml) | [config.toml](content_zh/config.toml) |
-| 个人简介 | [bio.md](content/bio.md) | [bio.md](content_zh/bio.md) |
-| 研究兴趣和首页项目 | [about.toml](content/about.toml) | [about.toml](content_zh/about.toml) |
-| 最新动态 | [news.toml](content/news.toml) | [news.toml](content_zh/news.toml) |
-| 研究详情 | [research.toml](content/research.toml) | [research.toml](content_zh/research.toml) |
-| 数据与代码 | [resources.toml](content/resources.toml) | [resources.toml](content_zh/resources.toml) |
+## 维护主页
 
-把照片放在 `public/`，在 `content/config.toml` 的 `[author]` 中将 `avatar` 改为对应的文件路径，例如 `"/photo.jpg"`。中文站会沿用这张照片。单位可填在同一处的 `institution`，联系邮箱可填在 `[social]` 的 `email`。
+网站基于 [PRISM 2.0](https://github.com/xyjoey/PRISM) 的 Classic 主题。首次访问时跟随浏览器语言，右上角可以切换语言和明暗模式。英文内容位于 [content](content/)，中文内容位于 [content_zh](content_zh/)。
 
-要添加论文页，请参阅 [PRISM 论文说明](https://github.com/xyjoey/PRISM/wiki/Papers)。两个语言版本的导航分别写在各自的 `config.toml` 中。
+| 内容 | 两个目录中的对应文件 |
+| --- | --- |
+| 个人资料、社交链接、导航 | `config.toml` |
+| 个人简介、研究方向、首页布局 | `bio.md` 和 `about.toml` |
+| 学术动态 | `news.toml` |
+| 论文、期刊信息和 DOI | `publications.bib` 和 `publications.toml` |
+| 科研项目与规划实践 | `projects.toml` |
+| 学术活动 | `activities.toml` |
+| 荣誉与奖学金 | `awards.toml` |
+| 教育与工作经历 | `cv.toml` |
+| 城际出行研究数据与代码 | `research.toml` 和 `resources.toml` |
 
-## 本地运行
+新增论文时，请保持中英文 BibTeX 的文献键一致，这样切换语言时会指向同一篇论文。用 `selected = {true}` 标记代表作，首页最多展示三篇。更新简历时请同步替换 [公开版 PDF](public/Yan-Zhang-CV.pdf)。两种语言共用 [头像](public/yan-zhang.jpg)。
 
-使用 Node.js 22.18 或更新版本。
+## 本地运行与发布
 
-```sh
-npm ci
-npm run dev
-```
-
-本地预览地址为 http://127.0.0.1:3000/ 。也可以运行 `npm run builder` 在本地用表单编辑。交互图表使用了自定义 React 组件，完整效果以本地构建或部署为准。
+使用 Node.js 22.18 或更新版本。运行 `npm ci` 和 `npm run dev` 后，在 http://127.0.0.1:3000/ 预览。
 
 ```sh
 npm run check
@@ -39,16 +37,10 @@ npm test
 npm run test:browser
 ```
 
-浏览器测试会使用本机 Chromium。若未安装，可运行 `npx playwright install chromium`。生成的静态网站位于 `out/`。
+浏览器测试使用 Chromium。若本机未安装，可运行 `npx playwright install chromium`。提交到 `main` 后，[GitHub Actions](https://github.com/njuzhangyan/njuzhangyan.github.io/actions/workflows/deploy.yml) 自动构建并将 `out/` 发布至 GitHub Pages。
 
-## GitHub Pages
+## 来源与许可
 
-在仓库的 [Settings → Pages](https://github.com/njuzhangyan/njuzhangyan.github.io/settings/pages) 中把 Source 设为 **GitHub Actions**。首次启用后，如果上一次提交发生在启用之前，在 [Deploy to GitHub Pages](https://github.com/njuzhangyan/njuzhangyan.github.io/actions/workflows/deploy.yml) 里选 **Run workflow**，使用 `main` 分支。以后对 `main` 的提交会自动构建和发布。
-
-## 数据来源
-
-[研究页图表](custom/sections/Mobility.tsx) 和[项目缩略图](public/bebinca.svg)使用 Yan Zhang 和 Yuwen Lu 的[长三角城际出行项目](https://github.com/njuzhangyan/Inter_city_mobility_typhoon/tree/813c2b958e3573fb1b0b61a95763bd237d3d1c06/datasets)中的数据。
-
-图表将 2024 年 9 月 8—18 日的两种高德指数分别按日汇总，对 1,640 个有向城市对取算术平均值，保留零值，再将每个序列首日的均值设为 100。缩略图标出了 41 个城市、同期实际出行指数均值最高的 50 条有向连线及抽样台风路径。
+[城际出行图表](custom/sections/Mobility.tsx) 使用 Yan Zhang 和 Yuwen Lu 的[长三角城际出行项目数据](https://github.com/njuzhangyan/Inter_city_mobility_typhoon/tree/813c2b958e3573fb1b0b61a95763bd237d3d1c06/datasets)。[研究页](https://njuzhangyan.github.io/zh/research/) 提供计算方法与数据链接。
 
 PRISM 的原始许可见 [LICENSE](LICENSE)。研究数据、论文和其他外部资料按各自来源的使用条件处理。

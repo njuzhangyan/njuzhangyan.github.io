@@ -1,0 +1,74 @@
+type = "page"
+title = "个人简历"
+description = "张岩（Yan Zhang） · 城乡规划学"
+
+[[sections]]
+type = "links"
+links = [
+  { label = "下载英文简历（PDF）", icon = "download", url = "/Yan-Zhang-CV.pdf" },
+  { label = "邮件联系", icon = "mail", url = "mailto:yan_zhang@smail.nju.edu.cn" }
+]
+
+[[sections]]
+id = "education"
+type = "timeline"
+title = "教育经历"
+
+[[sections.items]]
+title = "联合培养博士研究生"
+subtitle = "伦敦大学学院（UCL）SpaceTimeLab"
+place = "英国伦敦"
+date = "2026 年 9 月至今"
+content = "获国家留学基金委资助，合作导师为 Tao Cheng 教授。"
+icon = "globe"
+
+[[sections.items]]
+title = "城乡规划学博士研究生"
+subtitle = "南京大学建筑与城市规划学院"
+place = "中国南京"
+date = "2024 年 9 月至今"
+content = "导师为翟国方教授，主要研究极端天气下不同空间尺度的人口流动韧性。"
+icon = "graduation-cap"
+
+[[sections.items]]
+title = "城市规划硕士"
+subtitle = "南京大学建筑与城市规划学院"
+date = "2018 年 9 月至 2021 年 6 月"
+content = "硕士论文以生态系统服务理论为基础，评估防洪服务的供需关系，并对不同情景下的变化进行预测。"
+icon = "graduation-cap"
+
+[[sections.items]]
+title = "人文地理与城乡规划本科"
+subtitle = "南京师范大学地理科学学院"
+date = "2014 年 9 月至 2018 年 6 月"
+content = "本科毕业论文研究江苏省水系景观格局。"
+icon = "graduation-cap"
+
+[[sections]]
+id = "practice"
+type = "timeline"
+title = "工作经历"
+
+[[sections.items]]
+title = "城乡规划师"
+subtitle = "江苏省城市规划设计研究院"
+date = "2021 年 7 月至 2024 年 6 月"
+content = "参与国土空间总体规划和控制性详细规划的编制，运用空间数据分析预测人口与城市发展趋势。具有注册城乡规划师资格。"
+icon = "briefcase-business"
+
+[[sections]]
+title = "专业技能"
+type = "markdown"
+content = """
+- **编程语言** · Python、MATLAB、R、Visual Basic
+- **空间分析、统计与设计工具** · ArcGIS、Origin、SPSS、CAD
+"""
+
+[[sections]]
+type = "links"
+links = [
+  { label = "期刊论文", icon = "book-open", url = "/publications" },
+  { label = "研究与规划项目", icon = "map", url = "/projects" },
+  { label = "学术活动", icon = "mic", url = "/activities" },
+  { label = "荣誉与奖学金", icon = "award", url = "/awards" }
+]

@@ -1,26 +1,25 @@
 [site]
 title = "Yan Zhang"
-description = "Research on intercity mobility, extreme weather and transport network resilience in the Yangtze River Delta."
+description = "Yan Zhang (张岩), PhD candidate in Urban and Rural Planning at Nanjing University and visiting PhD student at UCL SpaceTimeLab. Research on urban resilience, human mobility and climate hazards."
 url = "https://njuzhangyan.github.io"
 favicon = "/favicon.svg"
 
 [author]
 name = "Yan Zhang"
-title = "Human Mobility & Urban Networks"
-avatar = "/river.svg"
+aliases = ["Y. Zhang", "Zhang Y", "Y Zhang", "张岩"]
+title = "PhD Candidate in Urban and Rural Planning"
+institution = "Nanjing University\nVisiting PhD Student, UCL SpaceTimeLab"
+avatar = "/yan-zhang.jpg"
+avatar_link = "/cv"
 
 [social]
+email = "yan_zhang@smail.nju.edu.cn"
+google_scholar = "https://scholar.google.com/citations?user=4apPjr0AAAAJ&hl=en"
+orcid = "https://orcid.org/0000-0002-5076-1540"
+researchgate = "https://www.researchgate.net/profile/Yan-Zhang-605"
+linkedin = "https://www.linkedin.com/in/yan-zhang-524597440/?locale=zh"
 github = "https://github.com/njuzhangyan"
-
-[[links]]
-label = "Research project"
-icon = "network"
-url = "/research"
-
-[[links]]
-label = "Data and code"
-icon = "database"
-url = "/resources"
+cv = "/cv"
 
 [features]
 enable_likes = true
@@ -42,6 +41,14 @@ switcher = true
 zh = "中文"
 en = "English"
 
+[footer]
+show_date = false
+text = "© Yan Zhang"
+
+[[badges]]
+name = "In Chinese"
+color = "#64748b"
+
 [[navigation]]
 title = "About"
 type = "page"
@@ -49,16 +56,45 @@ target = "about"
 href = "/"
 
 [[navigation]]
-title = "Research"
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Projects"
+type = "page"
+target = "projects"
+href = "/projects"
+
+[[navigation]]
+title = "Academic Activities"
+type = "page"
+target = "activities"
+href = "/activities"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv"
+
+[[navigation]]
+title = "Mobility data"
 type = "page"
 target = "research"
 href = "/research"
+hidden = true
 
 [[navigation]]
 title = "Data & Code"
 type = "page"
 target = "resources"
 href = "/resources"
-
-[footer]
-show_date = false
+hidden = true

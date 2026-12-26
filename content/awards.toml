@@ -1,0 +1,69 @@
+type = "page"
+title = "Awards & Scholarships"
+
+[[sections]]
+type = "list"
+
+[[sections.items]]
+date = "2026"
+title = "National Scholarship"
+
+[[sections.items]]
+date = "2026"
+title = "Scholarship for Joint PhD Training"
+subtitle = "China Scholarship Council (CSC)"
+
+[[sections.items]]
+date = "2025"
+title = "Doctoral Candidates Excellence Scholarship, Second Prize"
+subtitle = "Nanjing University"
+
+[[sections.items]]
+date = "2025"
+title = "Effective Presentation Skills Award"
+subtitle = "City+2025@Oxford Committee"
+
+[[sections.items]]
+date = "2024"
+title = "Outstanding Report, 11th National Academic Forum for Doctoral Students in GIS"
+subtitle = "China Geographic Information Industry Association"
+
+[[sections.items]]
+date = "2023"
+title = "Outstanding Report, Annual Conference of the Planning and Standards Specialized Committee"
+subtitle = "China Disaster Prevention Association"
+
+[[sections.items]]
+date = "2023"
+title = "Jiangsu Excellent Territorial Spatial Planning Award, Third Prize"
+subtitle = "Jiangsu Provincial Department of Natural Resources"
+
+[[sections.items]]
+date = "2022"
+title = "Silver Award, Digital Application Scenario Innovation Competition"
+subtitle = "Jiangsu Provincial Planning and Design Group"
+
+[[sections.items]]
+date = "2020"
+title = "Postgraduate Scholarship, First Prize (top 10%)"
+subtitle = "Nanjing University"
+
+[[sections.items]]
+date = "2018"
+title = "Second Prize Scholarship (top 20%)"
+subtitle = "Nanjing Normal University"
+
+[[sections.items]]
+date = "2016–2017"
+title = "National Encouragement Scholarship (top 5%)"
+subtitle = "Ministry of Education of China"
+
+[[sections.items]]
+date = "2016"
+title = "Excellent Individual in Scientific Research and Innovation"
+subtitle = "Nanjing Normal University"
+
+[[sections.items]]
+date = "2015"
+title = "Second Prize, Energy Conservation and Emission Reduction Technology Competition"
+subtitle = "Nanjing Normal University"

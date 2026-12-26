@@ -1,0 +1,74 @@
+type = "page"
+title = "Curriculum Vitae"
+description = "Yan Zhang · Urban and Rural Planning"
+
+[[sections]]
+type = "links"
+links = [
+  { label = "Download CV (PDF)", icon = "download", url = "/Yan-Zhang-CV.pdf" },
+  { label = "Email", icon = "mail", url = "mailto:yan_zhang@smail.nju.edu.cn" }
+]
+
+[[sections]]
+id = "education"
+type = "timeline"
+title = "Education"
+
+[[sections.items]]
+title = "Visiting PhD Student"
+subtitle = "SpaceTimeLab, University College London"
+place = "London, UK"
+date = "Sep 2026 – Present"
+content = "Hosted by Prof. Tao Cheng. Supported by the China Scholarship Council’s joint PhD training programme."
+icon = "globe"
+
+[[sections.items]]
+title = "PhD Candidate in Urban and Rural Planning"
+subtitle = "School of Architecture and Urban Planning, Nanjing University"
+place = "Nanjing, China"
+date = "Sep 2024 – Present"
+content = "Supervised by Prof. Guofang Zhai. My research examines how extreme weather affects human mobility at different spatial scales."
+icon = "graduation-cap"
+
+[[sections.items]]
+title = "MS in Urban Planning"
+subtitle = "School of Architecture and Urban Planning, Nanjing University"
+date = "Sep 2018 – Jun 2021"
+content = "My thesis examined the supply of and demand for flood protection under different scenarios, drawing on ecosystem services theory."
+icon = "graduation-cap"
+
+[[sections.items]]
+title = "BE in Human Geography and Urban-Rural Planning"
+subtitle = "School of Geography, Nanjing Normal University"
+date = "Sep 2014 – Jun 2018"
+content = "My undergraduate thesis examined the landscape patterns of water systems in Jiangsu Province."
+icon = "graduation-cap"
+
+[[sections]]
+id = "practice"
+type = "timeline"
+title = "Professional Experience"
+
+[[sections.items]]
+title = "Urban Planner"
+subtitle = "Jiangsu Provincial Urban Planning and Design Institute"
+date = "Jul 2021 – Jun 2024"
+content = "I worked on master plans and regulatory plans, using spatial analysis to forecast population and development trends. I hold China’s national certification in urban and rural planning."
+icon = "briefcase-business"
+
+[[sections]]
+title = "Technical Skills"
+type = "markdown"
+content = """
+- **Programming** · Python, MATLAB, R, Visual Basic
+- **Spatial analysis, statistics and design** · ArcGIS, Origin, SPSS, CAD
+"""
+
+[[sections]]
+type = "links"
+links = [
+  { label = "Publications", icon = "book-open", url = "/publications" },
+  { label = "Projects", icon = "map", url = "/projects" },
+  { label = "Academic Activities", icon = "mic", url = "/activities" },
+  { label = "Awards", icon = "award", url = "/awards" }
+]

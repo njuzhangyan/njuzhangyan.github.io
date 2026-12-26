@@ -1,0 +1,60 @@
+type = "page"
+title = "项目"
+
+[[sections]]
+id = "research"
+title = "科研项目"
+type = "list"
+
+[[sections.items]]
+date = "2026 至今"
+title = "江苏省研究生科研与实践创新计划项目"
+subtitle = "项目负责人"
+
+[[sections.items]]
+date = "2023 至今"
+title = "城市系统韧性功能提升关键技术研究与应用"
+subtitle = "国家重点研发计划"
+
+[[sections.items]]
+date = "2022–2024"
+title = "以县城为重要载体的就地城镇化模式研究"
+
+[[sections.items]]
+date = "2020"
+title = "南京市韧性城市建设研究"
+
+[[sections.items]]
+date = "2020"
+title = "滁州市城市安全与韧性研究"
+
+[[sections]]
+id = "planning"
+title = "规划实践"
+type = "list"
+
+[[sections.items]]
+date = "2025.04 至今"
+title = "包头市白云鄂博矿区综合应急体系建设"
+
+[[sections.items]]
+date = "2023–2024"
+title = "启东市中心城区社区生活圈规划"
+
+[[sections.items]]
+date = "2021–2024"
+title = "溧阳市、滨海县、张家港市国土空间总体规划"
+
+[[sections.items]]
+date = "2021"
+title = "江苏省张家港市城市规划评估"
+
+[[sections.items]]
+date = "2019–2020"
+title = "金湖县应急避难场所规划"
+
+[[sections]]
+id = "data"
+title = "研究数据"
+type = "markdown"
+content = "张岩与鲁钰雯共同整理了长三角 41 座城市的逐日出行指数。[查看台风“贝碧嘉”期间的城际出行变化](/research)。"

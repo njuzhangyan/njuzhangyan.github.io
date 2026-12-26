@@ -65,25 +65,40 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   await page.locator('html[data-theme="dark"]').waitFor();
   await page.reload();
   await page.locator('html[data-theme="dark"]').waitFor();
-  await nav.getByRole('link', { name: 'Research', exact: true }).click();
-  await page.waitForURL(server.url + 'research/');
+  assert.equal(await page.locator('#featured h3 a').count(), 3);
+  await page.locator('#news').getByText('National Scholarship', { exact: true }).waitFor();
+  await nav.getByRole('link', { name: 'Academic Activities', exact: true }).click();
+  await page.waitForURL(server.url + 'activities/');
+  await page.getByRole('heading', { name: 'Conference Presentations' }).waitFor();
+  await page.getByRole('heading', { name: 'Conference Papers' }).waitFor();
+  await nav.getByRole('link', { name: 'Awards', exact: true }).click();
+  await page.waitForURL(server.url + 'awards/');
+  await page.getByText('National Scholarship', { exact: true }).waitFor();
+  await nav.getByRole('link', { name: 'Publications', exact: true }).click();
+  await page.waitForURL(server.url + 'publications/');
   await nav.locator('summary[title="English"]').click();
   await nav.locator('a[hreflang="zh"]').click();
-  await page.waitForURL(server.url + 'zh/research/');
-  await page.getByRole('slider', { name: '查看每日指数' }).waitFor();
-  await nav.getByRole('link', { name: '数据与代码', exact: true }).click();
-  await page.waitForURL(server.url + 'zh/resources/');
-  await page.locator('a[href$="real_links_2024.csv"]').waitFor();
+  await page.waitForURL(server.url + 'zh/publications/');
+  await nav.getByRole('link', { name: '荣誉', exact: true }).click();
+  await page.waitForURL(server.url + 'zh/awards/');
+  await page.getByText('国家奖学金', { exact: true }).waitFor();
   await checkWidth(page);
+  await nav.getByRole('link', { name: '简历', exact: true }).click();
+  await page.waitForURL(server.url + 'zh/cv/');
+  const cv = page.locator('a[href$="Yan-Zhang-CV.pdf"]');
+  await cv.waitFor();
+  const pdf = await page.request.get(await cv.evaluate((a: HTMLAnchorElement) => a.href));
+  assert.equal(pdf.status(), 200);
+  assert.equal((await pdf.body()).subarray(0, 5).toString(), '%PDF-');
   await nav.getByRole('link', { name: '关于我', exact: true }).click();
   await page.waitForURL(server.url + 'zh/');
   await page.locator('.profile h1').waitFor();
 });
 
-test('Research link, pointer and keyboard selection, accessible values', async (t) => {
+test('Mobility study, pointer and keyboard selection, accessible values', async (t) => {
   const page = await visit(t);
-  await page.locator('#featured a[href$="#daily"]').click();
-  await page.waitForURL(server.url + 'research/#daily');
+  await page.goto(server.url + 'research/');
+  await page.locator('nav button[aria-label]').waitFor();
   const chart = page.getByRole('slider');
   await chart.click();
   assert.equal(await chart.getAttribute('aria-valuenow'), '13');
@@ -102,8 +117,18 @@ test('Research link, pointer and keyboard selection, accessible values', async (
 test('Chinese mobile layout, menu and touch navigation', async (t) => {
   const page = await visit(t, true);
   const menu = page.locator('nav summary[aria-label]');
+  const profile = page.locator('.profile');
+  assert.equal(await profile.locator('a[title="LinkedIn"]').getAttribute('href'),
+    'https://www.linkedin.com/in/yan-zhang-524597440/?locale=zh');
+  assert.equal(await profile.locator('a[title="Google Scholar"]').getAttribute('href'),
+    'https://scholar.google.com/citations?user=4apPjr0AAAAJ&hl=zh-CN');
+  assert.equal(await profile.locator('a[title="ResearchGate"]').getAttribute('href'),
+    'https://www.researchgate.net/profile/Yan-Zhang-605');
+  const sheet = page.locator('nav .menu-sheet');
   await menu.tap();
-  await page.locator('nav .menu-sheet').getByRole('link', { name: '研究项目' }).tap();
+  await sheet.getByRole('link', { name: '项目' }).tap();
+  await page.waitForURL(server.url + 'zh/projects/');
+  await page.locator('#data a[href$="research/"]').tap();
   await page.waitForURL(server.url + 'zh/research/');
   const chart = page.getByRole('slider');
   await chart.tap();
@@ -111,8 +136,13 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
   await page.locator('#daily details summary').tap();
   await checkWidth(page);
   await menu.tap();
-  await page.locator('nav .menu-sheet').getByRole('link', { name: '数据与代码' }).tap();
-  await page.waitForURL(server.url + 'zh/resources/');
-  await page.locator('a[href$="will_links_2024.csv"]').waitFor();
+  await sheet.getByRole('link', { name: '论文' }).tap();
+  await page.waitForURL(server.url + 'zh/publications/');
+  await page.getByPlaceholder('搜索论文...').fill('贝碧嘉');
+  await page.locator('h3 a[href$="zhang2026shanghai/"]').waitFor();
+  await page.locator('h3 a[href$="zhang2025multiphase/"]').waitFor({ state: 'hidden' });
+  await checkWidth(page);
+  await page.locator('h3 a[href$="zhang2026shanghai/"]').tap();
+  await page.waitForURL(server.url + 'zh/publications/zhang2026shanghai/');
   await checkWidth(page);
 });

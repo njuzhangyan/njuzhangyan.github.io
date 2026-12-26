@@ -1,0 +1,38 @@
+type = "page"
+title = "学术活动"
+
+[[sections]]
+id = "presentations"
+title = "会议报告"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+date = "2025"
+title = "极端天气下城市内部人口流动韧性格局的尺度效应"
+subtitle = "第八届跨学科城市研究国际会议"
+content = "张岩 · 口头报告 · 英国牛津"
+
+[[sections.items]]
+date = "2024"
+title = "气候变化背景下极端降雨对城市群系统的非均衡影响"
+subtitle = "第十一届全国高校地理信息科学博士生学术论坛"
+content = "张岩 · 口头报告 · 中国南京"
+
+[[sections]]
+id = "papers"
+title = "会议论文"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+date = "2024"
+title = "县域统筹视角下总体规划建设指标的传导机制"
+subtitle = "中国城市规划年会"
+content = "张岩 · 中文会议论文"
+
+[[sections.items]]
+date = "2022"
+title = "基于多源数据的城市医疗系统韧性评估"
+subtitle = "中国城市规划年会"
+content = "张岩 · 中文会议论文"

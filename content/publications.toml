@@ -1,0 +1,9 @@
+type = "publication"
+title = "Publications"
+description = "Journal articles on urban resilience, transport systems and climate risk. See also [academic activities](/activities) and [Google Scholar](https://scholar.google.com/citations?user=4apPjr0AAAAJ&hl=en)."
+source = "publications.bib"
+filters = ["search", "year"]
+max_authors = 8
+short_venues = false
+paper_pages = true
+group_by = "year"

@@ -1,0 +1,38 @@
+type = "page"
+title = "Academic Activities"
+
+[[sections]]
+id = "presentations"
+title = "Conference Presentations"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+date = "2025"
+title = "Scaling Effects of Intra-city Human Mobility Resilience Patterns under Extreme Weather"
+subtitle = "8th International Conference on Interdisciplinary Urban Studies"
+content = "Yan Zhang · Oral presentation · Oxford, UK"
+
+[[sections.items]]
+date = "2024"
+title = "Uneven Impacts of Extreme Rainfall on Urban Agglomeration Systems under Climate Change"
+subtitle = "11th National Doctoral Student Forum on GIS"
+content = "Yan Zhang · Oral presentation · Nanjing, China"
+
+[[sections]]
+id = "papers"
+title = "Conference Papers"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+date = "2024"
+title = "Transfer Mechanism of Master Plan Construction Indicators under the Perspective of County Co-ordination"
+subtitle = "Annual Conference of the Urban Planning Society of China"
+content = "Yan Zhang · Conference paper in Chinese"
+
+[[sections.items]]
+date = "2022"
+title = "Resilience Assessment of Urban Medical System Based on Multi-source Data"
+subtitle = "Annual Conference of the Urban Planning Society of China"
+content = "Yan Zhang · Conference paper in Chinese"

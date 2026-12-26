@@ -1,0 +1,60 @@
+type = "page"
+title = "Projects"
+
+[[sections]]
+id = "research"
+title = "Research Projects"
+type = "list"
+
+[[sections.items]]
+date = "2026–Present"
+title = "Jiangsu Province Graduate Research and Innovation Practice Program"
+subtitle = "Project lead"
+
+[[sections.items]]
+date = "2023–Present"
+title = "Research and application of key technologies for enhancing urban system resilience"
+subtitle = "National Key R&D Program of China"
+
+[[sections.items]]
+date = "2022–2024"
+title = "Patterns of local urbanization centred on county seats"
+
+[[sections.items]]
+date = "2020"
+title = "Building urban resilience in Nanjing"
+
+[[sections.items]]
+date = "2020"
+title = "Urban safety and resilience in Chuzhou"
+
+[[sections]]
+id = "planning"
+title = "Planning Practice"
+type = "list"
+
+[[sections.items]]
+date = "Apr 2025–Present"
+title = "Comprehensive emergency management system for Baiyun District, Baotou"
+
+[[sections.items]]
+date = "2023–2024"
+title = "Community life circle planning for central Qidong"
+
+[[sections.items]]
+date = "2021–2024"
+title = "Territorial spatial master plans for Liyang, Binhai and Zhangjiagang"
+
+[[sections.items]]
+date = "2021"
+title = "Urban planning assessment for Zhangjiagang, Jiangsu"
+
+[[sections.items]]
+date = "2019–2020"
+title = "Emergency shelter planning for Jinhu County"
+
+[[sections]]
+id = "data"
+title = "Research Data"
+type = "markdown"
+content = "Yan Zhang and Yuwen Lu compiled daily travel indices for 41 cities in the Yangtze River Delta. [Explore intercity mobility during Typhoon Bebinca](/research)."

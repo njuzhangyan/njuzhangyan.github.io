@@ -2,34 +2,20 @@ type = "about"
 title = "About"
 
 [profile]
-research_interests = [
-  "Human mobility",
-  "Urban networks",
-  "Resilience to extreme weather"
-]
+research_interests = ["Urban resilience", "Transportation and human mobility", "Climate hazards and disaster risk reduction"]
 
 [[sections]]
 id = "about"
 type = "markdown"
-source = "bio.md"
 title = "About"
+source = "bio.md"
 
 [[sections]]
 id = "featured"
-type = "cards"
-title = "Featured Research"
-
-[[sections.items]]
-title = "Intercity mobility during Typhoon Bebinca"
-subtitle = "Yan Zhang and Yuwen Lu"
-image = "/bebinca.svg"
-link = "/research"
-width = "full"
-content = "We compare daily travel intentions and actual travel across 1,640 directed links between 41 cities in the Yangtze River Delta."
-links = [
-  { label = "Explore the data", url = "/research#daily", icon = "chart-line" },
-  { label = "GitHub", url = "https://github.com/njuzhangyan/Inter_city_mobility_typhoon", icon = "github" },
-]
+type = "publications"
+title = "Selected Publications"
+filter = "selected"
+limit = 3
 
 [[sections]]
 id = "news"
