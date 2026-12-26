@@ -1,6 +1,6 @@
 type = "page"
 title = "学术活动"
-description = "教学、学术报告、工作坊、公众交流与学术服务。"
+description = "包括学术报告、Workshop 交流、科普传播、教学与学术服务。"
 
 [[sections]]
 id = "activity-index"
