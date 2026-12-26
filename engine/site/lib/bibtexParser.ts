@@ -56,7 +56,7 @@ const NOTE_OF_PROGRAM = /^(_?eprint|arxiv|comment|publisher|number|issue|num pag
 const statuses: PublicationStatus[] = ['published', 'accepted', 'under-review', 'submitted', 'in-preparation', 'draft'];
 
 // Fields that say something to PRISM, but nothing to people who cite the paper
-const PRISM_FIELDS = ['selected', 'preview', 'description', 'keywords', 'status', 'pdfurl', 'badges', 'venue_short'];
+const PRISM_FIELDS = ['selected', 'preview', 'description', 'abstract', 'keywords', 'status', 'pdfurl', 'badges', 'venue_short'];
 
 /** Notes, folders and paths that reference managers keep for their user */
 const PRIVATE_FIELDS = /^(file|localfile|local-url|annote|annotation|comments?|owner|username|groups|timestamp|creationdate|modificationdate|readstatus|ranking|relevance|priority|printed|qualityassured|(mendeley|bdsk|date)-.*)$/;

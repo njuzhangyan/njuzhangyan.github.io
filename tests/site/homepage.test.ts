@@ -74,7 +74,11 @@ test('journal papers have matching detail pages and Chinese records use Chinese 
       assert.ok(markup.includes(prefix ? '查看大图' : 'View figure'), file);
       const citation = markup.match(/<pre[^>]*>([\s\S]*?)<\/pre>/)?.[1];
       assert.ok(citation, file);
-      assert.doesNotMatch(citation, /(?:description|figure|preview)\s*=/);
+      assert.doesNotMatch(citation, /(?:abstract|description|figure|preview)\s*=/);
+      assert.ok(markup.includes('name="citation_title"'), file);
+      const abstract = prefix ? paper.abstract : english.abstract;
+      assert.ok(abstract.length > (prefix ? paper.description : english.description).length, id);
+      assert.ok(markup.includes(abstract.slice(0, 24)), file);
       if (prefix && paper.badges === 'In Chinese') {
         for (const name of [paper.title, paper.journal, ...paper.author.split(' and ')]) {
           assert.match(name, /\p{Script=Han}/u);

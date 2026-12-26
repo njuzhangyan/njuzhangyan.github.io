@@ -227,6 +227,44 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
 });
 
 for (const zh of [false, true]) {
+  test(`Abstracts expand in place and collapse independently (${zh ? 'zh' : 'en'})`, async (t) => {
+    const page = await visit(t, zh);
+    const base = server.url + (zh ? 'zh/' : '');
+    const name = zh ? '摘要' : 'Abstract';
+    const featured = page.locator('#featured');
+    const toggles = page.getByRole('button', { name, exact: true });
+    assert.equal(await toggles.count(), await featured.locator('.card').count());
+    await page.goto(base + 'publications/');
+    const cards = page.locator('main .card');
+    assert.equal(await toggles.count(), await cards.count());
+    const first = toggles.first();
+    const second = toggles.nth(1);
+    const panel = cards.first().locator('.overflow-hidden p').first();
+    assert.equal(await first.getAttribute('aria-expanded'), 'false');
+    if (zh) await first.tap();
+    else await first.click();
+    await panel.waitFor();
+    assert.equal(await first.getAttribute('aria-expanded'), 'true');
+    assert.equal(await second.getAttribute('aria-expanded'), 'false');
+    assert.ok((await panel.innerText()).length > 50);
+    await checkWidth(page);
+    await first.press('Enter');
+    await panel.waitFor({ state: 'detached' });
+    assert.equal(page.url(), base + 'publications/');
+    await page.goto(base + 'activities/#papers');
+    const papers = page.locator('#papers .card');
+    assert.equal(await papers.locator('summary').count(), await papers.count());
+    for (const item of await papers.all()) {
+      const summary = item.locator('summary');
+      assert.equal(await summary.innerText(), name);
+      await summary.click();
+      await item.locator('details[open] p').first().waitFor();
+      await checkWidth(page);
+      await summary.click();
+      assert.equal(await item.locator('details[open]').count(), 0);
+    }
+  });
+
   test(`Authorship filter with year, search and shared URLs (${zh ? 'zh' : 'en'})`, async (t) => {
     const page = await visit(t, zh);
     const url = server.url + (zh ? 'zh/' : '') + 'publications/';

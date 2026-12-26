@@ -93,15 +93,19 @@ export default function PaperCard({ paper, options, number, embedded, heading: H
 
                 <div className="flex flex-wrap gap-2 mt-auto">
                     {paper.links.map((link) => <PaperLink key={link.field} link={link} paper={paper} />)}
-                    {paper.abstract && (
-                        <PaperToggle {...shows(paper, 'abstract')} icon={DocumentTextIcon} active={showsAbstract} onClick={() => setShowsAbstract(!showsAbstract)}>
-                            {messages.abstract}
-                        </PaperToggle>
-                    )}
-                    {paper.bibtex && (
-                        <PaperToggle {...shows(paper, 'source')} icon={BookOpenIcon} active={showsBibtex} onClick={() => setShowsBibtex(!showsBibtex)}>
-                            {messages.bibtex}
-                        </PaperToggle>
+                    {(paper.abstract || paper.bibtex) && (
+                        <div className="flex flex-wrap gap-2">
+                            {paper.abstract && (
+                                <PaperToggle {...shows(paper, 'abstract')} icon={DocumentTextIcon} active={showsAbstract} onClick={() => setShowsAbstract(!showsAbstract)}>
+                                    {messages.abstract}
+                                </PaperToggle>
+                            )}
+                            {paper.bibtex && (
+                                <PaperToggle {...shows(paper, 'source')} icon={BookOpenIcon} active={showsBibtex} onClick={() => setShowsBibtex(!showsBibtex)}>
+                                    {messages.bibtex}
+                                </PaperToggle>
+                            )}
+                        </div>
                     )}
                 </div>
 
