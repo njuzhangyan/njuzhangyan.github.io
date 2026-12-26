@@ -18,9 +18,10 @@ type = "cards"
 columns = 1
 
 [[sections.items]]
-date = "2026.06"
-title = "城市出行网络韧性的涌现特征与关键结构识别"
-subtitle = "中国城市地理学术年会 · 专题 25"
+date = "2026.06.28"
+title = "城市出行网络韧性的涌现特征与关键结构识别研究——以南京市为例"
+subtitle = "2026 年中国城市地理学术年会"
+place = "专题 25 · 城市交通出行研究的新视角与新方法"
 content = "张岩 · 口头报告 · 陕西·西安"
 
 [[sections.items]]

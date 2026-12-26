@@ -77,6 +77,14 @@
 
 /* Give long project and conference titles the full width of a phone. */
 @media screen and (max-width: 35rem) {
+  #presentations .card-body {
+    padding-inline: 1rem;
+  }
+
+  #presentations .card-body p {
+    text-wrap: balance;
+  }
+
   :is(#lead, #presentations, #lectures, #papers) .card-body .flex.justify-between {
     flex-direction: column-reverse;
     gap: .5rem;

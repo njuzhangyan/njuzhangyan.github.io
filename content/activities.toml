@@ -18,9 +18,10 @@ type = "cards"
 columns = 1
 
 [[sections.items]]
-date = "Jun 2026"
-title = "Emergent Properties of Urban Mobility Network Resilience and the Identification of Key Structures"
-subtitle = "China Urban Geography Annual Conference · Session 25"
+date = "28 Jun 2026"
+title = "Emergent Properties of Urban Mobility Network Resilience and the Identification of Key Structures: A Case Study of Nanjing"
+subtitle = "2026 China Urban Geography Annual Conference"
+place = "Session 25 · New Perspectives and Methods in Urban Mobility Research"
 content = "Yan Zhang · Oral presentation · Shaanxi · Xi’an"
 
 [[sections.items]]
