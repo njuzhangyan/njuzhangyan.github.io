@@ -58,3 +58,22 @@
 
   h1.text-4xl { font-size: clamp(1.65rem, 6vw, 2.25rem); }
 }
+
+/* Give long project and conference titles the full width of a phone. */
+@media screen and (max-width: 35rem) {
+  :is(#lead, #presentations, #papers) .card-body .flex.justify-between {
+    flex-direction: column-reverse;
+    gap: .5rem;
+  }
+
+  :is(#lead, #presentations, #papers) .card-body .flex.justify-between > span {
+    margin-left: 0;
+    max-width: 100%;
+  }
+
+  :is(#lead, #presentations, #papers) .card-body h3 {
+    font-size: 1.1rem;
+    line-height: 1.55;
+    text-wrap: balance;
+  }
+}

@@ -2,14 +2,28 @@ type = "page"
 title = "项目"
 
 [[sections]]
-id = "research"
-title = "科研项目"
-type = "list"
+id = "lead"
+title = "主持项目"
+type = "cards"
+columns = 1
 
 [[sections.items]]
 date = "2026 至今"
-title = "江苏省研究生科研与实践创新计划项目"
-subtitle = "项目负责人"
+title = "城市出行网络韧性的尺度涌现特征及驱动机制研究"
+subtitle = "项目负责人 · 江苏省研究生科研实践创新计划项目"
+place = "项目编号 26CXJH0409"
+content = "全市出行总量恢复后，各片区之间的联系也恢复了吗？我在不同空间尺度上比较城市出行网络受到冲击后的表现，研究局部出行联系的变化如何共同塑造整个网络的韧性，以及哪些因素驱动这一过程。"
+
+[[sections.items]]
+date = "2023–2024"
+title = "启东市中心城区社区生活圈规划"
+subtitle = "项目负责人 · 规划实践"
+content = "居民从家出发，能否方便地到达日常需要的公共服务设施？我负责启东市中心城区的社区生活圈规划，关注如何根据居民的日常活动范围划分生活圈、安排服务设施。"
+
+[[sections]]
+id = "research"
+title = "其他科研项目"
+type = "list"
 
 [[sections.items]]
 date = "2023 至今"
@@ -30,17 +44,12 @@ title = "滁州市城市安全与韧性研究"
 
 [[sections]]
 id = "planning"
-title = "规划实践"
+title = "其他规划实践"
 type = "list"
 
 [[sections.items]]
 date = "2025.04 至今"
 title = "包头市白云鄂博矿区综合应急体系建设"
-
-[[sections.items]]
-date = "2023–2024"
-title = "启东市中心城区社区生活圈规划"
-subtitle = "项目负责人"
 
 [[sections.items]]
 date = "2021–2024"

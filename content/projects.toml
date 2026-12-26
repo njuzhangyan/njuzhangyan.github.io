@@ -2,14 +2,28 @@ type = "page"
 title = "Projects"
 
 [[sections]]
-id = "research"
-title = "Research Projects"
-type = "list"
+id = "lead"
+title = "Project Leadership"
+type = "cards"
+columns = 1
 
 [[sections.items]]
 date = "2026–Present"
-title = "Jiangsu Province Graduate Research and Innovation Practice Program"
-subtitle = "Project Lead"
+title = "The Emergence and Drivers of Urban Mobility Network Resilience Across Spatial Scales"
+subtitle = "Project Lead · Jiangsu Province Graduate Research and Innovation Practice Program"
+place = "Project No. 26CXJH0409"
+content = "When trips across a city return to their usual volume, have connections between neighbourhoods also recovered? I compare how mobility networks respond to disruption at different spatial scales and study how local changes combine to shape the resilience of the wider network."
+
+[[sections.items]]
+date = "2023–2024"
+title = "Community Life Circle Planning for Central Qidong"
+subtitle = "Project Lead · Planning Practice"
+content = "How easily can residents reach everyday services from home? I led the planning of community life circles in central Qidong, focusing on how residents’ daily journeys can inform neighbourhood boundaries and the location of public services."
+
+[[sections]]
+id = "research"
+title = "Other Research Projects"
+type = "list"
 
 [[sections.items]]
 date = "2023–Present"
@@ -30,17 +44,12 @@ title = "Urban safety and resilience in Chuzhou"
 
 [[sections]]
 id = "planning"
-title = "Planning Practice"
+title = "Other Planning Projects"
 type = "list"
 
 [[sections.items]]
 date = "Apr 2025–Present"
 title = "Comprehensive emergency management system for Baiyun District, Baotou"
-
-[[sections.items]]
-date = "2023–2024"
-title = "Community life circle planning for central Qidong"
-subtitle = "Project Lead"
 
 [[sections.items]]
 date = "2021–2024"

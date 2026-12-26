@@ -73,14 +73,22 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   assert.deepEqual(await nav.locator('[data-nav-href]').allTextContents(),
     ['About', 'Publications', 'Projects', 'Academic Activities', 'Awards', 'CV']);
   assert.equal(await page.locator('#featured h3 a').count(), 3);
-  await page.locator('#news').getByText('National Scholarship', { exact: true }).waitFor();
+  await page.locator('#news').getByText('National Scholarship for Graduate Students', { exact: true }).waitFor();
+  assert.match(await page.locator('#news').innerText(), /qualifying examination.*Excellent/);
+  await page.locator('#about a[href$="projects/#lead"]').click();
+  await page.waitForURL(server.url + 'projects/#lead');
+  assert.equal(await page.locator('#lead .card').count(), 2);
+  assert.match(await page.locator('#lead .card').first().innerText(), /26CXJH0409/);
   await nav.getByRole('link', { name: 'Academic Activities', exact: true }).click();
   await page.waitForURL(server.url + 'activities/');
   await page.getByRole('heading', { name: 'Conference Presentations' }).waitFor();
   await page.getByRole('heading', { name: 'Conference Papers' }).waitFor();
+  const oxford = await page.locator('#presentations .card').first().innerText();
+  assert.match(oxford, /Graduate School of Nanjing University/);
+  assert.match(oxford, /Travel Grant/);
   await nav.getByRole('link', { name: 'Awards', exact: true }).click();
   await page.waitForURL(server.url + 'awards/');
-  await page.getByText('National Scholarship', { exact: true }).waitFor();
+  await page.getByText('National Scholarship for Graduate Students', { exact: true }).waitFor();
   await nav.getByRole('link', { name: 'Publications', exact: true }).click();
   await page.waitForURL(server.url + 'publications/');
   await nav.locator('summary[title="English"]').click();
@@ -88,7 +96,7 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   await page.waitForURL(server.url + 'zh/publications/');
   await nav.getByRole('link', { name: '奖项', exact: true }).click();
   await page.waitForURL(server.url + 'zh/awards/');
-  await page.getByText('国家奖学金', { exact: true }).waitFor();
+  await page.getByText('研究生国家奖学金', { exact: true }).waitFor();
   await checkWidth(page);
   await nav.getByRole('link', { name: '简历', exact: true }).click();
   await page.waitForURL(server.url + 'zh/cv/');
@@ -137,6 +145,12 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
     ['关于我', '论文', '项目', '学术活动', '奖项', '简历']);
   await sheet.getByRole('link', { name: '项目' }).tap();
   await page.waitForURL(server.url + 'zh/projects/');
+  const projects = page.locator('#lead .card');
+  assert.equal(await projects.count(), 2);
+  assert.match(await projects.first().innerText(), /不同空间尺度/);
+  assert.match(await projects.first().innerText(), /项目编号 26CXJH0409/);
+  assert.match(await projects.last().innerText(), /启东市中心城区社区生活圈规划/);
+  await checkWidth(page);
   await page.locator('#data a[href$="research/"]').tap();
   await page.waitForURL(server.url + 'zh/research/');
   const chart = page.getByRole('slider');

@@ -5,8 +5,13 @@ title = "奖项"
 type = "list"
 
 [[sections.items]]
-date = "2026"
-title = "国家奖学金"
+date = "2026.11"
+title = "入选博士研究生“铸剑计划”B 第一阶段"
+subtitle = "南京大学"
+
+[[sections.items]]
+date = "2026.10"
+title = "研究生国家奖学金"
 
 [[sections.items]]
 date = "2026"
@@ -21,6 +26,11 @@ subtitle = "南京大学"
 [[sections.items]]
 date = "2025"
 title = "优秀演讲技巧奖（Effective Presentation Skills Award）"
+subtitle = "City+2025@Oxford 组委会"
+
+[[sections.items]]
+date = "2025"
+title = "会议差旅资助（Travel Grant）"
 subtitle = "City+2025@Oxford 组委会"
 
 [[sections.items]]
