@@ -29,7 +29,7 @@ export interface PaperListOptions {
     order?: 'newest' | 'oldest' | 'file';
     group_by?: 'year' | 'type';
     /** What visitors can search and choose. Search, year and type if left out. */
-    filters?: Array<'search' | 'year' | 'type' | 'keywords'>;
+    filters?: Array<'search' | 'year' | 'type' | 'keywords' | 'authorship'>;
     /** Counts upwards, or down to 1 for the last paper */
     numbering?: 'up' | 'down';
     previews?: 'crop' | 'square' | 'whole' | 'none';

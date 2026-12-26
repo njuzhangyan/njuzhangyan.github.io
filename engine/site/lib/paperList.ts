@@ -6,16 +6,18 @@ import { fold } from './letters.ts';
 export interface PaperChoice {
   query: string;
   year: string;
+  authorship: string;
   type: string;
   keyword: string;
 }
 
-export const everything: PaperChoice = { query: '', year: '', type: '', keyword: '' };
+export const everything: PaperChoice = { query: '', year: '', authorship: '', type: '', keyword: '' };
 
 /** Names in the address, such as ?q=quantum&year=2025, by the filter that a list can offer. */
 const IN_ADDRESS = {
   search: ['query', 'q'],
   year: ['year', 'year'],
+  authorship: ['authorship', 'authorship'],
   type: ['type', 'type'],
   keywords: ['keyword', 'keyword'],
 } as const;
@@ -23,7 +25,9 @@ const IN_ADDRESS = {
 /** What the address says about a list. Leaves out filters that the list does not have, because nobody could remove them. */
 export function readChoice(search: string, filters: PaperFilter[]): PaperChoice {
   const values = new URLSearchParams(search);
-  return { ...everything, ...Object.fromEntries(filters.map((filter) => [IN_ADDRESS[filter][0], values.get(IN_ADDRESS[filter][1]) ?? ''])) };
+  const choice = { ...everything, ...Object.fromEntries(filters.map((filter) => [IN_ADDRESS[filter][0], values.get(IN_ADDRESS[filter][1]) ?? ''])) };
+  if (choice.authorship !== 'first' && choice.authorship !== 'other') choice.authorship = '';
+  return choice;
 }
 
 export function addressWith(address: string, choice: PaperChoice): string {
@@ -72,9 +76,18 @@ function searchTextOf(paper: Publication): string {
   return text;
 }
 
-export function filterPapers(papers: Publication[], { query, year, type, keyword }: PaperChoice): Publication[] {
+/** The site owner's position in the byline. Unmatched names and editor lists stay in All only. */
+function authorshipOf(paper: Publication) {
+  if (paper.areEditors) return;
+  const index = paper.authors.findIndex((author) => author.isHighlighted);
+  if (index < 0) return;
+  return index === 0 ? 'first' : 'other';
+}
+
+export function filterPapers(papers: Publication[], { query, year, authorship, type, keyword }: PaperChoice): Publication[] {
   return papers.filter((paper) =>
     (!year || String(paper.year) === year) &&
+    (!authorship || authorshipOf(paper) === authorship) &&
     (!type || paper.type === type) &&
     (!keyword || paper.keywords?.some((own) => fold(own) === fold(keyword))) &&
     (!query || includesWords(searchTextOf(paper), query)));

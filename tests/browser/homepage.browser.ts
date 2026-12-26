@@ -225,3 +225,45 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
   assert.match(await page.locator('article section').first().innerText(), /中心城区和远郊/);
   await checkWidth(page);
 });
+
+for (const zh of [false, true]) {
+  test(`Authorship filter with year, search and shared URLs (${zh ? 'zh' : 'en'})`, async (t) => {
+    const page = await visit(t, zh);
+    const url = server.url + (zh ? 'zh/' : '') + 'publications/';
+    await page.goto(url);
+    const filters = page.getByRole('button', { name: zh ? '筛选' : 'Filters', exact: true });
+    const group = page.getByRole('group', { name: zh ? '作者身份' : 'Authorship' });
+    const years = page.getByRole('group', { name: zh ? '年份' : 'Year' });
+    const first = group.getByRole('button', { name: zh ? '第一作者' : 'First author' });
+    const other = group.getByRole('button', { name: zh ? '其他作者' : 'Co-author' });
+    const all = zh ? '全部' : 'All';
+    const titles = page.locator('main .card h3 a');
+    const links = () => titles.evaluateAll(nodes => nodes.map(node => node.getAttribute('href')));
+    // Read the bylines before applying a filter, including English papers on the Chinese page.
+    const bylines = await page.locator('main .card').evaluateAll(cards => cards.map(card => ({
+      link: card.querySelector('h3 a')!.getAttribute('href'),
+      first: /^(Yan Zhang|张岩)(,|$)/.test(card.querySelector('p')!.textContent!),
+    })));
+    assert.ok(bylines.some(p => p.first) && bylines.some(p => !p.first));
+    await filters.click();
+    await first.click();
+    assert.deepEqual(await links(), bylines.filter(p => p.first).map(p => p.link));
+    await page.waitForURL(url + '?authorship=first');
+    await page.reload();
+    await group.getByRole('button', { name: zh ? '第一作者' : 'First author', pressed: true }).waitFor();
+    await other.click();
+    assert.deepEqual(await links(), bylines.filter(p => !p.first).map(p => p.link));
+    await years.getByRole('button', { name: '2025' }).click();
+    const search = page.getByRole('textbox', { name: zh ? '搜索论文...' : 'Search publications...' });
+    await search.fill(zh ? '京津冀' : 'Tianjin');
+    assert.equal(await titles.count(), 1);
+    assert.match((await titles.getAttribute('href'))!, /zhao2025population\/$/);
+    await group.getByRole('button', { name: all }).click();
+    assert.equal(await titles.count(), 2);
+    await search.fill('');
+    await years.getByRole('button', { name: all }).click();
+    await page.waitForURL(url);
+    assert.deepEqual(await links(), bylines.map(p => p.link));
+    await checkWidth(page);
+  });
+}

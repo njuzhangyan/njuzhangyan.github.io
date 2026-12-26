@@ -40,6 +40,9 @@ export interface LocaleMessages {
     searchPlaceholder: string;
     filters: string;
     year: string;
+    authorship: string;
+    firstAuthor: string;
+    coAuthor: string;
     type: string;
     noResults: string;
     /** How many papers a search has found */
@@ -168,6 +171,9 @@ const en: LocaleMessages = {
     searchPlaceholder: 'Search publications...',
     filters: 'Filters',
     year: 'Year',
+    authorship: 'Authorship',
+    firstAuthor: 'First author',
+    coAuthor: 'Co-author',
     type: 'Type',
     noResults: 'No publications found matching your criteria.',
     count: '{count} publications',
@@ -322,6 +328,9 @@ const zh: LocaleMessages = {
     searchPlaceholder: '搜索论文...',
     filters: '筛选',
     year: '年份',
+    authorship: '作者身份',
+    firstAuthor: '第一作者',
+    coAuthor: '其他作者',
     type: '类型',
     noResults: '未找到符合条件的论文。',
     count: '{count} 篇论文',

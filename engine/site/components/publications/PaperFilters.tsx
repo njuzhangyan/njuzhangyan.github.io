@@ -1,6 +1,6 @@
 import { useMemo, useState, type ComponentType, type SVGProps } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { BookOpenIcon, CalendarIcon, FunnelIcon, HashtagIcon, MagnifyingGlassIcon, XMarkIcon } from '@heroicons/react/24/outline';
+import { BookOpenIcon, CalendarIcon, FunnelIcon, HashtagIcon, MagnifyingGlassIcon, UserGroupIcon, XMarkIcon } from '@heroicons/react/24/outline';
 import { useMessages } from '@/lib/i18n/useMessages';
 import { countValues, type PaperChoice, type PaperFilter } from '@/lib/paperList';
 import { cn } from '@/lib/utils';
@@ -53,9 +53,9 @@ interface PaperFiltersProps {
 export default function PaperFilters({ papers, shown, choice, onChange }: PaperFiltersProps) {
     const messages = useMessages().publications;
     const [isOpened, setIsOpened] = useState<boolean>();
-    const { query, year, type, keyword } = choice;
+    const { query, year, authorship, type, keyword } = choice;
     // An address with a filter opens the panel, so that visitors see why papers are missing
-    const isOpen = isOpened ?? Boolean(year || type);
+    const isOpen = isOpened ?? Boolean(year || authorship || type);
 
     const { years, types, keywords } = useMemo(() => ({
         years: [...new Set(papers.flatMap((paper) => paper.year ?? []))].sort((a, b) => b - a).map(String),
@@ -123,6 +123,18 @@ export default function PaperFilters({ papers, shown, choice, onChange }: PaperF
                         <div className="p-4 bg-neutral-50 dark:bg-neutral-800/50 rounded-lg border border-neutral-200 dark:border-neutral-800 flex flex-wrap gap-6">
                             {shown.includes('year') && (
                                 <Choice icon={CalendarIcon} label={messages.year} options={years.map((value) => ({ value, label: value }))} value={year} onChange={(value) => onChange({ year: value })} />
+                            )}
+                            {shown.includes('authorship') && (
+                                <Choice
+                                    icon={UserGroupIcon}
+                                    label={messages.authorship}
+                                    options={[
+                                        { value: 'first', label: messages.firstAuthor },
+                                        { value: 'other', label: messages.coAuthor },
+                                    ]}
+                                    value={authorship}
+                                    onChange={(value) => onChange({ authorship: value })}
+                                />
                             )}
                             {shown.includes('type') && (
                                 <Choice icon={BookOpenIcon} label={messages.type} options={types.map((value) => ({ value, label: messages.types[value] }))} value={type} onChange={(value) => onChange({ type: value })} />
