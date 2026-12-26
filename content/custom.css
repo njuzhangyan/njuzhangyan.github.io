@@ -1,60 +1,26 @@
-/* Keep the introduction in view on small screens, while retaining the Classic desktop layout. */
+/* Use the Classic stacked profile on mobile, with a centred portrait. */
 @media screen and (max-width: 63.99rem) {
-  .grid:has(> div > .profile) {
-    row-gap: 1.6rem;
-  }
-
-  .profile:has(> .aspect-square) {
-    display: grid;
-    grid-template-columns: clamp(6.4rem, 31vw, 10rem) minmax(0, 1fr);
-    align-items: center;
-    column-gap: clamp(1rem, 4vw, 2rem);
+  .profile {
+    position: static;
     max-width: 36rem;
-    margin: auto;
+    margin-inline: auto;
   }
 
   .profile > .aspect-square {
-    grid-row: 1;
-    margin: 0;
+    width: min(60vw, 16rem);
+    margin-inline: auto;
   }
 
-  .profile > .text-center {
-    align-self: center;
-    margin-bottom: 0;
-    text-align: left;
+  .profile > .text-center p { text-wrap: balance; }
+
+  .profile > .flex-wrap {
+    max-width: 18.5rem;
+    margin-inline: auto;
+    justify-content: space-between;
   }
 
-  .profile h1 {
-    font-size: clamp(1.35rem, 6vw, 1.8rem);
-    line-height: 1.25;
-    margin-bottom: .3rem;
-  }
-
-  .profile .text-lg {
-    font-size: 1rem;
-    line-height: 1.45;
-  }
-
-  .profile > .flex.flex-wrap {
-    grid-column: 1 / -1;
-    justify-content: space-evenly;
-    margin: .85rem 0 0;
-    column-gap: 0 !important;
-  }
-
-  .profile > .panel {
-    margin: .8rem 0 0;
-    grid-column: 1 / -1;
-    padding: .85rem 1rem;
-  }
-
-  .profile > .panel h2 { margin-bottom: .25rem; }
-  .profile > .panel > div { display: flex; flex-wrap: wrap; gap: .15rem .85rem; }
-  .profile > .panel > div > div { margin: 0; }
-  .profile > .panel + div { grid-column: 1 / -1; margin-top: 1rem; }
-
-  .profile > .text-center > .text-neutral-600 { font-size: .85rem; line-height: 1.55; }
-  .profile > .flex.flex-wrap > :is(a, div > button) { min-height: 2.5rem; }
+  /* Keep the CV in the menu and on the portrait, outside the mobile icon row. */
+  .profile > .flex-wrap > a:is([href$="/cv/"], [href$="/cv"]) { display: none; }
 
   main:not(:has(#honours)) h1.text-4xl { font-size: clamp(1.65rem, 6vw, 2.25rem); }
 }
