@@ -1,6 +1,6 @@
 type = "page"
-title = "个人简历"
-description = "张岩 · 城乡规划学"
+title = "简历"
+description = false
 
 [[sections]]
 type = "links"

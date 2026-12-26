@@ -58,8 +58,8 @@ const profileFields = Object.fromEntries(socialPresets.map(({ field, name, nameZ
 
 const social = z.object({
   email: z.string().optional().meta(label(
-    'E-mail', 'Shown with “(at)” to keep robots away. Left empty, the icon is hidden.',
-    '邮箱', '显示时以“(at)”代替 @，防止自动抓取。留空时不显示图标。', 'email')),
+    'E-mail', 'Shows the full email address in the profile. Leave it empty to hide the icon.',
+    '邮箱', '个人资料中显示完整邮箱地址。留空时不显示图标。', 'email')),
   location: printed().optional().meta(label(
     'Location', 'City and country.',
     '所在地', '城市和国家。', 'text')),
