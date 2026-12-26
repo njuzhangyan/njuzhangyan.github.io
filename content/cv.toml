@@ -31,6 +31,7 @@ icon = "graduation-cap"
 [[sections.items]]
 title = "MS in Urban Planning"
 subtitle = "School of Architecture and Urban Planning, Nanjing University"
+place = "Nanjing, China"
 date = "Sep 2018 – Jun 2021"
 content = "My thesis examined the supply of and demand for flood protection under different scenarios, drawing on ecosystem services theory."
 icon = "graduation-cap"
@@ -38,21 +39,10 @@ icon = "graduation-cap"
 [[sections.items]]
 title = "BE in Human Geography and Urban-Rural Planning"
 subtitle = "School of Geography, Nanjing Normal University"
+place = "Nanjing, China"
 date = "Sep 2014 – Jun 2018"
 content = "My undergraduate thesis examined the landscape patterns of water systems in Jiangsu Province."
 icon = "graduation-cap"
-
-[[sections]]
-id = "cv-publications"
-type = "publications"
-title = "Publications"
-description = "First-author journal articles"
-view = "full"
-filter = "first-author"
-types = ["journal"]
-order = "newest"
-filters = []
-previews = "none"
 
 [[sections]]
 id = "practice"
@@ -65,6 +55,18 @@ subtitle = "Jiangsu Provincial Urban Planning and Design Institute"
 date = "Jul 2021 – Jun 2024"
 content = "I worked on master plans and regulatory plans, using spatial analysis to forecast population and development trends. I am a nationally registered urban and rural planner in China."
 icon = "briefcase-business"
+
+[[sections]]
+id = "cv-publications"
+type = "publications"
+title = "Publications"
+description = "First-author journal articles"
+view = "full"
+filter = "first-author"
+types = ["journal"]
+order = "newest"
+filters = []
+previews = "none"
 
 [[sections]]
 title = "Technical Skills"

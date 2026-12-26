@@ -32,6 +32,7 @@ icon = "graduation-cap"
 [[sections.items]]
 title = "城市规划硕士"
 subtitle = "南京大学建筑与城市规划学院"
+place = "中国南京"
 date = "2018 年 9 月至 2021 年 6 月"
 content = "硕士论文以生态系统服务理论为基础，评估防洪服务的供需关系，并对不同情景下的变化进行预测。"
 icon = "graduation-cap"
@@ -39,21 +40,10 @@ icon = "graduation-cap"
 [[sections.items]]
 title = "人文地理与城乡规划本科"
 subtitle = "南京师范大学地理科学学院"
+place = "中国南京"
 date = "2014 年 9 月至 2018 年 6 月"
 content = "本科毕业论文研究江苏省水系景观格局。"
 icon = "graduation-cap"
-
-[[sections]]
-id = "cv-publications"
-type = "publications"
-title = "论文"
-description = "第一作者期刊论文"
-view = "full"
-filter = "first-author"
-types = ["journal"]
-order = "newest"
-filters = []
-previews = "none"
 
 [[sections]]
 id = "practice"
@@ -66,6 +56,18 @@ subtitle = "江苏省城市规划设计研究院"
 date = "2021 年 7 月至 2024 年 6 月"
 content = "参与国土空间总体规划和控制性详细规划的编制，运用空间数据分析预测人口与城市发展趋势。具有国家注册城乡规划师资格。"
 icon = "briefcase-business"
+
+[[sections]]
+id = "cv-publications"
+type = "publications"
+title = "论文"
+description = "第一作者期刊论文"
+view = "full"
+filter = "first-author"
+types = ["journal"]
+order = "newest"
+filters = []
+previews = "none"
 
 [[sections]]
 title = "专业技能"
