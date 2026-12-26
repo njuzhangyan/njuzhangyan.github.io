@@ -156,6 +156,26 @@ article > img[src*="papers/"] {
   }
 }
 
+/* Pair the 4:3 and 3:2 photographs at equal heights without cropping. */
+#along-the-way-gallery .grid { row-gap: 2rem; }
+#along-the-way-gallery figure > a { cursor: zoom-in; }
+#along-the-way-gallery figcaption { margin-top: .8rem; line-height: 1.65; }
+#along-the-way-gallery figcaption > span:first-child { font-size: 1rem; font-weight: 600; }
+#along-the-way-gallery figcaption > span + span { margin-top: .2rem; }
+
+@media (min-width: 44rem) {
+  #along-the-way-gallery .grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: 0;
+  }
+  #along-the-way-gallery figure { width: 46%; }
+  #along-the-way-gallery figure:has(img:is([src$="/tower-bridge.jpg"], [src$="/labrang.jpg"])) {
+    width: 51.75%;
+  }
+}
+
 /* Unnumbered references on screen and in print. */
 .citation-list {
   list-style: none;

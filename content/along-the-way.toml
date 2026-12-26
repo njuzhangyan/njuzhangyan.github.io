@@ -1,0 +1,32 @@
+type = "page"
+title = "Along the Way"
+description = "I study how people move. These are the moments that made me stop."
+
+[[sections]]
+id = "along-the-way-gallery"
+type = "gallery"
+columns = 1
+
+[[sections.items]]
+image = "/along-the-way/greenwich.jpg"
+link = "/along-the-way/greenwich.jpg"
+title = "Royal Observatory Greenwich · London"
+content = "Here at the home of Greenwich Mean Time, nobody on the grass seems to be in a hurry."
+
+[[sections.items]]
+image = "/along-the-way/tower-bridge.jpg"
+link = "/along-the-way/tower-bridge.jpg"
+title = "Tower Bridge · London"
+content = "A red bus on the bridge and a boat on the Thames cross paths in my viewfinder."
+
+[[sections.items]]
+image = "/along-the-way/labrang.jpg"
+link = "/along-the-way/labrang.jpg"
+title = "Labrang Monastery · Gannan"
+content = "My eye follows the red walls up to the little flecks of white on the hillside."
+
+[[sections.items]]
+image = "/along-the-way/kobe.jpg"
+link = "/along-the-way/kobe.jpg"
+title = "Kobe · Japan"
+content = "Even the hotel on the waterfront looks ready to set sail."

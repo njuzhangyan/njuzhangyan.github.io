@@ -85,6 +85,12 @@ target = "cv"
 href = "/cv"
 
 [[navigation]]
+title = "Along the Way"
+type = "page"
+target = "along-the-way"
+href = "/along-the-way"
+
+[[navigation]]
 title = "Mobility data"
 type = "page"
 target = "research"

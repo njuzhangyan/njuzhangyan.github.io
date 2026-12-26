@@ -55,6 +55,12 @@ target = "cv"
 href = "/cv"
 
 [[navigation]]
+title = "沿途"
+type = "page"
+target = "along-the-way"
+href = "/along-the-way"
+
+[[navigation]]
 title = "出行研究数据"
 type = "page"
 target = "research"
