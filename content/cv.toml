@@ -1,6 +1,5 @@
 type = "page"
-title = "Curriculum Vitae"
-description = "Yan Zhang · Urban and Rural Planning"
+title = "CV"
 
 [[sections]]
 type = "links"
