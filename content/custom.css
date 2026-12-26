@@ -134,6 +134,7 @@ main:has(#honours) header p,
 }
 
 /* Keep the full two-sentence overview on every publication card. */
+#featured .card p.line-clamp-2,
 .card:has(img[src*="papers/"]) p.line-clamp-3 {
   display: block;
   overflow: visible;
@@ -165,23 +166,27 @@ article > img[src*="papers/"] {
   object-fit: contain;
 }
 
-/* Keep the link to the complete list beside the heading in the full view. */
-#featured > div {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  column-gap: .5rem;
+/* The homepage uses PRISM's short list. Keep the journal line distinct. */
+#featured h2 + a { white-space: nowrap; }
+
+#featured .card h3 {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  text-wrap: balance;
 }
 
-#featured .markdown-compact {
-  font-size: .875rem;
+#featured .card p + p:not(:last-child) {
+  font-weight: 500;
+  color: var(--strong);
 }
 
-#featured > div > :last-child {
-  grid-column: 1 / -1;
+#featured .card [style*="--badge"] { display: none; }
+#featured .card p:last-child {
+  color: var(--body);
+  text-wrap: pretty;
 }
 
-/* Keep long abstracts readable on the list, including the selected papers. */
+/* Full abstracts appear on the publications and conference lists. */
 .card:has(img[src*="papers/"]) .mt-4.overflow-hidden p,
 #papers details p {
   font-size: .9375rem;
@@ -230,18 +235,4 @@ article > img[src*="papers/"] {
   background: var(--neutral-50);
   border: 1px solid var(--neutral-200);
   border-radius: .5rem;
-}
-
-#papers details[open] > p:has(+ p) {
-  padding-bottom: .75rem;
-  border-bottom: none;
-  border-end-start-radius: 0;
-  border-end-end-radius: 0;
-}
-
-#papers details[open] > p + p {
-  padding-top: 0;
-  border-top: none;
-  border-start-start-radius: 0;
-  border-start-end-radius: 0;
 }

@@ -52,7 +52,7 @@ test('journal papers have matching detail pages and Chinese records use Chinese 
 }, () => {
   const papers = (language: string) => new Map([...read(language + '/publications.bib')
     .matchAll(/@article\{([^,]+),([\s\S]*?)\n\}/g)].map(([, id, body]) => [
-      id, Object.fromEntries([...body.matchAll(/(\w+)\s*=\s*\{([^}]+)\}/g)].map(m => [m[1], m[2]])),
+      id, Object.fromEntries([...body.matchAll(/(\w+)\s*=\s*\{((?:\\.|[^}\\])+)\}/g)].map(m => [m[1], m[2]])),
     ] as const));
   const en = papers('content');
   const zh = papers('content_zh');
@@ -66,6 +66,10 @@ test('journal papers have matching detail pages and Chinese records use Chinese 
     assert.equal(paper.description.match(/[。？]/g)?.length, 2, id);
     assert.equal(english.description.match(/[.?](?: |$)/g)?.length, 2, id);
     assert.equal(english.doi ?? english.url, paper.doi ?? paper.url);
+    // Abstracts use the paper's original language on both versions of the site.
+    assert.equal(english.abstract, paper.abstract, id);
+    assert.doesNotMatch(paper.abstract, /[\r\n]/, id);
+    assert.match(paper.abstract, paper.badges === 'In Chinese' ? /^\p{Script=Han}.+。$/u : /^[A-Z].+\.$/, id);
     for (const prefix of ['', 'zh/']) {
       const file = 'out/' + prefix + 'publications/' + id + '/index.html';
       assert.ok(existsSync(join(root, file)), file);
@@ -76,9 +80,7 @@ test('journal papers have matching detail pages and Chinese records use Chinese 
       assert.ok(citation, file);
       assert.doesNotMatch(citation, /(?:abstract|description|figure|preview)\s*=/);
       assert.ok(markup.includes('name="citation_title"'), file);
-      const abstract = prefix ? paper.abstract : english.abstract;
-      assert.ok(abstract.length > (prefix ? paper.description : english.description).length, id);
-      assert.ok(markup.includes(abstract.slice(0, 24)), file);
+      assert.ok(markup.includes(paper.abstract.slice(0, 24)), file);
       if (prefix && paper.badges === 'In Chinese') {
         for (const name of [paper.title, paper.journal, ...paper.author.split(' and ')]) {
           assert.match(name, /\p{Script=Han}/u);

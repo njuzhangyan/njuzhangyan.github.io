@@ -13,16 +13,13 @@ source = "bio.md"
 [[sections]]
 id = "featured"
 type = "publications"
-title = "代表性论文"
-description = "[查看全部 →](/publications)"
-view = "full"
-previews = "whole"
-filters = []
+title = "精选论文"
+view = "short"
 filter = "selected"
 limit = 3
 
 [[sections]]
 id = "news"
 type = "list"
-title = "学术动态"
+title = "动态"
 source = "news.toml"

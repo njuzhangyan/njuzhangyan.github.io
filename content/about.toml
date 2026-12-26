@@ -14,10 +14,7 @@ source = "bio.md"
 id = "featured"
 type = "publications"
 title = "Selected Publications"
-description = "[View all →](/publications)"
-view = "full"
-previews = "whole"
-filters = []
+view = "short"
 filter = "selected"
 limit = 3
 

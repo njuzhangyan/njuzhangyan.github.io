@@ -117,8 +117,6 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   await page.locator('html[data-theme="dark"]').waitFor();
   assert.deepEqual(await nav.locator('[data-nav-href]').allTextContents(),
     ['About', 'Publications', 'Projects', 'Academic Activities', 'Awards', 'CV']);
-  assert.equal(await page.locator('#featured h3 a').count(), 3);
-  assert.equal(await page.locator('#featured img[src*="papers/"]').count(), 3);
   await page.locator('#news').getByText('National Scholarship for Graduate Students', { exact: true }).waitFor();
   assert.match(await page.locator('#news').innerText(), /qualifying examination.*Excellent/);
   await page.locator('#about a[href$="projects/#lead"]').click();
@@ -251,15 +249,30 @@ for (const zh of [false, true]) {
     const page = await visit(t, zh);
     const base = server.url + (zh ? 'zh/' : '');
     const name = zh ? '摘要' : 'Abstract';
-    const featured = page.locator('#featured');
+    assert.equal(await page.locator('#featured h2').innerText(), zh ? '精选论文' : 'Selected Publications');
+    assert.equal(await page.locator('#news h2').innerText(), zh ? '动态' : 'News');
+    const featured = page.locator('#featured .card');
+    assert.equal(await featured.count(), 3);
+    assert.equal(await featured.locator('h3 a').count(), 3);
+    assert.equal(await featured.locator('img, button, details').count(), 0);
+    for (const card of await featured.all()) {
+      const lines = card.locator('p');
+      assert.equal(await lines.count(), 3);
+      assert.match(await lines.first().innerText(), /Yan Zhang|张岩/);
+      assert.ok((await lines.nth(1).innerText()).trim().length > 0);
+      assert.ok(await lines.last().evaluate(p => p.scrollHeight <= p.clientHeight + 1));
+    }
     const toggles = page.getByRole('button', { name, exact: true });
-    assert.equal(await toggles.count(), await featured.locator('.card').count());
-    await page.goto(base + 'publications/');
+    await page.locator('#featured a[href$="/publications/"]').click();
+    await page.waitForURL(base + 'publications/');
+    assert.equal(await page.locator('main header p').innerText(),
+      zh ? '这里收录了我的研究成果。' : 'A collection of my research work.');
     const cards = page.locator('main .card');
+    assert.equal(await cards.locator('img').count(), 11);
     assert.equal(await toggles.count(), await cards.count());
     const first = toggles.first();
     const second = toggles.nth(1);
-    const panel = cards.first().locator('.overflow-hidden p').first();
+    const panel = cards.first().locator('.overflow-hidden p');
     assert.equal(await first.getAttribute('aria-expanded'), 'false');
     if (zh) await first.tap();
     else await first.click();
@@ -278,7 +291,8 @@ for (const zh of [false, true]) {
       const summary = item.locator('summary');
       assert.equal(await summary.innerText(), name);
       await summary.click();
-      await item.locator('details[open] p').first().waitFor();
+      await item.locator('details[open] p').waitFor();
+      assert.match(await item.locator('details[open] p').innerText(), /^\p{Script=Han}/u);
       await checkWidth(page);
       await summary.click();
       assert.equal(await item.locator('details[open]').count(), 0);

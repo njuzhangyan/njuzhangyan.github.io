@@ -14,7 +14,7 @@
 | --- | --- |
 | 个人资料、社交链接、导航 | `config.toml` |
 | 个人简介、研究方向、首页布局 | `bio.md` 和 `about.toml` |
-| 学术动态 | `news.toml` |
+| 动态 | `news.toml` |
 | 论文、期刊信息和 DOI | `publications.bib` 和 `publications.toml` |
 | 科研项目与规划实践 | `projects.toml` |
 | 学术活动 | `activities.toml` |
@@ -22,7 +22,7 @@
 | 教育与工作经历 | `cv.toml` |
 | 城际出行研究数据与代码 | `research.toml` 和 `resources.toml` |
 
-新增论文时，请保持中英文 BibTeX 的文献键一致，这样切换语言时会指向同一篇论文。用 `selected = {true}` 标记代表作，首页最多展示三篇。更新简历时请同步替换 [公开版 PDF](public/Yan-Zhang-CV.pdf)。两种语言共用 [头像](public/yan-zhang.jpg)。
+新增论文时，请保持中英文 BibTeX 的文献键一致，这样切换语言时会指向同一篇论文。两版的 `abstract` 都用论文发表时的单段原文，`description` 分别填写英文和中文简介。用 `selected = {true}` 标记精选论文，首页最多展示三篇。更新简历时请同步替换 [公开版 PDF](public/Yan-Zhang-CV.pdf)。两种语言共用 [头像](public/yan-zhang.jpg)。
 
 ## 本地运行与发布
 
