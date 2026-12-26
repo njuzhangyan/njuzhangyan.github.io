@@ -46,3 +46,32 @@ test('all pages, assets and internal links resolve after a build', { skip: !exis
     }
   }
 });
+
+test('journal papers have matching detail pages and Chinese records use Chinese titles and author names', {
+  skip: !existsSync(join(root, 'out/index.html')),
+}, () => {
+  const papers = (language: string) => new Map([...read(language + '/publications.bib')
+    .matchAll(/@article\{([^,]+),([\s\S]*?)\n\}/g)].map(([, id, body]) => [
+      id, Object.fromEntries([...body.matchAll(/(\w+)\s*=\s*\{([^}]+)\}/g)].map(m => [m[1], m[2]])),
+    ] as const));
+  const en = papers('content');
+  const zh = papers('content_zh');
+  assert.deepEqual(new Set(en.keys()), new Set(zh.keys()));
+  for (const [id, paper] of zh) {
+    const english = en.get(id)!;
+    assert.equal(english.year, paper.year);
+    assert.equal(english.doi ?? english.url, paper.doi ?? paper.url);
+    for (const prefix of ['', 'zh/']) {
+      const file = 'out/' + prefix + 'publications/' + id + '/index.html';
+      assert.ok(existsSync(join(root, file)), file);
+      if (prefix && paper.badges === 'In Chinese') {
+        const markup = read(file);
+        for (const name of [paper.title, paper.journal, ...paper.author.split(' and ')]) {
+          assert.match(name, /\p{Script=Han}/u);
+          assert.ok(markup.includes(name), name);
+        }
+        assert.ok(!markup.includes(english.title));
+      }
+    }
+  }
+});
