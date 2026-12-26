@@ -24,7 +24,8 @@ content = "居民从家出发，能否方便地到达日常需要的公共服务
 [[sections]]
 id = "research"
 title = "其他科研项目"
-type = "list"
+type = "cards"
+columns = 1
 
 [[sections.items]]
 date = "2023 至今"
@@ -46,7 +47,8 @@ title = "滁州市城市安全与韧性研究"
 [[sections]]
 id = "planning"
 title = "其他规划实践"
-type = "list"
+type = "cards"
+columns = 1
 
 [[sections.items]]
 date = "2025.04 至今"

@@ -100,17 +100,17 @@ main:has(#honours) header p,
     text-wrap: balance;
   }
 
-  :is(#lead, #lectures, #papers) .card-body .flex.justify-between {
+  :is(#lead, #research, #planning, #lectures, #papers) .card-body .flex.justify-between {
     flex-direction: column-reverse;
     gap: .5rem;
   }
 
-  :is(#lead, #lectures, #papers) .card-body .flex.justify-between > span {
+  :is(#lead, #research, #planning, #lectures, #papers) .card-body .flex.justify-between > span {
     margin-left: 0;
     max-width: 100%;
   }
 
-  :is(#lead, #presentations, #lectures, #papers) .card-body h3 {
+  :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body h3 {
     font-size: 1.1rem;
     line-height: 1.55;
     text-wrap: balance;

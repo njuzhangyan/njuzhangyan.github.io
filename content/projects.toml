@@ -24,7 +24,8 @@ content = "How easily can residents reach everyday services from home? I led the
 [[sections]]
 id = "research"
 title = "Other Research Projects"
-type = "list"
+type = "cards"
+columns = 1
 
 [[sections.items]]
 date = "2023–Present"
@@ -46,7 +47,8 @@ title = "Urban safety and resilience in Chuzhou"
 [[sections]]
 id = "planning"
 title = "Other Planning Projects"
-type = "list"
+type = "cards"
+columns = 1
 
 [[sections.items]]
 date = "Apr 2025–Present"
