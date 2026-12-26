@@ -4,8 +4,7 @@ title = "CV"
 [[sections]]
 type = "links"
 links = [
-  { label = "Download CV (PDF)", icon = "download", url = "/Yan-Zhang-CV.pdf" },
-  { label = "Email", icon = "mail", url = "mailto:yan_zhang@smail.nju.edu.cn" }
+  { label = "Download CV (PDF)", icon = "download", url = "/Yan-Zhang-CV.pdf" }
 ]
 
 [[sections]]
