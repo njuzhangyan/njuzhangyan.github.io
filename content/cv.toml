@@ -61,19 +61,27 @@ id = "cv-publications"
 type = "publications"
 title = "Publications"
 description = "First-author journal articles"
-view = "full"
+view = "citations"
 filter = "first-author"
 types = ["journal"]
 order = "newest"
-filters = []
-previews = "none"
 
 [[sections]]
-title = "Technical Skills"
+id = "skills"
+title = "Skills"
 type = "markdown"
 content = """
 - **Programming** · Python, MATLAB, R, Visual Basic
 - **Spatial analysis, statistics and design** · ArcGIS, Origin, SPSS, CAD
+"""
+
+[[sections]]
+id = "languages"
+title = "Languages"
+type = "markdown"
+content = """
+- Mandarin Chinese (native)
+- English
 """
 
 [[sections]]

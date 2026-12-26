@@ -62,19 +62,27 @@ id = "cv-publications"
 type = "publications"
 title = "论文"
 description = "第一作者期刊论文"
-view = "full"
+view = "citations"
 filter = "first-author"
 types = ["journal"]
 order = "newest"
-filters = []
-previews = "none"
 
 [[sections]]
-title = "专业技能"
+id = "skills"
+title = "技能"
 type = "markdown"
 content = """
 - **编程语言** · Python、MATLAB、R、Visual Basic
 - **空间分析、统计与设计工具** · ArcGIS、Origin、SPSS、CAD
+"""
+
+[[sections]]
+id = "languages"
+title = "语言"
+type = "markdown"
+content = """
+- 普通话（母语）
+- 英语
 """
 
 [[sections]]

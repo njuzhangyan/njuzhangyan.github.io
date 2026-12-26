@@ -150,14 +150,26 @@ article > img[src*="papers/"] {
   object-fit: contain;
 }
 
-/* CV entries link to each paper's details from the title. */
-#cv-publications .card .line-clamp-3,
-#cv-publications .card .mt-auto {
-  display: none;
+/* Plain references with hanging numbers, also when printing the CV. */
+.citation-list {
+  list-style: decimal outside;
+  padding-inline-start: 2.25em;
+  color: #000;
+  font-weight: 400;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 
-#cv-publications .card p.mb-3 {
-  margin-bottom: 0;
+.citation-list li { break-inside: avoid; }
+.citation-list li + li { margin-top: .85em; }
+.citation-list li::marker { content: "[" counter(list-item) "]  "; }
+.citation-list strong { color: inherit; font-weight: 700; }
+
+@media screen {
+  .dark .citation-list {
+    background: #f5f5f5;
+    padding: 1rem 1rem 1rem 3em;
+  }
 }
 
 /* The homepage uses PRISM's short list. Keep the journal line distinct. */

@@ -114,9 +114,9 @@ const sections = z.array(z.strictObject({
   limit: only(['publications', 'posts', ...withItems], z.number().optional().meta(label(
     'How many', 'Shows only the first ones. Without it, a short list of papers shows 5, posts show 3 and everything else shows all.',
     '显示数量', '仅显示前几项。未填写时，简短论文列表显示 5 篇，博客文章显示 3 篇，其他内容全部显示。'))),
-  view: only(['publications'], z.enum(['short', 'full']).optional().meta(label(
-    'Size of the list', '“short” shows titles and authors, “full” adds pictures, buttons, search and filters.',
-    '列表样式', 'short 仅显示标题和作者，full 包含图片、按钮、搜索和筛选。'))),
+  view: only(['publications'], z.enum(['short', 'full', 'citations']).optional().meta(label(
+    'List style', '“short” shows summaries, “full” adds pictures and controls, and “citations” lists plain references.',
+    '列表样式', 'short 显示简要信息，full 包含图片和操作按钮，citations 显示纯文本引文。'))),
   filter: only(['publications'], paperFilters.filter),
   keywords: only(['publications'], paperFilters.keywords),
   types: only(['publications'], paperFilters.types),

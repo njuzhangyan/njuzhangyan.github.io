@@ -89,7 +89,7 @@ function loadBlock(section: SectionConfig, place: Place, origin: HasOrigin, isMa
       return content ? { type, content: renderMarkdown(content, { locale: place.locale, anchors: isMain && place.anchors }), ...originAs('text', textOf(section.content) ? partOf(origin, 'content') : comesFrom(source!)) } : undefined;
     }
     case 'publications': {
-      const view = section.view === 'full' ? 'full' : 'short';
+      const view = section.view ?? 'short';
       const file = source ?? DEFAULT_PAPERS;
       const papers = choosePapers(loadPapers(file, place.locale, place.page), section);
       const publications = orderPapers(papers, section.order)

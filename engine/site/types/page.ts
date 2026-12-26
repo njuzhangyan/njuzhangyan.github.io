@@ -59,7 +59,7 @@ export interface SectionConfig extends PaperListOptions {
     keywords?: string[];
     types?: string[];
     years?: number[];
-    view?: 'short' | 'full';
+    view?: 'short' | 'full' | 'citations';
     /** Only posts with this tag */
     tag?: string;
     /** How posts are shown */

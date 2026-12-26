@@ -3,7 +3,7 @@ import type { HasOrigin } from '@/lib/origin';
 import type { Badge } from './badge';
 import type { IconData } from './icon';
 import type { MarkdownHtml } from './markdown';
-import type { PaperListOptions } from './page';
+import type { PaperListOptions, SectionConfig } from './page';
 import type { PostLayout, PostSummary } from './post';
 import type { Publication } from './publication';
 
@@ -55,7 +55,7 @@ export type BlockData = BlockHead &
   (
     | { type: 'markdown'; content: MarkdownHtml; text?: HasOrigin }
     /** "more" leads to the page with all papers. */
-    | { type: 'publications'; view: 'short' | 'full'; publications: Publication[]; options: PaperListOptions; more?: string }
+    | { type: 'publications'; view: NonNullable<SectionConfig['view']>; publications: Publication[]; options: PaperListOptions; more?: string }
     | { type: 'list' | 'timeline'; items: ItemData[] }
     | { type: 'cards' | 'gallery'; items: ItemData[]; columns: number; imageFit: ImageFit }
     | { type: 'posts'; posts: PostSummary[]; layout: PostLayout; more: string }

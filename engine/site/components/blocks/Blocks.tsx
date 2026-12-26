@@ -1,4 +1,5 @@
 import SelectedPublications from '@/components/home/SelectedPublications';
+import CitationList from '@/components/publications/CitationList';
 import PublicationsList from '@/components/publications/PublicationsList';
 import Posts from '@/components/blog/Posts';
 import ContentLink from '@/components/ui/ContentLink';
@@ -42,6 +43,7 @@ function BlockBody({ block, compact, keepsChoice, heading }: BlockBodyProps) {
         case 'markdown':
             return <Markdown {...shows(block.text)} content={block.content} className="leading-relaxed text-neutral-700 dark:text-neutral-600" />;
         case 'publications':
+            if (block.view === 'citations') return <CitationList publications={block.publications} />;
             return block.view === 'full'
                 ? <PublicationsList publications={block.publications} options={block.options} embedded={compact} keepsChoice={keepsChoice} heading={heading} />
                 : <SelectedPublications publications={block.publications} options={block.options} heading={heading} />;
