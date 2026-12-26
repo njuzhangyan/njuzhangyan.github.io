@@ -24,6 +24,7 @@ export default function CitationList({ publications }: { publications: Publicati
                     {paper.year ? ` (${paper.year}). ` : '. '}
                     {paper.title}{/[.!?。！？]$/.test(paper.title) ? ' ' : '. '}
                     {sourceOf(paper)}.
+                    {paper.badges?.some(({ label }) => label === 'In Chinese' || label === '中文论文') && ' (in Chinese)'}
                 </li>
             ))}
         </ol>
