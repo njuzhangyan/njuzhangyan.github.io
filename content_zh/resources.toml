@@ -1,6 +1,6 @@
 type = "card"
 title = "数据与代码"
-description = "[台风“贝碧嘉”期间长三角城际出行研究](/research)的公开资料，由 Yan Zhang 和 Yuwen Lu 整理。"
+description = "[台风“贝碧嘉”期间长三角城际出行研究](/research)的公开资料，由张岩和鲁钰雯整理。"
 columns = 2
 
 [[items]]

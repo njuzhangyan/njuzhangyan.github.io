@@ -44,6 +44,11 @@ async function visit(t: TestContext, mobile = false) {
   await page.waitForURL(server.url + (mobile ? 'zh/' : ''));
   await page.locator('nav button[aria-label]').waitFor();
   await page.locator('.profile h1').waitFor();
+  const name = mobile ? '张岩' : 'Yan Zhang';
+  assert.equal(await page.title(), name);
+  assert.equal(await page.locator('.profile h1').innerText(), name);
+  await page.locator('nav').getByRole('link', { name, exact: true }).waitFor();
+  assert.ok((await page.locator('footer').innerText()).includes('© ' + name));
   await checkWidth(page);
   return page;
 }
