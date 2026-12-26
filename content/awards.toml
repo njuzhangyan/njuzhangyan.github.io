@@ -8,14 +8,14 @@ type = "cards"
 columns = 2
 
 [[sections.items]]
-date = "Nov 2026"
+date = "2026"
 title = "Zhujian Program B (Phase I)"
 subtitle = "Nanjing University"
 icon = "award"
 content = "Selected for this doctoral programme on the recommendation of the School of Architecture and Urban Planning."
 
 [[sections.items]]
-date = "Oct 2026"
+date = "2026"
 title = "National Scholarship for Graduate Students"
 subtitle = "Ministry of Education of the People’s Republic of China"
 icon = "graduation-cap"
@@ -36,14 +36,14 @@ icon = "graduation-cap"
 content = "Second prize in Nanjing University’s Yingcai scholarship programme for doctoral students."
 
 [[sections.items]]
-date = "Sep 2025"
+date = "2025"
 title = "Effective Presentation Skills Award"
 subtitle = "City+2025@Oxford Committee"
 icon = "trophy"
 content = "For my presentation on how spatial scale shapes urban mobility resilience during extreme weather."
 
 [[sections.items]]
-date = "Sep 2025"
+date = "2025"
 title = "Travel Grant"
 subtitle = "City+2025@Oxford Committee"
 icon = "plane"
