@@ -74,15 +74,7 @@ type = "markdown"
 content = """
 - **编程语言** · Python、MATLAB、R、Visual Basic
 - **空间分析、统计与设计工具** · ArcGIS、Origin、SPSS、CAD
-"""
-
-[[sections]]
-id = "languages"
-title = "语言"
-type = "markdown"
-content = """
-- 普通话（母语）
-- 英语
+- **语言** · 普通话（母语）、英语
 """
 
 [[sections]]

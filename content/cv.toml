@@ -73,15 +73,7 @@ type = "markdown"
 content = """
 - **Programming** · Python, MATLAB, R, Visual Basic
 - **Spatial analysis, statistics and design** · ArcGIS, Origin, SPSS, CAD
-"""
-
-[[sections]]
-id = "languages"
-title = "Languages"
-type = "markdown"
-content = """
-- Mandarin Chinese (native)
-- English
+- **Languages** · Mandarin Chinese (native), English
 """
 
 [[sections]]
