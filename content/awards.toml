@@ -1,60 +1,103 @@
 type = "page"
-title = "Awards & Scholarships"
+title = "Awards"
+description = "Honours, grants and work for the community."
 
 [[sections]]
-type = "list"
+id = "honours"
+type = "cards"
+columns = 2
 
 [[sections.items]]
 date = "Nov 2026"
-title = "Zhujian Program B for Doctoral Students (Phase I)"
+title = "Zhujian Program B (Phase I)"
 subtitle = "Nanjing University"
+icon = "award"
+content = "Selected for this doctoral programme on the recommendation of the School of Architecture and Urban Planning."
 
 [[sections.items]]
 date = "Oct 2026"
 title = "National Scholarship for Graduate Students"
 subtitle = "Ministry of Education of the People’s Republic of China"
+icon = "graduation-cap"
+content = "For academic achievement and research potential during my PhD at Nanjing University."
 
 [[sections.items]]
 date = "2026"
 title = "Scholarship for Joint PhD Training"
 subtitle = "China Scholarship Council (CSC)"
+icon = "graduation-cap"
+content = "Supports my doctoral research with Prof. Tao Cheng at SpaceTimeLab, University College London."
 
 [[sections.items]]
 date = "2025"
-title = "Doctoral Candidates Excellence Scholarship, Second Prize"
+title = "Doctoral Candidates Excellence Scholarship"
 subtitle = "Nanjing University"
+icon = "graduation-cap"
+content = "Second prize in Nanjing University’s Yingcai scholarship programme for doctoral students."
 
 [[sections.items]]
 date = "Sep 2025"
 title = "Effective Presentation Skills Award"
 subtitle = "City+2025@Oxford Committee"
+icon = "trophy"
+content = "For my presentation on how spatial scale shapes urban mobility resilience during extreme weather."
 
 [[sections.items]]
 date = "Sep 2025"
 title = "Travel Grant"
 subtitle = "City+2025@Oxford Committee"
+icon = "plane"
+content = "Supported my trip to present in Oxford, alongside funding from the Graduate School of Nanjing University."
 
 [[sections.items]]
 date = "2024"
-title = "Outstanding Report, 11th National Academic Forum for Doctoral Students in GIS"
+title = "Outstanding Report Award"
 subtitle = "China Geographic Information Industry Association"
+icon = "trophy"
+content = "My talk at the 11th National Doctoral Student Forum on GIS examined the uneven effects of extreme rainfall across urban agglomerations."
 
 [[sections.items]]
 date = "2023"
-title = "Outstanding Report, Annual Conference of the Planning and Standards Specialized Committee"
+title = "Outstanding Report Award"
 subtitle = "China Disaster Prevention Association"
+icon = "trophy"
+content = "For my presentation at the annual meeting of the Planning and Standards Specialized Committee."
 
 [[sections.items]]
 date = "2023"
-title = "Jiangsu Excellent Territorial Spatial Planning Award, Third Prize"
+title = "Jiangsu Excellent Territorial Spatial Planning Award"
 subtitle = "Jiangsu Provincial Department of Natural Resources"
+icon = "medal"
+content = "Third prize for planning work during my time at the Jiangsu Provincial Urban Planning and Design Institute."
 
 [[sections.items]]
 date = "2022"
-title = "Silver Award, Digital Application Scenario Innovation Competition"
+title = "Silver Award"
 subtitle = "Jiangsu Provincial Planning and Design Group"
+icon = "medal"
+content = "For my entry in the Digital Application Scenario Innovation Competition during my time as an urban planner."
 
 [[sections.items]]
 date = "2020"
-title = "Postgraduate Scholarship, First Prize (top 10%)"
+title = "Postgraduate Scholarship, First Prize"
 subtitle = "Nanjing University"
+icon = "graduation-cap"
+content = "I ranked in the top 10% during my master’s studies in Urban Planning."
+
+[[sections]]
+id = "service"
+title = "Services"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+icon = "book-open-check"
+title = "Journal Reviewer"
+content = """
+- *Cities*
+- *Sustainable Cities and Society*
+- *Transportation Research Part D: Transport and Environment*
+- *Habitat International*
+- *Journal of Transport Geography*
+- *International Journal of Disaster Risk Reduction*
+"""

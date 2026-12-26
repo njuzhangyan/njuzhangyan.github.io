@@ -8,7 +8,6 @@ links = [
   { label = "会议报告", icon = "mic", url = "#presentations" },
   { label = "学术讲座", icon = "monitor", url = "#lectures" },
   { label = "会议论文", icon = "book-open", url = "#papers" },
-  { label = "学术服务", icon = "file-check", url = "#service" },
 ]
 
 [[sections]]
@@ -103,21 +102,4 @@ content = """
 从城市规划与公共安全学科交叉视角，基于韧性城市理论提出过程导向的“监测—响应—恢复”三阶段医疗系统韧性评估框架，运用多源时空数据构建复合因子的指标体系，对突发公共卫生事件发展的不同阶段下城市医疗系统韧性进行评估。以南京市为例进行了实证研究，探讨了城市规划视角的资源空间配置优化策略与城市医疗系统韧性提升方案。
 
 </details>
-"""
-
-[[sections]]
-id = "service"
-title = "学术服务"
-type = "cards"
-columns = 1
-
-[[sections.items]]
-title = "期刊审稿人"
-content = """
-- *Cities*
-- *Sustainable Cities and Society*
-- *Transportation Research Part D: Transport and Environment*
-- *Habitat International*
-- *Journal of Transport Geography*
-- *International Journal of Disaster Risk Reduction*
 """

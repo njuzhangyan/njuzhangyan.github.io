@@ -1,60 +1,103 @@
 type = "page"
 title = "奖项"
+description = "荣誉、资助与学术服务。"
 
 [[sections]]
-type = "list"
+id = "honours"
+type = "cards"
+columns = 2
 
 [[sections.items]]
 date = "2026.11"
 title = "博士研究生“铸剑计划”B 第一阶段"
 subtitle = "南京大学"
+icon = "award"
+content = "经建筑与城市规划学院推荐，参加南京大学博士生培养计划。"
 
 [[sections.items]]
 date = "2026.10"
 title = "研究生国家奖学金"
 subtitle = "中华人民共和国教育部"
+icon = "graduation-cap"
+content = "博士阶段获此奖学金，评选依据包括学业成绩、科研能力和发展潜力。"
 
 [[sections.items]]
 date = "2026"
 title = "国家公派联合培养博士研究生奖学金"
 subtitle = "国家留学基金管理委员会（CSC）"
+icon = "graduation-cap"
+content = "资助我赴伦敦大学学院 SpaceTimeLab 开展博士联合培养，合作导师为 Tao Cheng 教授。"
 
 [[sections.items]]
 date = "2025"
 title = "英才奖学金二等奖"
 subtitle = "南京大学"
+icon = "graduation-cap"
+content = "在建筑与城市规划学院攻读城乡规划学博士学位期间获得的校级奖学金。"
 
 [[sections.items]]
 date = "2025.09"
-title = "优秀演讲技巧奖（Effective Presentation Skills Award）"
+title = "优秀演讲技巧奖"
 subtitle = "City+2025@Oxford 组委会"
+icon = "trophy"
+content = "获奖报告为《极端天气下城市内部人口流动韧性格局的尺度效应》。"
 
 [[sections.items]]
 date = "2025.09"
-title = "会议差旅资助（Travel Grant）"
+title = "会议差旅资助"
 subtitle = "City+2025@Oxford 组委会"
+icon = "plane"
+content = "资助赴英国牛津参会并作口头报告。此次行程同时获得南京大学研究生院资助。"
 
 [[sections.items]]
 date = "2024"
-title = "第十一届全国高校地理信息科学博士生学术论坛优秀报告"
+title = "优秀报告奖"
 subtitle = "中国地理信息产业协会"
+icon = "trophy"
+content = "在第十一届全国高校地理信息科学博士生学术论坛上，报告了极端降雨对城市群系统的非均衡影响。"
 
 [[sections.items]]
 date = "2023"
-title = "规划与标准专业委员会年会优秀报告"
+title = "优秀报告奖"
 subtitle = "中国灾害防御协会"
+icon = "trophy"
+content = "在中国灾害防御协会规划与标准专业委员会年会上获评优秀报告。"
 
 [[sections.items]]
 date = "2023"
 title = "江苏省优秀国土空间规划三等奖"
 subtitle = "江苏省自然资源厅"
+icon = "medal"
+content = "在江苏省城市规划设计研究院从事国土空间规划工作期间获奖。"
 
 [[sections.items]]
 date = "2022"
 title = "数字化应用场景创新大赛银奖"
 subtitle = "江苏省规划设计集团"
+icon = "medal"
+content = "参赛时在江苏省城市规划设计研究院从事城乡规划工作。"
 
 [[sections.items]]
 date = "2020"
-title = "研究生一等奖学金（前 10%）"
+title = "研究生一等奖学金"
 subtitle = "南京大学"
+icon = "graduation-cap"
+content = "在南京大学攻读城市规划硕士学位期间获得，位列前 10%。"
+
+[[sections]]
+id = "service"
+title = "学术服务"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+icon = "book-open-check"
+title = "期刊审稿人"
+content = """
+- *Cities*
+- *Sustainable Cities and Society*
+- *Transportation Research Part D: Transport and Environment*
+- *Habitat International*
+- *Journal of Transport Geography*
+- *International Journal of Disaster Risk Reduction*
+"""

@@ -8,7 +8,6 @@ links = [
   { label = "Presentations", icon = "mic", url = "#presentations" },
   { label = "Lectures", icon = "monitor", url = "#lectures" },
   { label = "Conference Papers", icon = "book-open", url = "#papers" },
-  { label = "Academic Service", icon = "file-check", url = "#service" },
 ]
 
 [[sections]]
@@ -103,21 +102,4 @@ COVID-19 exposed vulnerabilities in urban public health systems. Sudden outbreak
 Drawing on urban planning, public safety and urban resilience theory, this paper proposes a framework for assessing healthcare system resilience across three stages of an emergency. It combines spatial and temporal data from multiple sources into a set of indicators to assess monitoring, response and recovery. A case study of Nanjing examines how planners can improve the spatial allocation of medical resources and strengthen the resilience of the city’s healthcare system.
 
 </details>
-"""
-
-[[sections]]
-id = "service"
-title = "Academic Service"
-type = "cards"
-columns = 1
-
-[[sections.items]]
-title = "Journal Reviewer"
-content = """
-- *Cities*
-- *Sustainable Cities and Society*
-- *Transportation Research Part D: Transport and Environment*
-- *Habitat International*
-- *Journal of Transport Geography*
-- *International Journal of Disaster Risk Reduction*
 """

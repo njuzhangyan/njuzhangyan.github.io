@@ -70,7 +70,7 @@ async function checkActivities(page: Page, mobile: boolean) {
     : 'Stranded Commuters and Shelter Allocation under Extreme Disaster Scenario: Evidence from the Beijing Metropolitan Region';
   assert.equal(await icpg.locator('h3').innerText(), icpgTitle);
   assert.match(await icpg.innerText(), /31 · Human Mobility in Response to Natural Hazards/);
-  for (const section of ['lectures', 'service']) {
+  for (const section of ['lectures', 'papers']) {
     const jump = page.locator(`#activity-index a[href="#${section}"]`);
     if (mobile) await jump.tap();
     else await jump.click();
@@ -81,8 +81,26 @@ async function checkActivities(page: Page, mobile: boolean) {
   assert.ok(lecture.includes(mobile ? '因果涌现在复杂系统韧性测度中的实际应用' : 'Applying Causal Emergence'));
   assert.ok(lecture.includes(mobile ? '2026.05.24' : '24 May 2026'));
   assert.equal(await page.locator('a[href*="mp.weixin.qq.com"]').count(), 0);
+  assert.equal(await page.locator('#service, #activity-index a[href="#service"]').count(), 0);
+  await checkWidth(page);
+}
+
+async function checkAwards(page: Page, zh: boolean) {
+  const honours = page.locator('#honours');
+  await honours.getByText(zh ? '研究生国家奖学金' : 'National Scholarship for Graduate Students', { exact: true }).waitFor();
+  assert.equal(await page.locator('main h1').innerText(), zh ? '奖项' : 'Awards');
+  assert.equal(await page.locator('main header p').innerText(),
+    zh ? '荣誉、资助与学术服务。' : 'Honours, grants and work for the community.');
+  const cards = honours.locator('.card');
+  assert.equal(await cards.count(), 11);
+  assert.equal(await cards.locator('h2 svg').count(), 11);
+  assert.equal(await cards.locator('.markdown p').count(), 11);
+  const [first, second] = await cards.evaluateAll(items => items.slice(0, 2).map(i => i.getBoundingClientRect().top));
+  assert.equal(first === second, page.viewportSize()!.width >= 768);
+
   const service = page.locator('#service');
-  assert.ok((await service.innerText()).includes(mobile ? '期刊审稿人' : 'Journal Reviewer'));
+  assert.equal(await page.locator('#honours ~ #service h2').innerText(), zh ? '学术服务' : 'Services');
+  assert.equal(await service.locator('h3').innerText(), zh ? '期刊审稿人' : 'Journal Reviewer');
   assert.equal(await service.locator('li').count(), 6);
   assert.match(await service.innerText(), /Habitat International/);
   await checkWidth(page);
@@ -124,7 +142,7 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   await checkActivities(page, false);
   await nav.getByRole('link', { name: 'Awards', exact: true }).click();
   await page.waitForURL(server.url + 'awards/');
-  await page.getByText('National Scholarship for Graduate Students', { exact: true }).waitFor();
+  await checkAwards(page, false);
   await nav.getByRole('link', { name: 'Publications', exact: true }).click();
   await page.waitForURL(server.url + 'publications/');
   await nav.locator('summary[title="English"]').click();
@@ -132,8 +150,7 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   await page.waitForURL(server.url + 'zh/publications/');
   await nav.getByRole('link', { name: '奖项', exact: true }).click();
   await page.waitForURL(server.url + 'zh/awards/');
-  await page.getByText('研究生国家奖学金', { exact: true }).waitFor();
-  await checkWidth(page);
+  await checkAwards(page, true);
   await nav.getByRole('link', { name: '简历', exact: true }).click();
   await page.waitForURL(server.url + 'zh/cv/');
   const cv = page.locator('a[href$="Yan-Zhang-CV.pdf"]');
@@ -201,7 +218,10 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
   assert.match(conferences, /分会场 31/);
   assert.match(conferences, /湖南省工程技术研究中心年会/);
   await checkActivities(page, true);
-  await checkWidth(page);
+  await menu.tap();
+  await sheet.getByRole('link', { name: '奖项', exact: true }).tap();
+  await page.waitForURL(server.url + 'zh/awards/');
+  await checkAwards(page, true);
   await page.goto(server.url + 'zh/research/');
   await page.waitForURL(server.url + 'zh/research/');
   const chart = page.getByRole('slider');
