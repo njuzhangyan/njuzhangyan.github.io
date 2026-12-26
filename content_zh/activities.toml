@@ -19,36 +19,36 @@ type = "cards"
 columns = 1
 
 [[sections.items]]
-date = "2026.06.28"
 title = "城市出行网络韧性的涌现特征与关键结构识别研究——以南京市为例"
-subtitle = "2026 年中国城市地理学术年会"
+subtitle = "2026 年中国城市地理学术年会，陕西·西安"
+date = "2026.06.28"
 place = "专题 25 · 城市交通出行研究的新视角与新方法"
-content = "张岩 · 口头报告 · 陕西·西安"
+content = "张岩 · 口头报告"
 
 [[sections.items]]
-date = "2026.06"
 title = "极端灾害情景下的通勤者滞留与避难场所配置——以北京都市圈为例"
-subtitle = "第十三届国际人口地理学大会（ICPG 2026 Nanjing）"
+subtitle = "第十三届国际人口地理学大会（ICPG 2026 Nanjing），江苏·南京"
+date = "2026.06"
 place = "分会场 31 · Human Mobility in Response to Natural Hazards"
-content = "张岩 · 口头报告 · 江苏·南京"
+content = "张岩 · 口头报告"
 
 [[sections.items]]
-date = "2025.11"
 title = "极端天气下城际出行的韧性演化过程与机制研究"
-subtitle = "湖南省工程技术研究中心年会"
-content = "张岩 · 口头报告 · 湖南·长沙"
+subtitle = "湖南省工程技术研究中心年会，湖南·长沙"
+date = "2025.11"
+content = "张岩 · 口头报告"
 
 [[sections.items]]
-date = "2025.09"
 title = "极端天气下城市内部人口流动韧性格局的尺度效应"
-subtitle = "第八届跨学科城市研究国际会议（City+2025@Oxford）"
-content = "张岩 · 口头报告 · 英国·牛津\n\n本次参会获南京大学研究生院资助，并获得会议主办方颁发的 **Travel Grant** 和 **Effective Presentation Skills Award**。"
+subtitle = "第八届跨学科城市研究国际会议（City+2025@Oxford），英国·牛津"
+date = "2025.09"
+content = "张岩 · 口头报告\n\n本次参会获南京大学研究生院资助，并获得会议主办方颁发的 **Travel Grant** 和 **Effective Presentation Skills Award**。"
 
 [[sections.items]]
-date = "2024"
 title = "气候变化背景下极端降雨对城市群系统的非均衡影响"
-subtitle = "第十一届全国高校地理信息科学博士生学术论坛"
-content = "张岩 · 口头报告 · 江苏·南京"
+subtitle = "第十一届全国高校地理信息科学博士生学术论坛，江苏·南京"
+date = "2024"
+content = "张岩 · 口头报告"
 
 [[sections]]
 id = "lectures"

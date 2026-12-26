@@ -135,7 +135,7 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   assert.match(await presentations.innerText(), /ICPG 2026/);
   assert.match(await presentations.innerText(), /Session 31 · Human Mobility in Response to Natural Hazards/);
   for (const location of ['Shaanxi · Xi’an', 'Jiangsu · Nanjing', 'Hunan · Changsha', 'UK · Oxford']) {
-    assert.ok((await presentations.innerText()).includes('Oral presentation · ' + location));
+    assert.ok((await presentations.locator('.card p.text-accent').allTextContents()).some(line => line.endsWith(', ' + location)));
   }
   await checkActivities(page, false);
   await nav.getByRole('link', { name: 'Awards', exact: true }).click();
@@ -208,8 +208,8 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
   await page.waitForURL(server.url + 'zh/activities/');
   const conferences = await page.locator('#presentations').innerText();
   assert.doesNotMatch(conferences, /陕西师范大学|南京大学（|中国南京/);
-  const places = await page.locator('#presentations .card .markdown p:first-child').allTextContents();
-  assert.deepEqual(places.map(line => line.split(' · ').at(-1)),
+  const places = await page.locator('#presentations .card p.text-accent').allTextContents();
+  assert.deepEqual(places.map(line => line.split('，').at(-1)),
     ['陕西·西安', '江苏·南京', '湖南·长沙', '英国·牛津', '江苏·南京']);
   assert.match(conferences, /2025\.09/);
   assert.match(conferences, /专题 25/);

@@ -19,36 +19,36 @@ type = "cards"
 columns = 1
 
 [[sections.items]]
-date = "28 Jun 2026"
 title = "Emergent Properties of Urban Mobility Network Resilience and the Identification of Key Structures: A Case Study of Nanjing"
-subtitle = "2026 China Urban Geography Annual Conference"
+subtitle = "2026 China Urban Geography Annual Conference, Shaanxi · Xi’an"
+date = "28 Jun 2026"
 place = "Session 25 · New Perspectives and Methods in Urban Mobility Research"
-content = "Yan Zhang · Oral presentation · Shaanxi · Xi’an"
+content = "Yan Zhang · Oral presentation"
 
 [[sections.items]]
-date = "Jun 2026"
 title = "Stranded Commuters and Shelter Allocation under Extreme Disaster Scenario: Evidence from the Beijing Metropolitan Region"
-subtitle = "13th International Conference on Population Geographies (ICPG 2026 Nanjing)"
+subtitle = "13th International Conference on Population Geographies (ICPG 2026 Nanjing), Jiangsu · Nanjing"
+date = "Jun 2026"
 place = "Session 31 · Human Mobility in Response to Natural Hazards"
-content = "Yan Zhang · Oral presentation · Jiangsu · Nanjing"
+content = "Yan Zhang · Oral presentation"
 
 [[sections.items]]
-date = "Nov 2025"
 title = "The Evolution of Intercity Mobility Resilience Under Extreme Weather and Its Underlying Mechanisms"
-subtitle = "Annual Meeting of the Hunan Provincial Engineering Technology Research Center"
-content = "Yan Zhang · Oral presentation · Hunan · Changsha"
+subtitle = "Annual Meeting of the Hunan Provincial Engineering Technology Research Center, Hunan · Changsha"
+date = "Nov 2025"
+content = "Yan Zhang · Oral presentation"
 
 [[sections.items]]
-date = "Sep 2025"
 title = "Scaling Effects of Intra-city Human Mobility Resilience Patterns under Extreme Weather"
-subtitle = "8th International Conference on Interdisciplinary Urban Studies (City+2025@Oxford)"
-content = "Yan Zhang · Oral presentation · UK · Oxford\n\nThe Graduate School of Nanjing University supported my participation. The conference organisers awarded me a **Travel Grant** and the **Effective Presentation Skills Award**."
+subtitle = "8th International Conference on Interdisciplinary Urban Studies (City+2025@Oxford), UK · Oxford"
+date = "Sep 2025"
+content = "Yan Zhang · Oral presentation\n\nThe Graduate School of Nanjing University supported my participation. The conference organisers awarded me a **Travel Grant** and the **Effective Presentation Skills Award**."
 
 [[sections.items]]
-date = "2024"
 title = "Uneven Impacts of Extreme Rainfall on Urban Agglomeration Systems under Climate Change"
-subtitle = "11th National Doctoral Student Forum on GIS"
-content = "Yan Zhang · Oral presentation · Jiangsu · Nanjing"
+subtitle = "11th National Doctoral Student Forum on GIS, Jiangsu · Nanjing"
+date = "2024"
+content = "Yan Zhang · Oral presentation"
 
 [[sections]]
 id = "lectures"
