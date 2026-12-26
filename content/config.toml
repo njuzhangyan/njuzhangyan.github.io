@@ -19,7 +19,6 @@ orcid = "https://orcid.org/0000-0002-5076-1540"
 researchgate = "https://www.researchgate.net/profile/Yan-Zhang-605"
 linkedin = "https://www.linkedin.com/in/yan-zhang-524597440/?locale=zh"
 github = "https://github.com/njuzhangyan"
-cv = "/cv"
 
 [features]
 enable_likes = true
