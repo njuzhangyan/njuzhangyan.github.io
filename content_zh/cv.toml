@@ -44,6 +44,18 @@ content = "本科毕业论文研究江苏省水系景观格局。"
 icon = "graduation-cap"
 
 [[sections]]
+id = "cv-publications"
+type = "publications"
+title = "论文"
+description = "第一作者期刊论文"
+view = "full"
+filter = "first-author"
+types = ["journal"]
+order = "newest"
+filters = []
+previews = "none"
+
+[[sections]]
 id = "practice"
 type = "timeline"
 title = "工作经历"

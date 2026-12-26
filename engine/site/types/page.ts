@@ -55,7 +55,7 @@ export interface SectionConfig extends PaperListOptions {
     limit?: number;
     columns?: number;
     image_fit?: 'cover' | 'contain';
-    filter?: 'selected' | 'all';
+    filter?: 'selected' | 'first-author' | 'all';
     keywords?: string[];
     types?: string[];
     years?: number[];

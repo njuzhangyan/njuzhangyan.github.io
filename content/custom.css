@@ -150,6 +150,16 @@ article > img[src*="papers/"] {
   object-fit: contain;
 }
 
+/* CV entries link to each paper's details from the title. */
+#cv-publications .card .line-clamp-3,
+#cv-publications .card .mt-auto {
+  display: none;
+}
+
+#cv-publications .card p.mb-3 {
+  margin-bottom: 0;
+}
+
 /* The homepage uses PRISM's short list. Keep the journal line distinct. */
 #featured h2 + a { white-space: nowrap; }
 

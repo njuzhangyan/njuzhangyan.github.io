@@ -77,7 +77,7 @@ function searchTextOf(paper: Publication): string {
 }
 
 /** The site owner's position in the byline. Unmatched names and editor lists stay in All only. */
-function authorshipOf(paper: Publication) {
+export function authorshipOf(paper: Publication) {
   if (paper.areEditors) return;
   const index = paper.authors.findIndex((author) => author.isHighlighted);
   if (index < 0) return;

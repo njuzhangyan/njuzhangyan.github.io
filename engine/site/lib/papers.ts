@@ -9,6 +9,7 @@ import { postsAboutPapers } from './posts';
 import { loadMessages } from './text';
 import { loadPaperButtons } from './paperButtons';
 import { paperAddresses } from './paperAddress';
+import { authorshipOf } from './paperList';
 import { textsOf } from './values';
 
 /** The pages that are a list of papers. */
@@ -71,6 +72,7 @@ export function choosePapers(papers: Publication[], section: SectionConfig): Pub
 
   return papers.filter((paper) =>
     (section.filter !== 'selected' || paper.selected) &&
+    (section.filter !== 'first-author' || authorshipOf(paper) === 'first') &&
     (keywords.length === 0 || lowerCase(paper.keywords).some((keyword) => keywords.includes(keyword))) &&
     (types.length === 0 || types.includes(paper.type)) &&
     (years.length === 0 || years.includes(String(paper.year))),

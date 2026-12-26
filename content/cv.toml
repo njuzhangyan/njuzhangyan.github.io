@@ -43,6 +43,18 @@ content = "My undergraduate thesis examined the landscape patterns of water syst
 icon = "graduation-cap"
 
 [[sections]]
+id = "cv-publications"
+type = "publications"
+title = "Publications"
+description = "First-author journal articles"
+view = "full"
+filter = "first-author"
+types = ["journal"]
+order = "newest"
+filters = []
+previews = "none"
+
+[[sections]]
 id = "practice"
 type = "timeline"
 title = "Professional Experience"

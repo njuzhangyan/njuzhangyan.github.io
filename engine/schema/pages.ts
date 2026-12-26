@@ -66,9 +66,9 @@ const image_fit = z.enum(['cover', 'contain']).optional().meta(label(
 
 /** Which papers a list shows. */
 const paperFilters = {
-  filter: z.enum(['selected', 'all']).optional().meta(label(
-    'Which papers', '“selected” shows only papers with selected = {true} in the .bib file.',
-    '论文范围', 'selected 仅显示 .bib 文件中标记了 selected = {true} 的论文。')),
+  filter: z.enum(['selected', 'first-author', 'all']).optional().meta(label(
+    'Which papers', '“selected” shows papers marked selected = {true}. “first-author” shows papers you authored first.',
+    '论文范围', 'selected 显示标记了 selected = {true} 的论文。first-author 仅显示你是第一作者的论文。')),
   keywords: z.array(printed()).optional().meta(label(
     'Only with these keywords', 'Papers that have one of them in their keywords field.',
     '按关键词筛选', '仅显示 keywords 字段包含任一关键词的论文。')),
