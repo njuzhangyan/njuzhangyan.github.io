@@ -93,11 +93,4 @@ columns = 1
 [[sections.items]]
 icon = "book-open-check"
 title = "Journal Reviewer"
-content = """
-- *Cities*
-- *Sustainable Cities and Society*
-- *Transportation Research Part D: Transport and Environment*
-- *Habitat International*
-- *Journal of Transport Geography*
-- *International Journal of Disaster Risk Reduction*
-"""
+content = "I review manuscripts for journals including *Cities*, *Sustainable Cities and Society*, *Transportation Research Part D: Transport and Environment*, *Habitat International*, *Journal of Transport Geography*, and *International Journal of Disaster Risk Reduction*."

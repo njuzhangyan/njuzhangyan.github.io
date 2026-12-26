@@ -67,13 +67,6 @@ main:has(#honours) header p,
 
 #honours .card-grid > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
-#service .markdown ul {
-  columns: 20rem 2;
-  column-gap: 2.5rem;
-}
-
-#service .markdown li { break-inside: avoid; }
-
 @media screen and (max-width: 44rem) {
   #activity-index .flex-wrap {
     display: grid;

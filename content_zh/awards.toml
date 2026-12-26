@@ -92,12 +92,5 @@ columns = 1
 
 [[sections.items]]
 icon = "book-open-check"
-title = "期刊审稿人"
-content = """
-- *Cities*
-- *Sustainable Cities and Society*
-- *Transportation Research Part D: Transport and Environment*
-- *Habitat International*
-- *Journal of Transport Geography*
-- *International Journal of Disaster Risk Reduction*
-"""
+title = "审稿人"
+content = "担任 *Cities*、*Sustainable Cities and Society*、*Transportation Research Part D: Transport and Environment*、*Habitat International*、*Journal of Transport Geography*、*International Journal of Disaster Risk Reduction* 等期刊的同行评审人。"
