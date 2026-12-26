@@ -66,8 +66,9 @@ test('journal papers have matching detail pages and Chinese records use Chinese 
     assert.equal(paper.description.match(/[。？]/g)?.length, 2, id);
     assert.equal(english.description.match(/[.?](?: |$)/g)?.length, 2, id);
     assert.equal(english.doi ?? english.url, paper.doi ?? paper.url);
-    // Abstracts use the paper's original language on both versions of the site.
-    assert.equal(english.abstract, paper.abstract, id);
+    // Chinese journals publish a separate English abstract for the English site.
+    assert.match(english.abstract, /^[A-Z].+\.$/, id);
+    if (paper.badges !== 'In Chinese') assert.equal(english.abstract, paper.abstract, id);
     assert.doesNotMatch(paper.abstract, /[\r\n]/, id);
     assert.match(paper.abstract, paper.badges === 'In Chinese' ? /^\p{Script=Han}.+。$/u : /^[A-Z].+\.$/, id);
     for (const prefix of ['', 'zh/']) {
@@ -80,7 +81,7 @@ test('journal papers have matching detail pages and Chinese records use Chinese 
       assert.ok(citation, file);
       assert.doesNotMatch(citation, /(?:abstract|description|figure|preview)\s*=/);
       assert.ok(markup.includes('name="citation_title"'), file);
-      assert.ok(markup.includes(paper.abstract.slice(0, 24)), file);
+      assert.ok(markup.includes((prefix ? paper : english).abstract.slice(0, 24)), file);
       if (prefix && paper.badges === 'In Chinese') {
         for (const name of [paper.title, paper.journal, ...paper.author.split(' and ')]) {
           assert.match(name, /\p{Script=Han}/u);

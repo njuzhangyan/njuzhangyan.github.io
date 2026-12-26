@@ -22,7 +22,7 @@
 | 教育与工作经历 | `cv.toml` |
 | 城际出行研究数据与代码 | `research.toml` 和 `resources.toml` |
 
-新增论文时，请保持中英文 BibTeX 的文献键一致，这样切换语言时会指向同一篇论文。两版的 `abstract` 都用论文发表时的单段原文，`description` 分别填写英文和中文简介。用 `selected = {true}` 标记精选论文，首页最多展示三篇。更新简历时请同步替换 [公开版 PDF](public/Yan-Zhang-CV.pdf)。两种语言共用 [头像](public/yan-zhang.jpg)。
+新增论文时，请保持中英文 BibTeX 的文献键一致，这样切换语言时会指向同一篇论文。中文期刊论文的 `abstract` 在英文站使用刊出的英文摘要，在中文站使用中文摘要。英文期刊论文两站均使用英文摘要。摘要保留单段原文，`description` 分别填写英文和中文简介。用 `selected = {true}` 标记精选论文，首页最多展示三篇。更新简历时请同步替换 [公开版 PDF](public/Yan-Zhang-CV.pdf)。两种语言共用 [头像](public/yan-zhang.jpg)。
 
 ## 本地运行与发布
 
@@ -40,6 +40,8 @@ npm run test:browser
 浏览器测试使用 Chromium。若本机未安装，可运行 `npx playwright install chromium`。提交到 `main` 后，[GitHub Actions](https://github.com/njuzhangyan/njuzhangyan.github.io/actions/workflows/deploy.yml) 自动构建并将 `out/` 发布至 GitHub Pages。
 
 ## 来源与许可
+
+中文期刊论文的英文摘要来源包括[《地理科学进展》论文第 896 页](https://www.progressingeography.com/CN/PDF/10.18306/dlkxjz.2026.04.015)、[《上海城市规划》论文第 49 页](https://www.shplanning.com.cn/archive/detail/id/1122.html)、[《小城镇建设》](https://www.dosct.cn/cn/article/doi/10.3969/j.issn.1009-1483.2021.03.006)和[《城市学报》](https://cshi.cbpt.cnki.net/portal/journal/portal/client/paper/e62b442863ada10bdda196e98035fd9f)的期刊页面，以及[《规划师》论文在 ResearchGate 上的英文摘要](https://www.researchgate.net/publication/414490597_The_Human-centered_Value_Shift_in_Resilient_Urban_Construction_and_Its_Integration_Strategies_in_Planning)。
 
 [城际出行图表](custom/sections/Mobility.tsx) 使用 Yan Zhang 和 Yuwen Lu 的[长三角城际出行项目数据](https://github.com/njuzhangyan/Inter_city_mobility_typhoon/tree/813c2b958e3573fb1b0b61a95763bd237d3d1c06/datasets)。[研究页](https://njuzhangyan.github.io/zh/research/) 提供计算方法与数据链接。
 
