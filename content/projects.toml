@@ -62,9 +62,3 @@ title = "Urban planning assessment for Zhangjiagang, Jiangsu"
 [[sections.items]]
 date = "2019–2020"
 title = "Emergency shelter planning for Jinhu County"
-
-[[sections]]
-id = "data"
-title = "Research Data"
-type = "markdown"
-content = "Yan Zhang and Yuwen Lu compiled daily travel indices for 41 cities in the Yangtze River Delta. [Explore intercity mobility during Typhoon Bebinca](/research)."

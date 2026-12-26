@@ -62,9 +62,3 @@ title = "江苏省张家港市城市规划评估"
 [[sections.items]]
 date = "2019–2020"
 title = "金湖县应急避难场所规划"
-
-[[sections]]
-id = "data"
-title = "研究数据"
-type = "markdown"
-content = "张岩与鲁钰雯共同整理了长三角 41 座城市的逐日出行指数。[查看台风“贝碧嘉”期间的城际出行变化](/research)。"
