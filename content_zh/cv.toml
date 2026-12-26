@@ -61,7 +61,6 @@ icon = "briefcase-business"
 id = "cv-publications"
 type = "publications"
 title = "论文"
-description = "第一作者期刊论文"
 view = "citations"
 filter = "first-author"
 types = ["journal"]

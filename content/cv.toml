@@ -60,7 +60,6 @@ icon = "briefcase-business"
 id = "cv-publications"
 type = "publications"
 title = "Publications"
-description = "First-author journal articles"
 view = "citations"
 filter = "first-author"
 types = ["journal"]

@@ -150,10 +150,10 @@ article > img[src*="papers/"] {
   object-fit: contain;
 }
 
-/* Plain references with hanging numbers, also when printing the CV. */
+/* Unnumbered references on screen and in print. */
 .citation-list {
-  list-style: decimal outside;
-  padding-inline-start: 2.25em;
+  list-style: none;
+  padding-inline-start: 0;
   color: #000;
   font-weight: 400;
   line-height: 1.65;
@@ -162,13 +162,12 @@ article > img[src*="papers/"] {
 
 .citation-list li { break-inside: avoid; }
 .citation-list li + li { margin-top: .85em; }
-.citation-list li::marker { content: "[" counter(list-item) "]  "; }
 .citation-list strong { color: inherit; font-weight: 700; }
 
 @media screen {
   .dark .citation-list {
     background: #f5f5f5;
-    padding: 1rem 1rem 1rem 3em;
+    padding: 1rem;
   }
 }
 
