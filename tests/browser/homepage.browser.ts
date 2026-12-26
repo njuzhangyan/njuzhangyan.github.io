@@ -125,7 +125,7 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   assert.match(await page.locator('#lead .card').first().innerText(), /26CXJH0409/);
   await nav.getByRole('link', { name: 'Academic Activities', exact: true }).click();
   await page.waitForURL(server.url + 'activities/');
-  await page.getByRole('heading', { name: 'Conference Presentations' }).waitFor();
+  await page.getByRole('heading', { name: 'Presentations', exact: true }).waitFor();
   await page.getByRole('heading', { name: 'Conference Papers' }).waitFor();
   const oxford = await page.locator('#presentations .card').filter({ hasText: 'City+2025@Oxford' }).innerText();
   assert.match(oxford, /Graduate School of Nanjing University/);
