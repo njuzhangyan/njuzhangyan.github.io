@@ -65,8 +65,10 @@ async function checkWidth(page: Page) {
 
 async function checkActivities(page: Page, mobile: boolean) {
   const icpg = page.locator('#presentations .card').filter({ hasText: 'ICPG 2026 Nanjing' });
-  assert.equal(await icpg.locator('h3').innerText(),
-    'Stranded Commuters and Shelter Allocation under Extreme Disaster Scenario: Evidence from the Beijing Metropolitan Region');
+  const icpgTitle = new URL(page.url()).pathname.startsWith('/zh/')
+    ? '极端灾害情景下的通勤者滞留与避难场所配置——以北京都市圈为例'
+    : 'Stranded Commuters and Shelter Allocation under Extreme Disaster Scenario: Evidence from the Beijing Metropolitan Region';
+  assert.equal(await icpg.locator('h3').innerText(), icpgTitle);
   assert.match(await icpg.innerText(), /31 · Human Mobility in Response to Natural Hazards/);
   for (const section of ['lectures', 'service']) {
     const jump = page.locator(`#activity-index a[href="#${section}"]`);
