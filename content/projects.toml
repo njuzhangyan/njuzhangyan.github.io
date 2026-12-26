@@ -1,5 +1,6 @@
 type = "page"
 title = "Projects"
+description = "Selected projects I work on."
 
 [[sections]]
 id = "lead"

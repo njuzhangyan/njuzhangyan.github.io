@@ -1,5 +1,6 @@
 type = "page"
 title = "项目"
+description = "我参与的部分项目。"
 
 [[sections]]
 id = "lead"
