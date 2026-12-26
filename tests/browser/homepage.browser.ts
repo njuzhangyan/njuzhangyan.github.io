@@ -90,7 +90,7 @@ async function checkAwards(page: Page, zh: boolean) {
   await honours.getByText(zh ? '研究生国家奖学金' : 'National Scholarship for Graduate Students', { exact: true }).waitFor();
   assert.equal(await page.locator('main h1').innerText(), zh ? '奖项' : 'Awards');
   assert.equal(await page.locator('main header p').innerText(),
-    zh ? '我获得的荣誉与奖项。' : 'Honours, grants and work for the community.');
+    zh ? '我获得的荣誉与奖项。' : 'Honours and awards I have received.');
   const cards = honours.locator('.card');
   assert.equal(await cards.count(), 11);
   assert.equal(await cards.locator('h2 svg').count(), 11);

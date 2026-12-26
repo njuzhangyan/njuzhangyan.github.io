@@ -1,6 +1,6 @@
 type = "page"
 title = "Awards"
-description = "Honours, grants and work for the community."
+description = "Honours and awards I have received."
 
 [[sections]]
 id = "honours"

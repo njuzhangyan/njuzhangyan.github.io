@@ -1,6 +1,6 @@
 type = "page"
 title = "Academic Activities"
-description = "Teaching, talks, workshops, outreach, and academic service."
+description = "Academic talks, workshops, science outreach, teaching, and academic service."
 
 [[sections]]
 id = "activity-index"
