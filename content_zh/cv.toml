@@ -70,5 +70,5 @@ links = [
   { label = "期刊论文", icon = "book-open", url = "/publications" },
   { label = "研究与规划项目", icon = "map", url = "/projects" },
   { label = "学术活动", icon = "mic", url = "/activities" },
-  { label = "荣誉与奖学金", icon = "award", url = "/awards" }
+  { label = "奖项", icon = "award", url = "/awards" }
 ]

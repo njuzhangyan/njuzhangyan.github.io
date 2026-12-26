@@ -39,7 +39,7 @@ target = "activities"
 href = "/activities"
 
 [[navigation]]
-title = "荣誉"
+title = "奖项"
 type = "page"
 target = "awards"
 href = "/awards"

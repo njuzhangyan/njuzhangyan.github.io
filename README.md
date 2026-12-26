@@ -1,6 +1,6 @@
 # Yan Zhang · 张岩
 
-[中文主页](https://njuzhangyan.github.io/zh/) · [English](https://njuzhangyan.github.io/) · [论文](https://njuzhangyan.github.io/zh/publications/) · [项目](https://njuzhangyan.github.io/zh/projects/) · [学术活动](https://njuzhangyan.github.io/zh/activities/) · [荣誉](https://njuzhangyan.github.io/zh/awards/) · [简历](https://njuzhangyan.github.io/zh/cv/)
+[中文主页](https://njuzhangyan.github.io/zh/) · [English](https://njuzhangyan.github.io/) · [论文](https://njuzhangyan.github.io/zh/publications/) · [项目](https://njuzhangyan.github.io/zh/projects/) · [学术活动](https://njuzhangyan.github.io/zh/activities/) · [奖项](https://njuzhangyan.github.io/zh/awards/) · [简历](https://njuzhangyan.github.io/zh/cv/)
 
 我是南京大学建筑与城市规划学院城乡规划学博士研究生，现于伦敦大学学院 SpaceTimeLab 访学。我的研究关注城市韧性、交通与人口流动、气候灾害与防灾减灾。
 
@@ -18,7 +18,7 @@
 | 论文、期刊信息和 DOI | `publications.bib` 和 `publications.toml` |
 | 科研项目与规划实践 | `projects.toml` |
 | 学术活动 | `activities.toml` |
-| 荣誉与奖学金 | `awards.toml` |
+| 奖项 | `awards.toml` |
 | 教育与工作经历 | `cv.toml` |
 | 城际出行研究数据与代码 | `research.toml` 和 `resources.toml` |
 

@@ -65,6 +65,8 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   await page.locator('html[data-theme="dark"]').waitFor();
   await page.reload();
   await page.locator('html[data-theme="dark"]').waitFor();
+  assert.deepEqual(await nav.locator('[data-nav-href]').allTextContents(),
+    ['About', 'Publications', 'Projects', 'Academic Activities', 'Awards', 'CV']);
   assert.equal(await page.locator('#featured h3 a').count(), 3);
   await page.locator('#news').getByText('National Scholarship', { exact: true }).waitFor();
   await nav.getByRole('link', { name: 'Academic Activities', exact: true }).click();
@@ -79,7 +81,7 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   await nav.locator('summary[title="English"]').click();
   await nav.locator('a[hreflang="zh"]').click();
   await page.waitForURL(server.url + 'zh/publications/');
-  await nav.getByRole('link', { name: '荣誉', exact: true }).click();
+  await nav.getByRole('link', { name: '奖项', exact: true }).click();
   await page.waitForURL(server.url + 'zh/awards/');
   await page.getByText('国家奖学金', { exact: true }).waitFor();
   await checkWidth(page);
@@ -126,6 +128,8 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
     'https://www.researchgate.net/profile/Yan-Zhang-605');
   const sheet = page.locator('nav .menu-sheet');
   await menu.tap();
+  assert.deepEqual(await sheet.getByRole('link').allTextContents(),
+    ['关于我', '论文', '项目', '学术活动', '奖项', '简历']);
   await sheet.getByRole('link', { name: '项目' }).tap();
   await page.waitForURL(server.url + 'zh/projects/');
   await page.locator('#data a[href$="research/"]').tap();
