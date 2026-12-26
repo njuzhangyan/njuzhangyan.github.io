@@ -60,12 +60,22 @@ test('journal papers have matching detail pages and Chinese records use Chinese 
   for (const [id, paper] of zh) {
     const english = en.get(id)!;
     assert.equal(english.year, paper.year);
+    assert.equal(english.preview, paper.preview);
+    assert.equal(english.figure, paper.figure);
+    assert.ok(existsSync(join(root, 'out/papers', paper.preview)), id);
+    assert.equal(paper.description.match(/[。？]/g)?.length, 2, id);
+    assert.equal(english.description.match(/[.?](?: |$)/g)?.length, 2, id);
     assert.equal(english.doi ?? english.url, paper.doi ?? paper.url);
     for (const prefix of ['', 'zh/']) {
       const file = 'out/' + prefix + 'publications/' + id + '/index.html';
       assert.ok(existsSync(join(root, file)), file);
+      const markup = read(file);
+      assert.ok(markup.includes('papers/' + paper.preview), file);
+      assert.ok(markup.includes(prefix ? '查看大图' : 'View figure'), file);
+      const citation = markup.match(/<pre[^>]*>([\s\S]*?)<\/pre>/)?.[1];
+      assert.ok(citation, file);
+      assert.doesNotMatch(citation, /(?:description|figure|preview)\s*=/);
       if (prefix && paper.badges === 'In Chinese') {
-        const markup = read(file);
         for (const name of [paper.title, paper.journal, ...paper.author.split(' and ')]) {
           assert.match(name, /\p{Script=Han}/u);
           assert.ok(markup.includes(name), name);

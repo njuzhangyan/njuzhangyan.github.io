@@ -101,3 +101,51 @@
     text-wrap: balance;
   }
 }
+
+/* Keep the full two-sentence overview on every publication card. */
+.card:has(img[src*="papers/"]) p.line-clamp-3 {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+  line-height: 1.7;
+}
+
+.card .relative:has(> img[src*="papers/"]) {
+  background: white;
+  border: 1px solid var(--neutral-200);
+}
+
+.card img[src*="papers/"] {
+  padding: .5rem;
+}
+
+@container (min-width: 36rem) {
+  .card .self-start:has(img[src*="papers/"]) {
+    width: clamp(11.5rem, 29cqi, 17rem);
+  }
+}
+
+article > img[src*="papers/"] {
+  display: block;
+  margin-inline: auto;
+  padding: .6rem;
+  background: white;
+  max-height: 36rem;
+  object-fit: contain;
+}
+
+/* Keep the link to the complete list beside the heading in the full view. */
+#featured > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: .5rem;
+}
+
+#featured .markdown-compact {
+  font-size: .875rem;
+}
+
+#featured > div > :last-child {
+  grid-column: 1 / -1;
+}

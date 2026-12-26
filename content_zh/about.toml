@@ -14,6 +14,10 @@ source = "bio.md"
 id = "featured"
 type = "publications"
 title = "代表性论文"
+description = "[查看全部 →](/publications)"
+view = "full"
+previews = "whole"
+filters = []
 filter = "selected"
 limit = 3
 

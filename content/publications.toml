@@ -6,4 +6,10 @@ filters = ["search", "year"]
 max_authors = 8
 short_venues = false
 paper_pages = true
+previews = "whole"
 group_by = "year"
+
+[[buttons]]
+field = "figure"
+label = "View figure"
+icon = "zoom-in"

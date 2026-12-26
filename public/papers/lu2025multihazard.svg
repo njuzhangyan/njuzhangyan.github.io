@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="title desc">
+  <title id="title">城市群韧性协同体系 · Urban agglomeration resilience</title>
+  <desc id="desc">Schematic of how risk management, resilience building and regional governance interact across cities.</desc>
+  <defs>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse">
+      <path d="M0 0L8 4 0 8 2 4Z" fill="#55819a"/>
+    </marker>
+    <g id="town" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-25 0V-27H-11V-45H10V-20H24V0Z" fill="currentColor" stroke-width="3"/>
+      <path d="M-18-20V-7M-4-37V-7M3-37V-7M17-14V-7" stroke="white" stroke-width="3"/>
+    </g>
+    <g id="net" fill="#fcfdff" stroke="currentColor" stroke-width="4">
+      <circle r="51"/>
+      <use href="#town" y="21"/>
+    </g>
+  </defs>
+  <rect width="900" height="600" fill="#fff"/>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle" fill="#24455a">
+    <g fill="#f1f6fa" stroke="#d7e4ec" stroke-width="2">
+      <path d="M450 46 707 247 600 467 296 467 192 247Z" stroke="none"/>
+      <circle cx="450" cy="263" r="169" fill="#fff" stroke-dasharray="4 7"/>
+    </g>
+    <g fill="none" stroke="#7192a6" stroke-width="3.4" marker-start="url(#tip)" marker-end="url(#tip)">
+      <path d="M270 158 Q450 30 630 158"/>
+      <path d="M198 310 Q227 433 371 462"/>
+      <path d="M702 310 Q673 433 529 462"/>
+    </g>
+    <g fill="none" stroke="#a5bdc9" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M188 225 353 221 435 174 546 210 712 225 M353 221 448 338 546 210 353 221 M435 174 448 338 450 460"/>
+      <path d="M188 225 448 338 712 225 M353 221 450 460 546 210" stroke-dasharray="6 7"/>
+    </g>
+    <use href="#net" x="188" y="225" color="#c47442"/>
+    <use href="#net" x="712" y="225" color="#19857c"/>
+    <use href="#net" x="450" y="460" color="#336a99"/>
+    <g fill="#fff" stroke-width="5">
+      <circle cx="435" cy="174" r="10" stroke="#336a99"/>
+      <circle cx="353" cy="221" r="12" stroke="#c47442"/>
+      <circle cx="546" cy="210" r="11" stroke="#19857c"/>
+      <circle cx="448" cy="338" r="11" stroke="#336a99"/>
+    </g>
+    <rect x="306" y="251" width="288" height="74" fill="#fff" rx="20"/>
+    <g font-size="31" font-weight="700">
+      <text x="171" y="86" fill="#a55125">风险管理</text>
+      <text x="729" y="86" fill="#106e65">韧性提升</text>
+      <text x="450" y="551" fill="#235d8a">区域治理</text>
+      <text x="450" y="283">城市群韧性</text>
+    </g>
+    <g font-size="23">
+      <text x="171" y="119">Risk management</text>
+      <text x="729" y="119">Resilience building</text>
+      <text x="450" y="582">Regional governance</text>
+      <text x="450" y="313">Regional resilience</text>
+    </g>
+    <text x="877" y="574" text-anchor="end" font-size="18" fill="#556b7c">示意图 / Schematic</text>
+  </g>
+</svg>

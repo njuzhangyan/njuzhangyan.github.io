@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="title desc">
+  <title id="title">中兴村产业规划 · Industrial planning in Zhongxing Village</title>
+  <desc id="desc">Conceptual illustration of the relationships between population, land and industry in village planning. The landscape does not depict actual parcel boundaries.</desc>
+  <defs>
+    <g id="house" stroke-linejoin="round">
+      <path d="M-26-8V17L6 25 29 14V-10L14-28Z" fill="#fff" stroke="#627e82" stroke-width="2"/>
+      <path d="M-31-8 3 1 18-23 33-7 16-32-15-39Z" fill="#ad6550"/>
+      <path d="M-31-8 3 1 18-23-15-39Z" fill="#d98a62"/>
+      <path d="M6 2V24L-26 17V-6Z" fill="#e8ddd1"/>
+      <path d="M13 21V6L21 3V17M-17 3-8 5V13L-17 11Z" fill="#547285"/>
+    </g>
+    <g id="tree">
+      <path d="M0 0V-32" stroke="#5d6b63" stroke-width="5"/>
+      <path d="M0-55Q27-8 0-12Q-26-8 0-55" fill="#498470"/>
+      <path d="M0-55Q27-8 0-12" fill="#366a61"/>
+    </g>
+    <g id="workshop">
+      <path d="M0 0V-49L35-83 78-69 78-10 42 12Z" fill="#f8f7ec" stroke="#658588" stroke-width="2"/>
+      <path d="M0-49L35-83 78-69 42-37Z" fill="#6e989f"/>
+      <path d="M0-49 42-37V12L0 0" fill="#cddedb"/>
+      <path d="M7-35 33-28V-15L7-22Z M52 4V-20L68-30V-5Z" fill="#487484"/>
+    </g>
+    <pattern id="rows" width="16" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+      <path d="M0 2H16" stroke="#eaf3cf" stroke-width="3"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse">
+      <path d="M0 0L8 4 0 8 2 4Z" fill="#68897c"/>
+    </marker>
+  </defs>
+  <rect width="900" height="600" fill="#fff"/>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle" fill="#264d50">
+    <g font-size="33" font-weight="700">
+      <text x="155" y="78">人口</text>
+      <text x="450" y="78">土地</text>
+      <text x="745" y="78">产业</text>
+    </g>
+    <g font-size="24">
+      <text x="155" y="112">Population</text>
+      <text x="450" y="112">Land</text>
+      <text x="745" y="112">Industry</text>
+    </g>
+    <g stroke="#68897c" stroke-width="3.5" marker-start="url(#arrow)" marker-end="url(#arrow)">
+      <path d="M244 78H366"/>
+      <path d="M533 78H657"/>
+    </g>
+    <g stroke="#9ab7b0" stroke-width="2.5" stroke-dasharray="6 7">
+      <path d="M155 139V297 M450 139V213 M745 139V288"/>
+    </g>
+    <path d="M37 338 454 177 866 317 866 339 447 545 37 358Z" fill="#a5b494"/>
+    <g stroke="#fbf9e9" stroke-width="6" stroke-linejoin="round">
+      <path d="M37 338 454 177 866 317 447 525Z" fill="#d4e2bc"/>
+      <path d="M306 234 454 177 605 229 464 294Z" fill="#cbcb79"/>
+      <path d="M306 234 464 294 260 390 110 310Z" fill="#afcda2"/>
+      <path d="M464 294 605 229 742 275 589 345Z" fill="#73af86"/>
+      <path d="M260 390 464 294 589 345 404 453Z" fill="#97b65b"/>
+      <path d="M260 390 464 294 589 345 404 453Z" fill="url(#rows)"/>
+      <path d="M404 453 589 345 696 400 504 498Z" fill="#dfc878"/>
+    </g>
+    <path d="M73 352Q154 339 267 375T506 382Q601 357 689 331T851 310" fill="none" stroke="#fffbea" stroke-width="28"/>
+    <path d="M73 352Q154 339 267 375T506 382Q601 357 689 331T851 310" fill="none" stroke="#80bfd0" stroke-width="18"/>
+    <path d="M289 363 324 405M647 321 679 367" stroke="#9b8968" stroke-width="15"/>
+    <use href="#tree" x="147" y="313"/><use href="#tree" x="296" y="304"/>
+    <use href="#house" x="220" y="281"/><use href="#house" x="263" y="310"/>
+    <use href="#house" x="189" y="323"/><use href="#tree" x="316" y="327"/>
+    <use href="#tree" x="354" y="265"/><use href="#tree" x="386" y="275"/>
+    <use href="#tree" x="602" y="301"/><use href="#tree" x="629" y="285"/>
+    <use href="#workshop" x="643" y="299"/><use href="#workshop" x="691" y="313"/>
+    <use href="#tree" x="798" y="303"/><use href="#tree" x="701" y="382"/>
+    <use href="#tree" x="370" y="469"/><use href="#tree" x="407" y="484"/>
+    <text x="877" y="574" text-anchor="end" font-size="18" fill="#556b7c">示意图 / Schematic</text>
+  </g>
+</svg>

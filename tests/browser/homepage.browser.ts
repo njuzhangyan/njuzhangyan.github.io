@@ -100,6 +100,7 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   assert.deepEqual(await nav.locator('[data-nav-href]').allTextContents(),
     ['About', 'Publications', 'Projects', 'Academic Activities', 'Awards', 'CV']);
   assert.equal(await page.locator('#featured h3 a').count(), 3);
+  assert.equal(await page.locator('#featured img[src*="papers/"]').count(), 3);
   await page.locator('#news').getByText('National Scholarship for Graduate Students', { exact: true }).waitFor();
   assert.match(await page.locator('#news').innerText(), /qualifying examination.*Excellent/);
   await page.locator('#about a[href$="projects/#lead"]').click();
@@ -213,9 +214,14 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
   await page.waitForURL(server.url + 'zh/publications/');
   await page.getByPlaceholder('搜索论文...').fill('贝碧嘉');
   await page.locator('h3 a[href$="zhang2026shanghai/"]').waitFor();
-  await page.locator('h3 a[href$="zhang2025multiphase/"]').waitFor({ state: 'hidden' });
+  // The second match mentions the typhoon in its Chinese overview only.
+  await page.locator('h3 a[href$="zhang2025multiphase/"]').waitFor();
+  await page.locator('h3 a[href$="zhang2025climate/"]').waitFor({ state: 'hidden' });
+  assert.equal(await page.locator('h3 a').count(), 2);
   await checkWidth(page);
   await page.locator('h3 a[href$="zhang2026shanghai/"]').tap();
   await page.waitForURL(server.url + 'zh/publications/zhang2026shanghai/');
+  await page.locator('article img[src$="zhang2026shanghai.png"]').evaluate((image: HTMLImageElement) => image.decode());
+  assert.match(await page.locator('article section').first().innerText(), /中心城区和远郊/);
   await checkWidth(page);
 });

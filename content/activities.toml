@@ -71,13 +71,13 @@ columns = 1
 date = "2024"
 title = "Transfer Mechanism of Master Plan Construction Indicators under the Perspective of County Co-ordination"
 subtitle = "Annual Conference of the Urban Planning Society of China"
-content = "Yan Zhang · Conference paper in Chinese"
+content = "Yan Zhang · Conference paper in Chinese\n\nHow do development targets in a county master plan translate into targets for individual towns? The paper examines how counties can allocate those targets in light of local development needs."
 
 [[sections.items]]
 date = "2022"
 title = "Resilience Assessment of Urban Medical System Based on Multi-source Data"
 subtitle = "Annual Conference of the Urban Planning Society of China"
-content = "Yan Zhang · Conference paper in Chinese"
+content = "Yan Zhang · Conference paper in Chinese\n\nCan urban health services continue during a disruption, and how quickly can they recover? The paper examines how to combine multiple data sources to assess service continuity and recovery."
 
 [[sections]]
 id = "service"
