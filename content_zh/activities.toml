@@ -108,7 +108,8 @@ type = "cards"
 columns = 1
 
 [[sections.items]]
-date = "2025.09–2026.01"
 title = "《区域规划》"
-subtitle = "南京大学建筑与城市规划学院"
-content = "助教 · 本科生课程 · 2025 年秋季学期"
+subtitle = "助教，南京大学"
+date = "2025 年秋季学期"
+content = "建筑与城市规划学院 · 2025.09–2026.01"
+tags = ["本科生", "城乡规划"]

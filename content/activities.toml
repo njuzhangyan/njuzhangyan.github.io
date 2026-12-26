@@ -108,7 +108,8 @@ type = "cards"
 columns = 1
 
 [[sections.items]]
-date = "Sep 2025 – Jan 2026"
 title = "Regional Planning"
-subtitle = "School of Architecture and Urban Planning, Nanjing University"
-content = "Teaching Assistant · Undergraduate course · Fall 2025"
+subtitle = "Teaching Assistant, Nanjing University"
+date = "Fall 2025"
+content = "School of Architecture and Urban Planning · Sep 2025 – Jan 2026"
+tags = ["Undergraduate", "Urban Planning"]
