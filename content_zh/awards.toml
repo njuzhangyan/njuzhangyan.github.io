@@ -1,6 +1,6 @@
 type = "page"
 title = "奖项"
-description = "荣誉、资助与学术服务。"
+description = "我获得的荣誉与奖项。"
 
 [[sections]]
 id = "honours"
