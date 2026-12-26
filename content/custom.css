@@ -143,6 +143,19 @@ article > img[src*="papers/"] {
   object-fit: contain;
 }
 
+/* Match PRISM's Markdown heading rules on the four CV sections. */
+:is(#education, #practice, #cv-publications, #skills) > div > div > h2 {
+  width: 100%;
+  padding-bottom: .5rem;
+  border-bottom: 1px solid var(--neutral-200);
+}
+
+@media screen {
+  .dark :is(#education, #practice, #cv-publications, #skills) > div > div > h2 {
+    border-color: var(--neutral-800);
+  }
+}
+
 /* Unnumbered references on screen and in print. */
 .citation-list {
   list-style: none;
