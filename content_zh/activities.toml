@@ -2,6 +2,16 @@ type = "page"
 title = "学术活动"
 
 [[sections]]
+id = "activity-index"
+type = "links"
+links = [
+  { label = "会议报告", icon = "mic", url = "#presentations" },
+  { label = "学术讲座", icon = "monitor", url = "#lectures" },
+  { label = "会议论文", icon = "book-open", url = "#papers" },
+  { label = "学术服务", icon = "file-check", url = "#service" },
+]
+
+[[sections]]
 id = "presentations"
 title = "会议报告"
 type = "cards"
@@ -11,13 +21,13 @@ columns = 1
 date = "2026.06"
 title = "城市出行网络韧性的涌现特征与关键结构识别"
 subtitle = "中国城市地理学术年会 · 专题 25"
-content = "张岩 · 口头报告 · 陕西师范大学（陕西·西安）"
+content = "张岩 · 口头报告 · 陕西·西安"
 
 [[sections.items]]
 date = "2026.06"
 title = "第十三届国际人口地理学大会（ICPG 2026 Nanjing）"
 subtitle = "分会场 31 · Human Mobility in Response to Natural Hazards"
-content = "张岩 · 口头报告 · 南京大学（江苏·南京）"
+content = "张岩 · 口头报告 · 江苏·南京"
 
 [[sections.items]]
 date = "2025.11"
@@ -29,19 +39,25 @@ content = "张岩 · 口头报告 · 湖南·长沙"
 date = "2025.09"
 title = "极端天气下城市内部人口流动韧性格局的尺度效应"
 subtitle = "第八届跨学科城市研究国际会议（City+2025@Oxford）"
-content = "张岩 · 口头报告 · 英国牛津\n\n本次参会获南京大学研究生院资助，并获得会议主办方颁发的 **Travel Grant** 和 **Effective Presentation Skills Award**。"
+content = "张岩 · 口头报告 · 英国·牛津\n\n本次参会获南京大学研究生院资助，并获得会议主办方颁发的 **Travel Grant** 和 **Effective Presentation Skills Award**。"
 
 [[sections.items]]
 date = "2024"
 title = "气候变化背景下极端降雨对城市群系统的非均衡影响"
 subtitle = "第十一届全国高校地理信息科学博士生学术论坛"
-content = "张岩 · 口头报告 · 中国南京"
+content = "张岩 · 口头报告 · 江苏·南京"
 
 [[sections]]
 id = "lectures"
 title = "学术讲座"
-type = "markdown"
-content = "[张岩线上讲座 · 查看微信原文](https://mp.weixin.qq.com/s/3aBM2tTB5IQt6qrdvZ8s2Q)"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+date = "2026.05.24"
+title = "因果涌现在复杂系统韧性测度中的实际应用"
+subtitle = "集智俱乐部 · 集智斑图 · 「因果涌现」第七季第 9 期"
+content = "张岩 · 主讲人 · 线上讲座\n\n以全球工业系统和区域交通网络为例，介绍如何用因果涌现理论衡量复杂系统的韧性，并探讨这一方法在城市空间规划中的应用。"
 
 [[sections]]
 id = "papers"
@@ -60,3 +76,20 @@ date = "2022"
 title = "基于多源数据的城市医疗系统韧性评估"
 subtitle = "中国城市规划年会"
 content = "张岩 · 中文会议论文"
+
+[[sections]]
+id = "service"
+title = "学术服务"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+title = "期刊审稿人"
+content = """
+- *Cities*
+- *Sustainable Cities and Society*
+- *Transportation Research Part D: Transport and Environment*
+- *Habitat International*
+- *Journal of Transport Geography*
+- *International Journal of Disaster Risk Reduction*
+"""

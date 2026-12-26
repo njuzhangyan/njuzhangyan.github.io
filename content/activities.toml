@@ -2,6 +2,16 @@ type = "page"
 title = "Academic Activities"
 
 [[sections]]
+id = "activity-index"
+type = "links"
+links = [
+  { label = "Presentations", icon = "mic", url = "#presentations" },
+  { label = "Lectures", icon = "monitor", url = "#lectures" },
+  { label = "Conference Papers", icon = "book-open", url = "#papers" },
+  { label = "Academic Service", icon = "file-check", url = "#service" },
+]
+
+[[sections]]
 id = "presentations"
 title = "Conference Presentations"
 type = "cards"
@@ -11,37 +21,43 @@ columns = 1
 date = "Jun 2026"
 title = "Emergent Properties of Urban Mobility Network Resilience and the Identification of Key Structures"
 subtitle = "China Urban Geography Annual Conference · Session 25"
-content = "Yan Zhang · Oral presentation · Shaanxi Normal University, Xi’an, Shaanxi, China"
+content = "Yan Zhang · Oral presentation · Shaanxi · Xi’an"
 
 [[sections.items]]
 date = "Jun 2026"
 title = "13th International Conference on Population Geographies (ICPG 2026 Nanjing)"
 subtitle = "Session 31 · Human Mobility in Response to Natural Hazards"
-content = "Yan Zhang · Oral presentation · Nanjing University, Nanjing, Jiangsu, China"
+content = "Yan Zhang · Oral presentation · Jiangsu · Nanjing"
 
 [[sections.items]]
 date = "Nov 2025"
 title = "The Evolution of Intercity Mobility Resilience Under Extreme Weather and Its Underlying Mechanisms"
 subtitle = "Annual Meeting of the Hunan Provincial Engineering Technology Research Center"
-content = "Yan Zhang · Oral presentation · Changsha, Hunan, China"
+content = "Yan Zhang · Oral presentation · Hunan · Changsha"
 
 [[sections.items]]
 date = "Sep 2025"
 title = "Scaling Effects of Intra-city Human Mobility Resilience Patterns under Extreme Weather"
 subtitle = "8th International Conference on Interdisciplinary Urban Studies (City+2025@Oxford)"
-content = "Yan Zhang · Oral presentation · Oxford, UK\n\nThe Graduate School of Nanjing University supported my participation. The conference organisers awarded me a **Travel Grant** and the **Effective Presentation Skills Award**."
+content = "Yan Zhang · Oral presentation · UK · Oxford\n\nThe Graduate School of Nanjing University supported my participation. The conference organisers awarded me a **Travel Grant** and the **Effective Presentation Skills Award**."
 
 [[sections.items]]
 date = "2024"
 title = "Uneven Impacts of Extreme Rainfall on Urban Agglomeration Systems under Climate Change"
 subtitle = "11th National Doctoral Student Forum on GIS"
-content = "Yan Zhang · Oral presentation · Nanjing, China"
+content = "Yan Zhang · Oral presentation · Jiangsu · Nanjing"
 
 [[sections]]
 id = "lectures"
-title = "Academic Lectures"
-type = "markdown"
-content = "[Online lecture · Yan Zhang (WeChat, in Chinese)](https://mp.weixin.qq.com/s/3aBM2tTB5IQt6qrdvZ8s2Q)"
+title = "Lectures"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+date = "24 May 2026"
+title = "Applying Causal Emergence to Measure Resilience in Complex Systems"
+subtitle = "Swarma Club · Swarma Pattern · Causal Emergence, Season 7, Session 9"
+content = "Yan Zhang · Speaker · Online lecture\n\nI used examples from global industrial systems and regional transport networks to show how causal emergence can help measure resilience in complex systems. I also discussed how this approach could inform urban planning."
 
 [[sections]]
 id = "papers"
@@ -60,3 +76,20 @@ date = "2022"
 title = "Resilience Assessment of Urban Medical System Based on Multi-source Data"
 subtitle = "Annual Conference of the Urban Planning Society of China"
 content = "Yan Zhang · Conference paper in Chinese"
+
+[[sections]]
+id = "service"
+title = "Academic Service"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+title = "Journal Reviewer"
+content = """
+- *Cities*
+- *Sustainable Cities and Society*
+- *Transportation Research Part D: Transport and Environment*
+- *Habitat International*
+- *Journal of Transport Geography*
+- *International Journal of Disaster Risk Reduction*
+"""

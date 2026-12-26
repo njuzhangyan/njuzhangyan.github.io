@@ -63,6 +63,25 @@ async function checkWidth(page: Page) {
   assert.equal(overflow, 0, 'Horizontal overflow on ' + page.url());
 }
 
+async function checkActivities(page: Page, mobile: boolean) {
+  for (const section of ['lectures', 'service']) {
+    const jump = page.locator(`#activity-index a[href="#${section}"]`);
+    if (mobile) await jump.tap();
+    else await jump.click();
+    await page.waitForURL(`**/activities/#${section}`);
+    await page.locator(`#${section} h2`).waitFor();
+  }
+  const lecture = await page.locator('#lectures').innerText();
+  assert.ok(lecture.includes(mobile ? '因果涌现在复杂系统韧性测度中的实际应用' : 'Applying Causal Emergence'));
+  assert.ok(lecture.includes(mobile ? '2026.05.24' : '24 May 2026'));
+  assert.equal(await page.locator('a[href*="mp.weixin.qq.com"]').count(), 0);
+  const service = page.locator('#service');
+  assert.ok((await service.innerText()).includes(mobile ? '期刊审稿人' : 'Journal Reviewer'));
+  assert.equal(await service.locator('li').count(), 6);
+  assert.match(await service.innerText(), /Habitat International/);
+  await checkWidth(page);
+}
+
 test('Desktop navigation, theme persistence and language switching', async (t) => {
   const page = await visit(t);
   const nav = page.locator('nav');
@@ -92,8 +111,10 @@ test('Desktop navigation, theme persistence and language switching', async (t) =
   const presentations = page.locator('#presentations');
   assert.match(await presentations.innerText(), /ICPG 2026/);
   assert.match(await presentations.innerText(), /Session 31 · Human Mobility in Response to Natural Hazards/);
-  assert.match(await presentations.innerText(), /Changsha/);
-  await page.locator('#lectures a[href="https://mp.weixin.qq.com/s/3aBM2tTB5IQt6qrdvZ8s2Q"]').waitFor();
+  for (const location of ['Shaanxi · Xi’an', 'Jiangsu · Nanjing', 'Hunan · Changsha', 'UK · Oxford']) {
+    assert.ok((await presentations.innerText()).includes('Oral presentation · ' + location));
+  }
+  await checkActivities(page, false);
   await nav.getByRole('link', { name: 'Awards', exact: true }).click();
   await page.waitForURL(server.url + 'awards/');
   await page.getByText('National Scholarship for Graduate Students', { exact: true }).waitFor();
@@ -164,13 +185,15 @@ test('Chinese mobile layout, menu and touch navigation', async (t) => {
   await sheet.getByRole('link', { name: '学术活动' }).tap();
   await page.waitForURL(server.url + 'zh/activities/');
   const conferences = await page.locator('#presentations').innerText();
-  assert.match(conferences, /陕西师范大学/);
-  assert.match(conferences, /南京大学/);
+  assert.doesNotMatch(conferences, /陕西师范大学|南京大学（|中国南京/);
+  const places = await page.locator('#presentations .card .markdown p:first-child').allTextContents();
+  assert.deepEqual(places.map(line => line.split(' · ').at(-1)),
+    ['陕西·西安', '江苏·南京', '湖南·长沙', '英国·牛津', '江苏·南京']);
   assert.match(conferences, /2025\.09/);
   assert.match(conferences, /专题 25/);
   assert.match(conferences, /分会场 31/);
   assert.match(conferences, /湖南省工程技术研究中心年会/);
-  await page.locator('#lectures a[href="https://mp.weixin.qq.com/s/3aBM2tTB5IQt6qrdvZ8s2Q"]').waitFor();
+  await checkActivities(page, true);
   await checkWidth(page);
   await page.goto(server.url + 'zh/research/');
   await page.waitForURL(server.url + 'zh/research/');

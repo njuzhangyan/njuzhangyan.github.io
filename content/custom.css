@@ -59,19 +59,35 @@
   h1.text-4xl { font-size: clamp(1.65rem, 6vw, 2.25rem); }
 }
 
+@media screen and (max-width: 44rem) {
+  #activity-index .flex-wrap {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .625rem;
+  }
+
+  #activity-index a {
+    justify-content: center;
+    padding-inline: .375rem;
+    min-height: 2.75rem;
+    font-size: clamp(.8rem, 3.5vw, .875rem);
+    text-align: center;
+  }
+}
+
 /* Give long project and conference titles the full width of a phone. */
 @media screen and (max-width: 35rem) {
-  :is(#lead, #presentations, #papers) .card-body .flex.justify-between {
+  :is(#lead, #presentations, #lectures, #papers) .card-body .flex.justify-between {
     flex-direction: column-reverse;
     gap: .5rem;
   }
 
-  :is(#lead, #presentations, #papers) .card-body .flex.justify-between > span {
+  :is(#lead, #presentations, #lectures, #papers) .card-body .flex.justify-between > span {
     margin-left: 0;
     max-width: 100%;
   }
 
-  :is(#lead, #presentations, #papers) .card-body h3 {
+  :is(#lead, #presentations, #lectures, #papers) .card-body h3 {
     font-size: 1.1rem;
     line-height: 1.55;
     text-wrap: balance;
