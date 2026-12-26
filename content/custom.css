@@ -1,3 +1,29 @@
+/* Keep PRISM's language name and dropdown arrow visible on phones. */
+@media screen and (width < 40rem) {
+  nav .menu > summary[title] {
+    padding-inline: .5rem;
+  }
+
+  nav .menu > summary[title] > .sr-only {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    clip-path: none;
+  }
+
+  nav .menu > summary[title] > svg:last-child {
+    display: block;
+  }
+}
+
+@media screen and (max-width: 22rem) {
+  nav .mr-auto > a { font-size: 1rem; }
+  nav .menu > summary[title] { padding-inline: .25rem; gap: .125rem; }
+}
+
 /* Use the Classic stacked profile on mobile, with a centred portrait. */
 @media screen and (max-width: 63.99rem) {
   .profile {
