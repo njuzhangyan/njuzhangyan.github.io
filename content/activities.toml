@@ -8,6 +8,7 @@ links = [
   { label = "Presentations", icon = "mic", url = "#presentations" },
   { label = "Lectures", icon = "monitor", url = "#lectures" },
   { label = "Conference Papers", icon = "book-open", url = "#papers" },
+  { label = "Teaching", icon = "graduation-cap", url = "#teaching" },
 ]
 
 [[sections]]
@@ -99,3 +100,15 @@ Can urban health services continue during a disruption, and how quickly can they
 
 </details>
 """
+
+[[sections]]
+id = "teaching"
+title = "Teaching"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+date = "Sep 2025 – Jan 2026"
+title = "Regional Planning"
+subtitle = "School of Architecture and Urban Planning, Nanjing University"
+content = "Teaching Assistant · Undergraduate course · Fall 2025"
