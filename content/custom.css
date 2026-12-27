@@ -240,10 +240,10 @@ article > img[src*="papers/"] {
   #along-the-way-gallery figure { grid-column: 1 / -1; }
 }
 
-/* Unnumbered references on screen and in print. */
+/* Keep wrapped CV citations aligned with the text after each bullet. */
 .citation-list {
-  list-style: none;
-  padding-inline-start: 0;
+  list-style: disc outside;
+  padding-inline-start: 1.25em;
   color: #000;
   font-weight: 400;
   line-height: 1.65;
@@ -258,7 +258,6 @@ article > img[src*="papers/"] {
   .dark #cv-publications .citation-list {
     background: var(--background);
     color: var(--foreground);
-    padding: 0;
   }
 
   .dark #cv-publications .citation-list li {
