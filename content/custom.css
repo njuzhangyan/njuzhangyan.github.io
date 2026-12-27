@@ -111,7 +111,7 @@ main :is(#about, #news, #featured) h2.font-serif {
 @media screen and (width < 64rem) {
   main:has(.profile)::before {
     height: clamp(7.25rem, 30vw, 11rem);
-    --fade-height: 18%;
+    --fade-height: 40%;
   }
   /* Keep the portrait inside the soft fade at the bottom of the banner. */
   main > div:has(.profile) {
