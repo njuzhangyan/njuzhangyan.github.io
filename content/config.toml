@@ -27,6 +27,15 @@ enable_one_page_mode = false
 [theme]
 name = "classic"
 mode = "system"
+accent = "#6c5386"
+background = "#fcfbf9"
+text = "#25232d"
+menu = "underline"
+
+[theme.dark]
+accent = "#c8b4e1"
+background = "#1c1b21"
+text = "#f1eef4"
 
 [i18n]
 enabled = true
