@@ -253,8 +253,15 @@ article > img[src*="papers/"] {
 .citation-list strong { color: inherit; font-weight: 700; }
 
 @media screen {
-  .dark .citation-list {
+  .dark #cv-publications .citation-list {
+    background: var(--background);
     color: var(--foreground);
+    padding: 0;
+  }
+
+  .dark #cv-publications .citation-list li {
+    background: transparent;
+    color: inherit;
   }
 }
 
