@@ -5,7 +5,8 @@ description = "我研究人们如何出行。这里放的是让我停下脚步�
 [[sections]]
 id = "along-the-way-gallery"
 type = "gallery"
-columns = 1
+columns = 2
+image_fit = "cover"
 
 [[sections.items]]
 image = "/along-the-way/greenwich.jpg"

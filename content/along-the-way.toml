@@ -5,7 +5,8 @@ description = "I study how people move. These are the moments that made me stop.
 [[sections]]
 id = "along-the-way-gallery"
 type = "gallery"
-columns = 1
+columns = 2
+image_fit = "cover"
 
 [[sections.items]]
 image = "/along-the-way/greenwich.jpg"
