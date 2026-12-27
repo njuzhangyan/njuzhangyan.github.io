@@ -53,6 +53,15 @@ main :is(#about, #news, #featured) h2.font-serif {
     display: block;
     height: clamp(10rem, 17vw, 20rem);
     background: var(--neutral-100) url("/coast.jpg") 50% 47% / cover no-repeat;
+    /* Reveal the page itself so the fade matches both themes. */
+    --fade-height: 25%;
+    --coast-mask: linear-gradient(to top,
+      transparent 1px,
+      rgb(0 0 0 / .1) calc(var(--fade-height) * .2),
+      rgb(0 0 0 / .9) calc(var(--fade-height) * .8),
+      #000 var(--fade-height));
+    -webkit-mask-image: var(--coast-mask);
+    mask-image: var(--coast-mask);
   }
 
   .dark main:has(.profile)::before {
@@ -100,7 +109,10 @@ main :is(#about, #news, #featured) h2.font-serif {
 
 /* Use the Classic stacked profile on mobile, with a centred portrait. */
 @media screen and (width < 64rem) {
-  main:has(.profile)::before { height: clamp(7.25rem, 30vw, 11rem); }
+  main:has(.profile)::before {
+    height: clamp(7.25rem, 30vw, 11rem);
+    --fade-height: 18%;
+  }
   main > div:has(.profile) { padding-top: 1.25rem; }
 
   .profile {
