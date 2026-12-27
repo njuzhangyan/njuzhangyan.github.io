@@ -232,9 +232,21 @@ article > img[src*="papers/"] {
 /* Keep PRISM's 4:3 previews at every width. Each links to its original. */
 #along-the-way-gallery .grid { row-gap: 2rem; }
 #along-the-way-gallery figure > a { cursor: zoom-in; }
-#along-the-way-gallery figcaption { margin-top: .8rem; line-height: 1.65; }
+#along-the-way-gallery figcaption {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: .2rem .75rem;
+  margin-top: .8rem;
+  line-height: 1.65;
+}
 #along-the-way-gallery figcaption > span:first-child { font-size: 1rem; font-weight: 600; }
-#along-the-way-gallery figcaption > span + span { margin-top: .2rem; }
+#along-the-way-gallery figcaption > .text-neutral-500 {
+  font-size: .8125rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+#along-the-way-gallery figcaption > .block { grid-column: 1 / -1; }
 
 @media (width < 44rem) {
   #along-the-way-gallery figure { grid-column: 1 / -1; }
