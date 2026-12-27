@@ -10,6 +10,7 @@ links = [
   { label = "Lectures", icon = "monitor", url = "#lectures" },
   { label = "Conference Papers", icon = "book-open", url = "#papers" },
   { label = "Teaching", icon = "graduation-cap", url = "#teaching" },
+  { label = "Academic Service", icon = "book-open-check", url = "#service" },
 ]
 
 [[sections]]
@@ -115,3 +116,14 @@ date = "2025"
 place = "Sep 2025 – Jan 2026"
 content = "This undergraduate course at Nanjing University’s School of Architecture and Urban Planning introduces the principles and methods of regional planning. Students examine population distribution, industrial location and transport links between towns to understand regional disparities and develop spatial planning proposals."
 tags = ["Undergraduate", "Urban Planning"]
+
+[[sections]]
+id = "service"
+title = "Academic Service"
+type = "cards"
+columns = 1
+
+[[sections.items]]
+icon = "book-open-check"
+title = "Journal Reviewer"
+content = "I review manuscripts for journals including *Cities*, *Sustainable Cities and Society*, *Transportation Research Part D: Transport and Environment*, *Habitat International*, *Journal of Transport Geography*, and *International Journal of Disaster Risk Reduction*."

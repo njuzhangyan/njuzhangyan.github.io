@@ -83,14 +83,3 @@ title = "研究生一等奖学金"
 subtitle = "南京大学"
 icon = "graduation-cap"
 content = "在南京大学攻读城市规划硕士学位期间获得，位列前 10%。"
-
-[[sections]]
-id = "service"
-title = "学术服务"
-type = "cards"
-columns = 1
-
-[[sections.items]]
-icon = "book-open-check"
-title = "审稿人"
-content = "担任 *Cities*、*Sustainable Cities and Society*、*Transportation Research Part D: Transport and Environment*、*Habitat International*、*Journal of Transport Geography*、*International Journal of Disaster Risk Reduction* 等期刊的同行评审人。"

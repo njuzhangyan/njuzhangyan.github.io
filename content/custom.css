@@ -179,6 +179,8 @@ main :is(#about, #news, #featured) h2.font-serif {
     font-size: clamp(.8rem, 3.5vw, .875rem);
     text-align: center;
   }
+
+  #activity-index a:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 /* Keep the full two-sentence overview on every publication card. */
