@@ -181,28 +181,6 @@ main :is(#about, #news, #featured) h2.font-serif {
   }
 }
 
-/* Give long project and conference titles the full width of a phone. */
-@media screen and (max-width: 35rem) {
-  #presentations .card-body {
-    padding-inline: 1rem;
-  }
-
-  :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body .flex.justify-between {
-    flex-direction: column-reverse;
-    gap: .5rem;
-  }
-
-  :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body .flex.justify-between > span {
-    margin-left: 0;
-    max-width: 100%;
-  }
-
-  :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body h3 {
-    font-size: 1.1rem;
-    line-height: 1.55;
-  }
-}
-
 /* Keep the full two-sentence overview on every publication card. */
 #featured .card p.line-clamp-2,
 .card:has(img[src*="papers/"]) p.line-clamp-3 {
@@ -297,6 +275,58 @@ article > img[src*="papers/"] {
 #featured .card [style*="--badge"] { display: none; }
 #featured .card p:last-child {
   color: var(--body);
+}
+
+/* The date gets its own row. The title takes the whole track, even in Safari. */
+@media screen and (width < 40rem) {
+  main .card-body,
+  main .card:not(:has(> .card-body)) {
+    padding-inline: 1rem;
+  }
+
+  :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body .flex.justify-between {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: stretch;
+    row-gap: .5rem;
+  }
+
+  :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body .flex.justify-between > span {
+    grid-row: 1;
+    justify-self: start;
+    margin-inline: 0;
+    max-width: 100%;
+  }
+
+  :is(#lead, #research, #planning, #presentations, #lectures, #papers, #featured) .card h3,
+  main .card:not(:has(> .card-body)) :is(h2, h3, h4) {
+    display: block;
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+
+  /* Use the same measure for the byline, venue, summary and title. */
+  main .card :is(.flex-grow, .markdown, p),
+  :is(#lead, #research, #planning, #presentations, #lectures, #papers, #featured) .card h3,
+  main .card:not(:has(> .card-body)) :is(h2, h3, h4),
+  main header .markdown,
+  main article :is(h1, p) {
+    inline-size: 100%;
+    min-inline-size: 0;
+    max-inline-size: none;
+  }
+
+  main .card :is(h2, h3, h4, p),
+  main header :is(h1, p),
+  main article p,
+  .citation-list li {
+    white-space: normal;
+    text-wrap: wrap;
+    text-wrap-style: auto;
+    line-break: normal;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
 }
 
 /* Full abstracts appear on the publications and conference lists. */
