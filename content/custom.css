@@ -131,8 +131,6 @@ main :is(#about, #news, #featured) h2.font-serif {
     margin-inline: auto;
   }
 
-  .profile > .text-center p { text-wrap: balance; }
-
   .profile > .flex-wrap {
     max-width: 18.5rem;
     margin-inline: auto;
@@ -142,16 +140,22 @@ main :is(#about, #news, #featured) h2.font-serif {
   main:not(:has(#honours)) h1.text-4xl { font-size: clamp(1.65rem, 6vw, 2.25rem); }
 }
 
-/* Keep wrapped award titles aligned with their first line, beside the icon. */
-main:has(#honours) header p,
-#honours .markdown:lang(zh) p {
-  text-wrap: balance;
+/* On mobile, leave line breaking to PRISM and the browser. */
+@media (width >= 64rem), print {
+  main:has(#honours) header p,
+  #honours .markdown:lang(zh) p,
+  #honours .card-body h2,
+  #featured .card h3 {
+    text-wrap: balance;
+  }
+
+  #featured .card p:last-child { text-wrap: pretty; }
 }
 
+/* Keep wrapped award titles aligned with their first line, beside the icon. */
 #honours .card-body h2 {
   display: flex;
   align-items: flex-start;
-  text-wrap: balance;
 }
 
 #honours .card-body h2 svg {
@@ -183,16 +187,12 @@ main:has(#honours) header p,
     padding-inline: 1rem;
   }
 
-  #presentations .card-body p {
-    text-wrap: balance;
-  }
-
-  :is(#lead, #research, #planning, #lectures, #papers) .card-body .flex.justify-between {
+  :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body .flex.justify-between {
     flex-direction: column-reverse;
     gap: .5rem;
   }
 
-  :is(#lead, #research, #planning, #lectures, #papers) .card-body .flex.justify-between > span {
+  :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body .flex.justify-between > span {
     margin-left: 0;
     max-width: 100%;
   }
@@ -200,7 +200,6 @@ main:has(#honours) header p,
   :is(#lead, #research, #planning, #presentations, #lectures, #papers) .card-body h3 {
     font-size: 1.1rem;
     line-height: 1.55;
-    text-wrap: balance;
   }
 }
 
@@ -288,7 +287,6 @@ article > img[src*="papers/"] {
 #featured .card h3 {
   font-size: 1.125rem;
   line-height: 1.4;
-  text-wrap: balance;
 }
 
 #featured .card p + p:not(:last-child) {
@@ -299,7 +297,6 @@ article > img[src*="papers/"] {
 #featured .card [style*="--badge"] { display: none; }
 #featured .card p:last-child {
   color: var(--body);
-  text-wrap: pretty;
 }
 
 /* Full abstracts appear on the publications and conference lists. */
