@@ -11,27 +11,27 @@ image_fit = "cover"
 [[sections.items]]
 image = "/along-the-way/greenwich.jpg"
 link = "/along-the-way/greenwich.jpg"
-title = "英国 · 伦敦 · 格林威治天文台"
+title = "格林威治天文台 · 伦敦 · 英国"
 date = "2026.10"
 content = "在给世界校准时间的地方，草地上的人好像都不赶时间。"
 
 [[sections.items]]
 image = "/along-the-way/tower-bridge.jpg"
 link = "/along-the-way/tower-bridge.jpg"
-title = "英国 · 伦敦 · 塔桥"
+title = "塔桥 · 伦敦 · 英国"
 date = "2025.10"
 content = "桥上的红巴士和桥下的游船，在我的取景框里擦肩而过。"
 
 [[sections.items]]
 image = "/along-the-way/labrang.jpg"
 link = "/along-the-way/labrang.jpg"
-title = "中国 · 甘南 · 拉卜楞寺"
+title = "拉卜楞寺 · 甘南 · 中国"
 date = "2025.08"
 content = "目光顺着赭红的墙往上走，山坡上还散落着星星点点的白。"
 
 [[sections.items]]
 image = "/along-the-way/kobe.jpg"
 link = "/along-the-way/kobe.jpg"
-title = "日本 · 神户 · 神户港"
+title = "神户港 · 神户 · 日本"
 date = "2025.01"
 content = "在神户港，连岸上的酒店都像一艘正要出发的船。"

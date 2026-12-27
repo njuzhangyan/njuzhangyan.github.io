@@ -11,27 +11,27 @@ image_fit = "cover"
 [[sections.items]]
 image = "/along-the-way/greenwich.jpg"
 link = "/along-the-way/greenwich.jpg"
-title = "UK · London · Royal Observatory Greenwich"
+title = "Royal Observatory Greenwich · London · UK"
 date = "Oct 2026"
 content = "Here at the home of Greenwich Mean Time, nobody on the grass seems to be in a hurry."
 
 [[sections.items]]
 image = "/along-the-way/tower-bridge.jpg"
 link = "/along-the-way/tower-bridge.jpg"
-title = "UK · London · Tower Bridge"
+title = "Tower Bridge · London · UK"
 date = "Oct 2025"
 content = "A red bus on the bridge and a boat on the Thames cross paths in my viewfinder."
 
 [[sections.items]]
 image = "/along-the-way/labrang.jpg"
 link = "/along-the-way/labrang.jpg"
-title = "China · Gannan · Labrang Monastery"
+title = "Labrang Monastery · Gannan · China"
 date = "Aug 2025"
 content = "My eye follows the red walls up to the little flecks of white on the hillside."
 
 [[sections.items]]
 image = "/along-the-way/kobe.jpg"
 link = "/along-the-way/kobe.jpg"
-title = "Japan · Kobe · Port of Kobe"
+title = "Port of Kobe · Kobe · Japan"
 date = "Jan 2025"
 content = "Even the hotel on the waterfront looks ready to set sail."
