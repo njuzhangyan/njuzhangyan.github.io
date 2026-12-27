@@ -59,21 +59,17 @@ main :is(#about, #news, #featured) h2.font-serif {
     filter: brightness(.68) saturate(.85);
   }
 
-  /* Overlap the portrait, leaving the biography on the page background. */
-  main > div > .grid > div:has(> .profile) {
-    margin-top: -7rem;
-  }
   .profile > .aspect-square {
-    border: .32rem solid var(--background);
     box-shadow: 0 6px 22px rgb(33 24 49 / .13);
     margin-bottom: 1.25rem;
   }
   .profile > .aspect-square:hover { scale: 1.02; }
 }
 
-@media screen and (width < 64rem) {
-  main:has(.profile)::before { height: clamp(7.25rem, 30vw, 11rem); }
-  main > div > .grid > div:has(> .profile) { margin-top: -5rem; }
+/* Only the desktop layout places the portrait over the coastline. */
+@media screen and (width >= 64rem) {
+  main > div > .grid > div:has(> .profile) { margin-top: -7rem; }
+  .profile > .aspect-square { border: .32rem solid var(--background); }
 }
 
 /* Keep PRISM's language name and dropdown arrow visible on phones. */
@@ -103,7 +99,10 @@ main :is(#about, #news, #featured) h2.font-serif {
 }
 
 /* Use the Classic stacked profile on mobile, with a centred portrait. */
-@media screen and (max-width: 63.99rem) {
+@media screen and (width < 64rem) {
+  main:has(.profile)::before { height: clamp(7.25rem, 30vw, 11rem); }
+  main > div:has(.profile) { padding-top: 1.25rem; }
+
   .profile {
     position: static;
     max-width: 36rem;
@@ -111,7 +110,7 @@ main :is(#about, #news, #featured) h2.font-serif {
   }
 
   .profile > .aspect-square {
-    width: min(60vw, 16rem);
+    width: clamp(9rem, 43vw, 11rem);
     margin-inline: auto;
   }
 
