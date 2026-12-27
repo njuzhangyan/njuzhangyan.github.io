@@ -1,6 +1,6 @@
 type = "page"
 title = "沿途"
-description = "我研究人们如何出行。这里放的是让我停下脚步的瞬间。"
+description = "我研究人们如何出行，也拍下沿途让我停下脚步的风景。"
 
 [[sections]]
 id = "along-the-way-gallery"
