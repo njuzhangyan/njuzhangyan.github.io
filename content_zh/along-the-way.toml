@@ -9,6 +9,13 @@ columns = 2
 image_fit = "cover"
 
 [[sections.items]]
+image = "/coast.jpg"
+link = "/coast.jpg"
+title = "白崖 · 布莱顿 · 英国"
+date = "2026.12"
+content = "海岸线每转一道弯，远处的白崖就淡一分。"
+
+[[sections.items]]
 image = "/along-the-way/greenwich.jpg"
 link = "/along-the-way/greenwich.jpg"
 title = "格林威治天文台 · 伦敦 · 英国"

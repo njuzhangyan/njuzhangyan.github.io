@@ -9,6 +9,13 @@ columns = 2
 image_fit = "cover"
 
 [[sections.items]]
+image = "/coast.jpg"
+link = "/coast.jpg"
+title = "White Cliffs · Brighton · UK"
+date = "Dec 2026"
+content = "The white cliffs grow fainter with each bend in the coast."
+
+[[sections.items]]
 image = "/along-the-way/greenwich.jpg"
 link = "/along-the-way/greenwich.jpg"
 title = "Royal Observatory Greenwich · London · UK"
