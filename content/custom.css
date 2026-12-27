@@ -75,7 +75,7 @@ main :is(#about, #news, #featured) h2.font-serif {
   .profile > .aspect-square:hover { scale: 1.02; }
 }
 
-/* Only the desktop layout places the portrait over the coastline. */
+/* The desktop portrait overlaps more of the coastline. */
 @media screen and (width >= 64rem) {
   main > div > .grid > div:has(> .profile) { margin-top: -7rem; }
   .profile > .aspect-square { border: .32rem solid var(--background); }
@@ -113,7 +113,11 @@ main :is(#about, #news, #featured) h2.font-serif {
     height: clamp(7.25rem, 30vw, 11rem);
     --fade-height: 18%;
   }
-  main > div:has(.profile) { padding-top: 1.25rem; }
+  /* Keep the portrait inside the soft fade at the bottom of the banner. */
+  main > div:has(.profile) {
+    padding-top: 0;
+    margin-top: clamp(-1.25rem, -4vw, -.875rem);
+  }
 
   .profile {
     position: static;
@@ -122,6 +126,7 @@ main :is(#about, #news, #featured) h2.font-serif {
   }
 
   .profile > .aspect-square {
+    position: relative;
     width: clamp(9rem, 43vw, 11rem);
     margin-inline: auto;
   }
