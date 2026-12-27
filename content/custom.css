@@ -240,17 +240,33 @@ article > img[src*="papers/"] {
   #along-the-way-gallery figure { grid-column: 1 / -1; }
 }
 
-/* Keep wrapped CV citations aligned with the text after each bullet. */
+/* Keep each dot inside the citation, with wrapped lines aligned to the text. */
 .citation-list {
-  list-style: disc outside;
-  padding-inline-start: 1.25em;
+  list-style: none;
+  padding-inline-start: 0;
   color: #000;
   font-weight: 400;
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
 
-.citation-list li { break-inside: avoid; }
+.citation-list li {
+  position: relative;
+  padding-inline-start: 1.15em;
+  break-inside: avoid;
+}
+
+.citation-list li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: .1em;
+  top: .825em;
+  top: .5lh;
+  transform: translateY(-50%);
+  border: .2em solid currentColor;
+  border-radius: 50%;
+}
+
 .citation-list li + li { margin-top: .85em; }
 .citation-list strong { color: inherit; font-weight: 700; }
 
