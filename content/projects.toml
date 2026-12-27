@@ -28,7 +28,7 @@ type = "cards"
 columns = 1
 
 [[sections.items]]
-date = "2023–Present"
+date = "2023–2027"
 title = "Research and application of key technologies for enhancing urban system resilience"
 subtitle = "Nanjing University · National Key R&D Program of China"
 content = "My subproject examines how cities and urban regions can coordinate recovery across urban systems when emergency resources are limited. We study which functions to restore first and how neighbouring cities can support one another."
@@ -58,7 +58,7 @@ type = "cards"
 columns = 1
 
 [[sections.items]]
-date = "Apr 2025–Present"
+date = "2025–2026"
 title = "Comprehensive emergency management system for Baiyun District, Baotou"
 subtitle = "Nanjing University"
 content = "The project connects everyday risk management with emergency response in Baotou’s Baiyun mining district. It focuses on how agencies share warnings and coordinate the deployment of emergency teams."
