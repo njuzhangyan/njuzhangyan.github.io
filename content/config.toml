@@ -41,7 +41,8 @@ text = "#f1eef4"
 enabled = true
 locales = ["zh", "en"]
 default_locale = "en"
-mode = "auto"
+mode = "fixed"
+fixed_locale = "en"
 persist = true
 switcher = true
 
