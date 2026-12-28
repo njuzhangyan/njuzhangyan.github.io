@@ -32,6 +32,12 @@ main :is(#about, #news, #featured) h2.font-serif {
 #about .markdown { line-height: 1.75; }
 #about:lang(zh) .markdown { line-height: 1.95; }
 #about .markdown strong { color: var(--accent-text); }
+
+/* Chinese news rows already align at the top without the date's extra offset. */
+#news:lang(zh) .grid-cols-subgrid > span:first-child {
+  margin-top: 0;
+}
+
 .profile h1 { font-size: 2.15rem; }
 .profile .panel {
   background: color-mix(in srgb, var(--accent) 7%, var(--background));
