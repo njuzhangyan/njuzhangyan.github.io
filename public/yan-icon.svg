@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="192 220 1280 1280">
+  <title>YAN</title>
+  <rect x="192" y="220" width="1280" height="1280" rx="176" fill="#fff"/>
+  <path fill="#76a5c9" d="M352 352h960v920H352z"/>
+  <path fill="#b7d8ec" d="M352 352h960L832 832z"/>
+  <path fill="none" stroke="#fff" stroke-width="192" d="M352 352l480 480 480-480M832 832v536"/>
+  <circle cx="832" cy="832" r="188" fill="#fff"/>
+  <g fill="#082b63">
+    <path fill="none" stroke="#082b63" stroke-width="80" d="M352 352l480 480 480-480M832 1020v348"/>
+    <circle cx="352" cy="352" r="80"/>
+    <circle cx="1312" cy="352" r="80"/>
+    <circle cx="832" cy="832" r="132"/>
+    <circle cx="832" cy="1368" r="80"/>
+  </g>
+</svg>
